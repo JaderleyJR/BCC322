@@ -5,6 +5,7 @@
 #include <cmath>
 #include <limits>
 #include "unit_Oferta.h"
+#include "apoio_handle_body.h"
 #include "../../src/dominio/model.h"
 
 namespace {
@@ -29,29 +30,29 @@ void unit_Oferta_constructor(void) {
 }
 
 void unit_Oferta_copyConstructor(void) {
+    verificarCopiaCompartilhaBody<Oferta>(
+        [] { return ofertaPadrao(); },
+        [](const Oferta& a, const Oferta& b) { return &a.descricao() == &b.descricao(); });
+    // Alterar pela copia altera o original: e o mesmo body.
     Oferta original = ofertaPadrao();
     Oferta copia(original);
-    assert(copia.quantidadeDisponivel() == 5);
     assert(copia.reservar(2));
-    assert(copia.quantidadeDisponivel() == 3);
-    assert(original.quantidadeDisponivel() == 5); // original intacto
+    assert(original.quantidadeDisponivel() == 3);
 }
 
 void unit_Oferta_assignmentOperator(void) {
-    Oferta original = ofertaPadrao();
-    Oferta atribuida;
-    atribuida = original;
-    assert(atribuida.id() == 1 && atribuida.descricao() == "Marmita");
-    assert(atribuida.reservar(1));
-    assert(original.quantidadeDisponivel() == 5);
+    verificarAtribuicaoCompartilhaBody<Oferta>(
+        [] { return Oferta(1, 1, "tiago", 5, 2.5, 12.0, "18h-19h"); },
+        [] { return Oferta(2, 1, "antonio", 3, 1.5, 8.0, "12h-13h"); },
+        [](const Oferta& a, const Oferta& b) { return a.descricao() == "antonio" && &a.descricao() == &b.descricao(); });
+    Oferta s3 = ofertaPadrao(), s4(2, 1, "Pao", 3, 0.3, 1.0, "8h");
+    s3 = s4;
+    assert(s3.reservar(1));
+    assert(s4.quantidadeDisponivel() == 2);
 }
 
 void unit_Oferta_destructor(void) {
-    Oferta* original = new Oferta(ofertaPadrao());
-    Oferta copia(*original);
-    delete original;
-    assert(copia.valida());
-    assert(copia.quantidadeDisponivel() == 5);
+    verificarDestrutorLiberaBody<Oferta>([] { return ofertaPadrao(); });
 }
 
 void unit_Oferta_valida(void) {
@@ -148,11 +149,24 @@ void unit_Oferta_estaAtiva(void) {
     assert(o.estaAtiva());
 }
 
+void unit_Oferta_clonar(void) {
+    Oferta original = ofertaPadrao();
+    const Contagem antes = Contagem::agora();
+    Oferta clone = original.clonar();
+    assert(Contagem::agora().bodiesCriados - antes.bodiesCriados == 1); // body proprio
+    assert(clone.id() == 1 && clone.descricao() == "Marmita" && clone.quantidadeDisponivel() == 5);
+    assert(&clone.descricao() != &original.descricao());
+    assert(clone.reservar(2));                       // altera so o clone
+    assert(original.quantidadeDisponivel() == 5);
+    assert(clone.quantidadeDisponivel() == 3);
+}
+
 void run_unit_test_Oferta(void) {
     unit_Oferta_constructor();
     unit_Oferta_copyConstructor();
     unit_Oferta_assignmentOperator();
     unit_Oferta_destructor();
+    unit_Oferta_clonar();
     unit_Oferta_valida();
     unit_Oferta_reservar();
     unit_Oferta_restaurarDisponibilidade();

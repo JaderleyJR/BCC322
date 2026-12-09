@@ -3,6 +3,7 @@
  */
 #include <assert.h>
 #include "unit_ServicoAutenticacao.h"
+#include "apoio_handle_body.h"
 #include "../../src/servicos/services.h"
 #include "../../src/nucleo/system.h"  // teste de caixa-branca: usa a classe concreta
 
@@ -24,6 +25,16 @@ void unit_ServicoAutenticacao_copyConstructor(void) {
     Sessao s;
     assert(copia.entrar("gerente@savefood.demo", "gerente123", s));
     assert(sistema.permitir(s, Perfil::Gerente)); // sessao aberta no mesmo sistema
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    auto consegueEntrar = [](ServicoAutenticacao& a) {
+        Sessao x;
+        const bool ok = a.entrar("consumidor@savefood.demo", "consumidor123", x);
+        a.sair(x);
+        return ok;
+    };
+    verificarCopiaCompartilhaBody<ServicoAutenticacao>([&] { return ServicoAutenticacao(sis); },
+        [&](ServicoAutenticacao& a, ServicoAutenticacao& b) { return consegueEntrar(a) && consegueEntrar(b); });
 }
 
 void unit_ServicoAutenticacao_assignmentOperator(void) {
@@ -34,6 +45,17 @@ void unit_ServicoAutenticacao_assignmentOperator(void) {
     Sessao s;
     assert(atribuido.entrar("gerente@savefood.demo", "gerente123", s));
     assert(sistema.permitir(s, Perfil::Gerente));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    auto consegueEntrar = [](ServicoAutenticacao& a) {
+        Sessao x;
+        const bool ok = a.entrar("consumidor@savefood.demo", "consumidor123", x);
+        a.sair(x);
+        return ok;
+    };
+    verificarAtribuicaoCompartilhaBody<ServicoAutenticacao>([] { return ServicoAutenticacao(); },
+        [&] { return ServicoAutenticacao(sis); },
+        [&](ServicoAutenticacao& a, ServicoAutenticacao& b) { return consegueEntrar(a) && consegueEntrar(b); });
 }
 
 void unit_ServicoAutenticacao_destructor(void) {
@@ -44,6 +66,9 @@ void unit_ServicoAutenticacao_destructor(void) {
         assert(temporario.entrar("consumidor@savefood.demo", "consumidor123", s));
     }
     assert(sistema.permitir(s, Perfil::Consumidor)); // sistema e sessao sobrevivem
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    verificarDestrutorLiberaBody<ServicoAutenticacao>([&] { return ServicoAutenticacao(sis); });
 }
 
 void unit_ServicoAutenticacao_entrar(void) {

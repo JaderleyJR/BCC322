@@ -3,6 +3,7 @@
  */
 #include <assert.h>
 #include "unit_ServicoReservas.h"
+#include "apoio_handle_body.h"
 #include "../../src/servicos/services.h"
 #include "../../src/nucleo/system.h"  // teste de caixa-branca: usa a classe concreta
 
@@ -35,6 +36,17 @@ void unit_ServicoReservas_copyConstructor(void) {
     assert(original.reservar(oferta, 1, r));
     ServicoReservas copia(original);
     assert(copia.minhasReservas().size() == 1); // mesma sessao e mesmo sistema
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao c1 = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    Sessao c2 = sis.entrar("consumidor2@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gs, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(c2, idOf, 1, idRes);
+    auto temUma = [](ServicoReservas& s) { return s.minhasReservas().size() == 1; };
+    verificarCopiaCompartilhaBody<ServicoReservas>([&] { return ServicoReservas(sis, c2); },
+        [&](ServicoReservas& a, ServicoReservas& b) { return temUma(a) && temUma(b); });
 }
 
 void unit_ServicoReservas_assignmentOperator(void) {
@@ -45,6 +57,18 @@ void unit_ServicoReservas_assignmentOperator(void) {
     Reserva r;
     assert(atribuido.reservar(oferta, 2, r));
     assert(atribuido.minhasReservas().size() == 1);
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao c1 = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    Sessao c2 = sis.entrar("consumidor2@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gs, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(c2, idOf, 1, idRes);
+    auto temUma = [](ServicoReservas& s) { return s.minhasReservas().size() == 1; };
+    verificarAtribuicaoCompartilhaBody<ServicoReservas>([&] { return ServicoReservas(sis, c1); },
+        [&] { return ServicoReservas(sis, c2); },
+        [&](ServicoReservas& a, ServicoReservas& b) { return temUma(a) && temUma(b); });
 }
 
 void unit_ServicoReservas_destructor(void) {
@@ -57,6 +81,15 @@ void unit_ServicoReservas_destructor(void) {
         assert(temporario.reservar(oferta, 2, r));
     }
     assert(sistema.minhasReservas(c).size() == 1); // reserva continua registrada
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao c1 = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    Sessao c2 = sis.entrar("consumidor2@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gs, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(c2, idOf, 1, idRes);
+    verificarDestrutorLiberaBody<ServicoReservas>([&] { return ServicoReservas(sis, c2); });
 }
 
 void unit_ServicoReservas_reservar(void) {

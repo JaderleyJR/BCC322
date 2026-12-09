@@ -16,7 +16,7 @@ set FLAGS=-std=c++17 -O2 -Wall -Wextra -Wpedantic -pthread
 set LIBS=-Lbin -lsavefood_servicos -lsavefood_nucleo -lsavefood_dominio
 
 echo [1/4] Camada de dominio
-g++ %FLAGS% -shared -DSAVEFOOD_DOMINIO_EXPORTA src\dominio\model.cpp ^
+g++ %FLAGS% -shared -DSAVEFOOD_DOMINIO_EXPORTA src\dominio\model.cpp src\dominio\contadorHandleBody.cpp ^
     -o bin\savefood_dominio.dll -Wl,--out-implib,bin\libsavefood_dominio.dll.a
 if errorlevel 1 exit /b 1
 

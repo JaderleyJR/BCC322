@@ -5,6 +5,7 @@
 #include <cmath>
 #include <limits>
 #include "unit_Reserva.h"
+#include "apoio_handle_body.h"
 #include "../../src/dominio/model.h"
 
 namespace {
@@ -24,28 +25,28 @@ void unit_Reserva_constructor(void) {
 }
 
 void unit_Reserva_copyConstructor(void) {
+    verificarCopiaCompartilhaBody<Reserva>(
+        [] { return Reserva(1, 20, 3, 4); },
+        [](const Reserva& a, const Reserva& b) { return a.id() == b.id() && a.situacao() == b.situacao(); });
     Reserva original(1, 20, 3, 4);
     Reserva copia(original);
     assert(copia.confirmarRetirada(4, 2.0, 30.0));
-    assert(copia.situacao() == EstadoReserva::Retirada);
-    assert(original.situacao() == EstadoReserva::Pendente);
+    assert(original.situacao() == EstadoReserva::Retirada); // mesmo body
 }
 
 void unit_Reserva_assignmentOperator(void) {
-    Reserva original(1, 20, 3, 4);
-    Reserva atribuida;
-    atribuida = original;
-    assert(atribuida.id() == 1 && atribuida.quantidadeReservada() == 4);
-    assert(atribuida.cancelar());
-    assert(original.situacao() == EstadoReserva::Pendente);
+    verificarAtribuicaoCompartilhaBody<Reserva>(
+        [] { return Reserva(1, 20, 3, 4); },
+        [] { return Reserva(2, 21, 3, 1); },
+        [](const Reserva& a, const Reserva& b) { return a.id() == 2 && b.id() == 2; });
+    Reserva s3(1, 20, 3, 4), s4(2, 21, 3, 1);
+    s3 = s4;
+    assert(s3.cancelar());
+    assert(s4.situacao() == EstadoReserva::Cancelada);
 }
 
 void unit_Reserva_destructor(void) {
-    Reserva* original = new Reserva(1, 20, 3, 4);
-    Reserva copia(*original);
-    delete original;
-    assert(copia.id() == 1);
-    assert(copia.situacao() == EstadoReserva::Pendente);
+    verificarDestrutorLiberaBody<Reserva>([] { return Reserva(1, 20, 3, 4); });
 }
 
 void unit_Reserva_cancelar(void) {
@@ -128,11 +129,22 @@ void unit_Reserva_situacao(void) {
     assert(retirada.situacao() == EstadoReserva::Retirada);
 }
 
+void unit_Reserva_clonar(void) {
+    Reserva original(1, 20, 3, 4);
+    const Contagem antes = Contagem::agora();
+    Reserva clone = original.clonar();
+    assert(Contagem::agora().bodiesCriados - antes.bodiesCriados == 1);
+    assert(clone.id() == 1 && clone.quantidadeReservada() == 4);
+    assert(clone.cancelar());                        // altera so o clone
+    assert(original.situacao() == EstadoReserva::Pendente);
+}
+
 void run_unit_test_Reserva(void) {
     unit_Reserva_constructor();
     unit_Reserva_copyConstructor();
     unit_Reserva_assignmentOperator();
     unit_Reserva_destructor();
+    unit_Reserva_clonar();
     unit_Reserva_cancelar();
     unit_Reserva_confirmarRetirada();
     unit_Reserva_id();
