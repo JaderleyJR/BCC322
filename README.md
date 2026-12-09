@@ -5,6 +5,9 @@ O codigo implementa o fluxo comercial minimo definido no backlog: acesso,
 publicacao, consulta, reserva, cancelamento, confirmacao presencial e
 indicadores basicos (SB01 a SB06 do Projeto da API).
 
+**Handle/Body (Bridge).** Todas as classes concretas aplicam o template
+Handle/Body do professor; veja a secao "Idioma Handle/Body".
+
 **Sprint 7 - Arquitetura em camadas: componentizacao + fabricas.** Cada camada
 do produto e um componente separado (biblioteca compartilhada: `.so` no Linux,
 `.dll` no Windows). As camadas superiores conhecem as inferiores apenas por
@@ -49,6 +52,73 @@ Regras seguidas:
   de caixa-branca**. Os **testes funcionais sao de caixa-preta**: usam somente
   fabricas e interfaces, como a apresentacao.
 
+## Idioma Handle/Body (Bridge)
+
+![Handle/Body](doc/graficos/handle_body.svg)
+
+Todas as classes concretas usam o template do professor
+(`src/dominio/handleBody.h`): a classe publica e o **handle**, que herda de
+`Handle<XBody>` e apenas delega (`pImpl_->metodo(...)`); o estado e a logica
+ficam no **body** (`XBody`, derivado de `Body`), declarado somente no `.cpp`
+do componente. Assim a implementacao fica de fato escondida atras do handle.
+
+| Classe (handle) | Body (escondido em) | Componente |
+| --- | --- | --- |
+| `Restaurante`, `Usuario`, `Sessao`, `Oferta`, `Reserva` | `model.cpp` | dominio |
+| `SistemaSaveFood` | `system.cpp` (`SistemaSaveFoodBody`, com o mutex) | nucleo |
+| `ServicoAutenticacao`, `ServicoAcesso`, `ServicoOfertas`, `ServicoReservas`, `ServicoRetiradas`, `ServicoIndicadores` | `services.cpp` | servicos |
+
+**Faz sentido aplicar as interfaces? Nao.** O template e aplicado *ao lado*
+da interface, nao *na* interface: o handle implementa a interface e herda de
+`Handle<Body>`, exatamente como `SystemHandle : public System` no exemplo do
+professor. A interface nao tem estado nem implementacao para esconder ou
+compartilhar, e `Handle<T>` faz `new T`, impossivel com classe abstrata.
+Por isso `ISistemaSaveFood` e as `IServico*` continuam abstratas. Tambem nao
+usam o template as fabricas (so metodos estaticos, sem estado) e as structs
+de dados (`ResumoIndicadores`, `DadosOferta`, `FiltroOferta`, `DadosRetirada`),
+que nao tem comportamento a esconder.
+
+Aplicacao a interface `System` do professor, equivalente ao `SistemaImpl.h`:
+
+```cpp
+class SystemBody : public Body { /* id_, value_, getValue(), getName(), setValue(), setName() */ };
+
+class SystemHandle : public System, public Handle<SystemBody> {
+public:
+    SystemHandle(std::string id, double v) { pImpl_->setName(id); pImpl_->setValue(v); }
+    double getValue() override      { return pImpl_->getValue(); }
+    std::string getName() override  { return pImpl_->getName(); }
+};
+```
+
+Consequencias tratadas no projeto:
+
+- **Copia compartilha.** Copiar ou atribuir um handle nao copia dados: os dois
+  passam a usar o mesmo body (contagem de referencias), como no `s3 = s4`
+  do `main.cpp` do professor. Encerrar uma copia de `Sessao` encerra todas.
+- **`clonar()`.** `Oferta` e `Reserva` ganharam `clonar()`, que cria um body
+  novo com os mesmos dados, para quando uma copia independente e necessaria.
+- **O sistema nunca entrega handles internos.** `consultarOfertas`,
+  `detalhesOferta`, `minhasReservas`, `listarReservas` e as saidas de
+  `publicarOferta`/`reservar` devolvem clones. Sem isso, quem recebesse uma
+  oferta poderia chamar `reservar()` nela e mudar o estoque sem a trava nem
+  as validacoes; os testes de `SistemaSaveFood` verificam essa protecao.
+- **Construtores com parametros.** O template so tem `Handle()` (faz `new T`
+  sem argumentos); os handles preenchem o body depois, via `pImpl_`, sem
+  alterar o template.
+- **Contadores de depuracao.** Como no `SistemaImpl.h`, o template conta
+  handles e bodies criados e destruidos (`ContadorHandleBody`, no
+  componente de dominio, para que DLLs e executaveis compartilhem os mesmos
+  contadores). `bin/savefood` e `bin/testes_unitarios` terminam com o
+  relatorio `Created/Deleted handles/bodies`, que precisa fechar igual.
+- **Ajuste de sintaxe.** No template, `Handle<T>()` virou `Handle()` (e o
+  mesmo para copia e destrutor), unica mudanca no codigo do professor: a
+  forma original nao compila em C++20. O comportamento nao mudou.
+- **Threads.** A contagem de referencias do template nao e atomica. No
+  SaveFood os bodies internos so sao tocados com o mutex do sistema e os
+  objetos entregues sao clones, entao handles nao sao compartilhados entre
+  threads; o ThreadSanitizer nao acusa nada no teste concorrente.
+
 ## Arvore de diretorios
 
 O repositorio recebe o nome do produto. O codigo do produto fica em `src`,
@@ -71,11 +141,17 @@ SaveFood/
 |   |   |-- system.h / .cpp       #   implementacao SistemaSaveFood
 |   |   `-- fabrica_sistema.cpp
 |   `-- dominio/                  # Camada 1 - componente savefood_dominio
-|       `-- model.h / model.cpp   #   Restaurante, Usuario, Sessao, Oferta, Reserva, ResumoIndicadores
+|       |-- handleBody.h          #   template Handle/Body do professor
+|       |-- contadorHandleBody.h / .cpp  # contadores de depuracao do template
+|       `-- model.h / model.cpp   #   handles do dominio (bodies so no .cpp)
 |-- test/
 |   |-- unit/
-|   |   |-- main.cpp
+|   |   |-- main.cpp                                      # termina com o relatorio de handles/bodies
+|   |   |-- apoio_handle_body.h                           # roteiro s3 = s4 / s3 = s3 reutilizavel
 |   |   |-- unit_tests.h / unit_tests.cpp                 # funcoes globais
+|   |   |-- unit_Handle.h / unit_Handle.cpp               # template Handle (exemplo tiago/antonio)
+|   |   |-- unit_Body.h / unit_Body.cpp                   # template Body
+|   |   |-- unit_ContadorHandleBody.h / unit_ContadorHandleBody.cpp
 |   |   |-- unit_Restaurante.h / unit_Restaurante.cpp
 |   |   |-- unit_Usuario.h / unit_Usuario.cpp
 |   |   |-- unit_Sessao.h / unit_Sessao.cpp
@@ -129,11 +205,14 @@ Convencoes adotadas:
 | Arquivo | Testes | Destaques |
 | --- | --- | --- |
 | `unit_tests` | 1 | `executarDemonstracao` e acumulo dos indicadores em duas execucoes |
+| `unit_Handle` | 4 | template: o exemplo `s3("tiago")`, `s4("antonio")`, `s3 = s4`, `s3 = s3` do professor |
+| `unit_Body` | 5 | template: contagem de referencias e `delete this` em zero |
+| `unit_ContadorHandleBody` | 9 | contadores de depuracao |
 | `unit_Restaurante` | 6 | forma canonica e acessores |
 | `unit_Usuario` | 9 | conferencia de senha |
 | `unit_Sessao` | 6 | sessao encerrada e copia invalidada no sistema |
-| `unit_Oferta` | 17 | validacao de campos, reserva e restauracao do saldo |
-| `unit_Reserva` | 15 | estados Pendente, Cancelada e Retirada |
+| `unit_Oferta` | 18 | validacao de campos, reserva e restauracao do saldo, `clonar()` |
+| `unit_Reserva` | 16 | estados Pendente, Cancelada e Retirada, `clonar()` |
 | `unit_ResumoIndicadores` | 4 | forma canonica |
 | `unit_SistemaSaveFood` | 17 | SB01 a SB06 e reserva concorrente (secao 3.3) |
 | `unit_ServicoAutenticacao` | 6 | entrar e sair |
@@ -144,6 +223,16 @@ Convencoes adotadas:
 | `unit_ServicoIndicadores` | 5 | SB06 |
 | `unit_FabricaSistema` | 2 | fabrica nao instanciavel; instancias novas e independentes |
 | `unit_FabricaServicos` | 7 | cada fabrica entrega a implementacao certa ligada ao sistema e a sessao |
+
+**Verificacao do uso do template.** Em toda classe handle, os testes
+`unit_<Classe>_copyConstructor`, `unit_<Classe>_assignmentOperator` e
+`unit_<Classe>_destructor` usam `apoio_handle_body.h`, que repete o roteiro
+do `main.cpp` do professor e confere os contadores: a copia cria 1 handle e
+nenhum body e compartilha o body; `s3 = s4` libera exatamente os bodies de
+`s3` e faz `s3` usar o body de `s4`; `s3 = s3` nao muda nada; o body so e
+destruido com o ultimo handle; e ao sair do escopo nada sobra. No final,
+`main.cpp` exige `Created handles == Deleted handles` e
+`Created bodies == Deleted bodies` para a execucao inteira.
 
 O teste `unit_SistemaSaveFood_reservar` reproduz a secao 3.3 do Projeto da
 API: uma oferta com 4 unidades e dois consumidores pedindo 3 unidades ao
@@ -195,18 +284,24 @@ Com Doxygen e Graphviz instalados e no PATH:
 - Windows: `gerar_documentacao.bat` (gera e abre `doc/html/index.html`)
 
 O `Doxyfile` le `src`, `test` e este README e grava em `doc/html`.
-Os graficos `doc/graficos/camadas.svg` (arquitetura em camadas),
+Os graficos `doc/graficos/handle_body.svg` (idioma Handle/Body),
+`doc/graficos/camadas.svg` (arquitetura em camadas),
 `doc/graficos/dependencias.svg` (includes entre os arquivos) e
 `doc/graficos/classes.svg` (classes, interfaces e fabricas) foram gerados pelo
 Graphviz a partir dos arquivos `.dot` da mesma pasta.
 
 ## Forma canonica
 
-As classes concretas `Restaurante`, `Usuario`, `Sessao`, `Oferta`, `Reserva` e
-`SistemaSaveFood` possuem construtor padrao, construtor de copia,
-operador de atribuicao e destrutor. Em `SistemaSaveFood`, a copia dos
-dados e protegida porque a classe possui um `std::mutex`.
-As seis classes de servico tambem possuem as quatro operacoes canonicas.
+Com Handle/Body, a forma canonica dos handles delega ao template: o
+construtor cria o body, a copia e a atribuicao compartilham o body e o
+destrutor libera uma referencia. Os bodies nao sao copiaveis (regra do
+`Body` do professor); para copiar dados existe `clonar()`.
+
+As classes concretas `Restaurante`, `Usuario`, `Sessao`, `Oferta`, `Reserva`,
+`SistemaSaveFood` e os seis servicos possuem construtor padrao, construtor
+de copia, operador de atribuicao e destrutor, todos definidos no `.cpp`
+(onde o body e um tipo completo). O `std::mutex` do sistema fica no body,
+entao copiar um `SistemaSaveFood` apenas compartilha o mesmo sistema.
 As interfaces declaram construtores e atribuicao como `protected`, para que
 so as implementacoes possam usa-los.
 Copias de servicos compartilham o sistema de origem, sem possuir sua memoria;

@@ -3,6 +3,7 @@
  */
 #include <assert.h>
 #include "unit_Usuario.h"
+#include "apoio_handle_body.h"
 #include "../../src/dominio/model.h"
 
 void unit_Usuario_constructor(void) {
@@ -20,29 +21,23 @@ void unit_Usuario_constructor(void) {
 }
 
 void unit_Usuario_copyConstructor(void) {
-    Usuario original(10, "teste@savefood.demo", "senha", Perfil::Consumidor, 0);
-    Usuario copia(original);
-    assert(copia.id() == 10);
-    assert(copia.email() == "teste@savefood.demo");
-    assert(copia.conferirSenha("senha"));
+    verificarCopiaCompartilhaBody<Usuario>(
+        [] { return Usuario(10, "teste@savefood.demo", "senha", Perfil::Consumidor, 0); },
+        [](const Usuario& a, const Usuario& b) { return &a.email() == &b.email() && b.conferirSenha("senha"); });
 }
 
 void unit_Usuario_assignmentOperator(void) {
-    Usuario original(11, "outro@savefood.demo", "abc", Perfil::Gerente, 2);
-    Usuario atribuido;
-    atribuido = original;
-    assert(atribuido.id() == 11);
-    assert(atribuido.perfil() == Perfil::Gerente);
-    assert(atribuido.idRestaurante() == 2);
-    assert(atribuido.conferirSenha("abc"));
+    verificarAtribuicaoCompartilhaBody<Usuario>(
+        [] { return Usuario(11, "tiago@savefood.demo", "abc", Perfil::Gerente, 2); },
+        [] { return Usuario(12, "antonio@savefood.demo", "xyz", Perfil::Consumidor, 0); },
+        [](const Usuario& a, const Usuario& b) {
+            return &a.email() == &b.email() && a.id() == 12 && a.conferirSenha("xyz");
+        });
 }
 
 void unit_Usuario_destructor(void) {
-    Usuario* original = new Usuario(12, "x@savefood.demo", "x", Perfil::Consumidor, 0);
-    Usuario copia(*original);
-    delete original;
-    assert(copia.id() == 12);
-    assert(copia.conferirSenha("x"));
+    verificarDestrutorLiberaBody<Usuario>(
+        [] { return Usuario(12, "x@savefood.demo", "x", Perfil::Consumidor, 0); });
 }
 
 void unit_Usuario_id(void) {

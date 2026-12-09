@@ -3,6 +3,7 @@
  */
 #include <assert.h>
 #include "unit_ServicoRetiradas.h"
+#include "apoio_handle_body.h"
 #include "../../src/servicos/services.h"
 #include "../../src/nucleo/system.h"  // teste de caixa-branca: usa a classe concreta
 
@@ -38,6 +39,17 @@ void unit_ServicoRetiradas_copyConstructor(void) {
     ServicoRetiradas copia(original);
     assert(copia.confirmar(id, ENTREGA));
     assert(original.listar().front().situacao() == EstadoReserva::Retirada);
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gA = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao gB = sis.entrar("gerente2@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gA, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(cs, idOf, 1, idRes);
+    auto veUma = [](ServicoRetiradas& s) { return s.listar().size() == 1; };
+    verificarCopiaCompartilhaBody<ServicoRetiradas>([&] { return ServicoRetiradas(sis, gA); },
+        [&](ServicoRetiradas& a, ServicoRetiradas& b) { return veUma(a) && veUma(b); });
 }
 
 void unit_ServicoRetiradas_assignmentOperator(void) {
@@ -46,6 +58,18 @@ void unit_ServicoRetiradas_assignmentOperator(void) {
     ServicoRetiradas atribuido;
     atribuido = ServicoRetiradas(sistema, sistema.entrar("gerente@savefood.demo", "gerente123"));
     assert(atribuido.confirmar(id, ENTREGA));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gA = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao gB = sis.entrar("gerente2@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gA, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(cs, idOf, 1, idRes);
+    auto veUma = [](ServicoRetiradas& s) { return s.listar().size() == 1; };
+    verificarAtribuicaoCompartilhaBody<ServicoRetiradas>([&] { return ServicoRetiradas(sis, gB); },
+        [&] { return ServicoRetiradas(sis, gA); },
+        [&](ServicoRetiradas& a, ServicoRetiradas& b) { return veUma(a) && veUma(b); });
 }
 
 void unit_ServicoRetiradas_destructor(void) {
@@ -57,6 +81,15 @@ void unit_ServicoRetiradas_destructor(void) {
         assert(temporario.confirmar(id, ENTREGA));
     }
     assert(sistema.listarReservas(g).front().retiradaConfirmada());
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gA = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao gB = sis.entrar("gerente2@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gA, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(cs, idOf, 1, idRes);
+    verificarDestrutorLiberaBody<ServicoRetiradas>([&] { return ServicoRetiradas(sis, gA); });
 }
 
 void unit_ServicoRetiradas_listar(void) {

@@ -10,6 +10,7 @@
 #include <cmath>
 #include <thread>
 #include "unit_SistemaSaveFood.h"
+#include "apoio_handle_body.h"
 #include "../../src/nucleo/system.h"
 
 namespace {
@@ -40,43 +41,52 @@ void unit_SistemaSaveFood_constructor(void) {
 }
 
 void unit_SistemaSaveFood_copyConstructor(void) {
+    verificarCopiaCompartilhaBody<SistemaSaveFood>(
+        [] { return SistemaSaveFood(); },
+        [](SistemaSaveFood& a, SistemaSaveFood& b) {
+            // Uma sessao aberta em um handle vale no outro: e o mesmo sistema.
+            Sessao g = a.entrar(EMAIL_GERENTE_A, SENHA_GERENTE);
+            const bool mesmo = b.permitir(g, Perfil::Gerente, 1);
+            a.sair(g);
+            return mesmo;
+        });
     SistemaSaveFood original;
     Sessao g = original.entrar(EMAIL_GERENTE_A, SENHA_GERENTE);
     Sessao c = original.entrar(EMAIL_CONSUMIDOR_1, SENHA_CONSUMIDOR);
     int oferta = publicarMarmita(original, g, 4);
-    assert(oferta > 0);
-
     SistemaSaveFood copia(original);
     int idReserva = 0;
     assert(copia.reservar(c, oferta, 2, idReserva));
-    assert(copia.saldoOferta(g, oferta) == 2);
-    assert(original.saldoOferta(g, oferta) == 4); // original intacto
+    assert(original.saldoOferta(g, oferta) == 2); // a reserva aparece no original
 }
 
 void unit_SistemaSaveFood_assignmentOperator(void) {
-    SistemaSaveFood original;
-    Sessao g = original.entrar(EMAIL_GERENTE_A, SENHA_GERENTE);
-    Sessao c = original.entrar(EMAIL_CONSUMIDOR_1, SENHA_CONSUMIDOR);
-    int oferta = publicarMarmita(original, g, 4);
-
-    SistemaSaveFood atribuido;
-    atribuido = original;
-    int idReserva = 0;
-    assert(atribuido.reservar(c, oferta, 3, idReserva));
-    assert(atribuido.saldoOferta(g, oferta) == 1);
-    assert(original.saldoOferta(g, oferta) == 4);
-
-    atribuido = atribuido; // autoatribuicao nao trava nem perde dados
-    assert(atribuido.saldoOferta(g, oferta) == 1);
+    verificarAtribuicaoCompartilhaBody<SistemaSaveFood>(
+        [] { return SistemaSaveFood(); },
+        [] {
+            SistemaSaveFood s;
+            Sessao g = s.entrar(EMAIL_GERENTE_A, SENHA_GERENTE);
+            publicarMarmita(s, g, 3);
+            s.sair(g);
+            return s;
+        },
+        [](SistemaSaveFood& a, SistemaSaveFood& b) {
+            Sessao g = b.entrar(EMAIL_GERENTE_A, SENHA_GERENTE);
+            const bool mesmo = a.saldoOferta(g, 1) == 3;  // a oferta de s4 e vista por s3
+            b.sair(g);
+            return mesmo;
+        });
 }
 
 void unit_SistemaSaveFood_destructor(void) {
-    SistemaSaveFood original;
-    Sessao g = original.entrar(EMAIL_GERENTE_A, SENHA_GERENTE);
-    int oferta = publicarMarmita(original, g);
-    SistemaSaveFood* copia = new SistemaSaveFood(original);
-    delete copia;
-    assert(original.saldoOferta(g, oferta) == 5);
+    // O body do sistema (com restaurantes, usuarios e ofertas) so e liberado
+    // quando o ultimo handle e destruido.
+    verificarDestrutorLiberaBody<SistemaSaveFood>([] {
+        SistemaSaveFood s;
+        Sessao g = s.entrar(EMAIL_GERENTE_A, SENHA_GERENTE);
+        publicarMarmita(s, g);
+        return s;
+    });
 }
 
 void unit_SistemaSaveFood_entrar(void) {
@@ -151,6 +161,10 @@ void unit_SistemaSaveFood_consultarOfertas(void) {
     // Gerente e sessao invalida nao consultam o catalogo.
     assert(s.consultarOfertas(g).empty());
     assert(s.consultarOfertas(Sessao()).empty());
+    // Os itens do catalogo sao clones: nao dao acesso ao estado interno.
+    auto catalogo = s.consultarOfertas(c1);
+    assert(catalogo.front().reservar(5));
+    assert(s.saldoOferta(g, marmita) == 5);
 }
 
 void unit_SistemaSaveFood_detalhesOferta(void) {
@@ -172,6 +186,13 @@ void unit_SistemaSaveFood_detalhesOferta(void) {
     assert(!s.detalhesOferta(c, oferta, encontrada));   // esgotada: consumidor nao ve
     assert(s.detalhesOferta(gA, oferta, encontrada));   // dono continua vendo
     assert(encontrada.quantidadeDisponivel() == 0);
+    // Handle/Body: o sistema entrega um clone; alterar o objeto recebido nao
+    // altera o estoque interno (que so muda por reservar(), com a trava).
+    int outra = publicarMarmita(s, gA, 5);
+    Oferta recebida;
+    assert(s.detalhesOferta(c, outra, recebida));
+    assert(recebida.reservar(5));
+    assert(s.saldoOferta(gA, outra) == 5);
 }
 
 void unit_SistemaSaveFood_reservar(void) {
@@ -274,6 +295,12 @@ void unit_SistemaSaveFood_minhasReservas(void) {
     assert(minhas.size() == 1 && minhas.front().situacao() == EstadoReserva::Cancelada);
     assert(s.minhasReservas(g).empty());
     assert(s.minhasReservas(Sessao()).empty());
+    // As reservas devolvidas sao clones: cancelar a copia nao cancela a reserva.
+    int id3 = 0;
+    assert(s.reservar(c2, oferta, 1, id3));
+    auto deC2 = s.minhasReservas(c2);
+    assert(deC2.back().cancelar());
+    assert(s.minhasReservas(c2).back().situacao() == EstadoReserva::Pendente);
 }
 
 void unit_SistemaSaveFood_permitir(void) {
@@ -305,6 +332,10 @@ void unit_SistemaSaveFood_listarReservas(void) {
     assert(listaA.size() == 1 && listaA.front().id() == idA);
     assert(listaB.size() == 1 && listaB.front().id() == idB);
     assert(s.listarReservas(c).empty());
+    // Clones tambem para o gerente: confirmar a copia nao altera o sistema.
+    auto copiaA = s.listarReservas(gA);
+    assert(copiaA.front().confirmarRetirada(1, 0.5, 12.0));
+    assert(s.listarReservas(gA).front().situacao() == EstadoReserva::Pendente);
 }
 
 void unit_SistemaSaveFood_confirmarRetirada(void) {

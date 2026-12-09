@@ -12,6 +12,8 @@ void unit_Reserva_copyConstructor(void);
 void unit_Reserva_assignmentOperator(void);
 /** @brief Testa o destrutor: destruir o original nao afeta a copia. */
 void unit_Reserva_destructor(void);
+/** @brief Testa Reserva::clonar() (copia independente, com body proprio). */
+void unit_Reserva_clonar(void);
 /** @brief Testa Reserva::cancelar(). */
 void unit_Reserva_cancelar(void);
 /** @brief Testa Reserva::confirmarRetirada(). */

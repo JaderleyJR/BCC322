@@ -5,9 +5,15 @@
  * run_unit_test_...() correspondente. Um assert que falhe interrompe o
  * programa e informa o arquivo, a linha e a condicao violada.
  */
+#include <assert.h>
 #include <iostream>
 
+#include "../../src/dominio/contadorHandleBody.h"
+
 #include "unit_tests.h"
+#include "unit_Handle.h"
+#include "unit_Body.h"
+#include "unit_ContadorHandleBody.h"
 #include "unit_Restaurante.h"
 #include "unit_Usuario.h"
 #include "unit_Sessao.h"
@@ -33,6 +39,9 @@ int main() {
     std::cout << "=== SaveFood - testes unitarios ===\n";
 
     run_unit_test_globals();               std::cout << "[OK] globals\n";
+    run_unit_test_Body();                  std::cout << "[OK] Body\n";
+    run_unit_test_Handle();                std::cout << "[OK] Handle\n";
+    run_unit_test_ContadorHandleBody();    std::cout << "[OK] ContadorHandleBody\n";
     run_unit_test_Restaurante();           std::cout << "[OK] Restaurante\n";
     run_unit_test_Usuario();               std::cout << "[OK] Usuario\n";
     run_unit_test_Sessao();                std::cout << "[OK] Sessao\n";
@@ -48,6 +57,15 @@ int main() {
     run_unit_test_ServicoIndicadores();    std::cout << "[OK] ServicoIndicadores\n";
     run_unit_test_FabricaSistema();        std::cout << "[OK] FabricaSistema\n";
     run_unit_test_FabricaServicos();       std::cout << "[OK] FabricaServicos\n";
+
+    // Relatorio final, como no main.cpp do professor: todos os objetos dos
+    // testes ja foram destruidos, entao nenhum handle ou body pode sobrar.
+    std::cout << "Created handles: " << ContadorHandleBody::numHandleCreated() << '\n'
+              << "Deleted handles: " << ContadorHandleBody::numHandleDeleted() << '\n'
+              << "Created bodies: " << ContadorHandleBody::numBodyCreated() << '\n'
+              << "Deleted bodies: " << ContadorHandleBody::numBodyDeleted() << '\n';
+    assert(ContadorHandleBody::numHandleCreated() == ContadorHandleBody::numHandleDeleted());
+    assert(ContadorHandleBody::numBodyCreated() == ContadorHandleBody::numBodyDeleted());
 
     std::cout << "Todos os testes unitarios passaram.\n";
     return 0;

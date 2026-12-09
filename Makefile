@@ -21,7 +21,7 @@ LIBS         = $(LIB_DOMINIO) $(LIB_NUCLEO) $(LIB_SERVICOS)
 LINK_LIBS    = -Lbin -lsavefood_servicos -lsavefood_nucleo -lsavefood_dominio $(RPATH)
 
 EXPORTACAO       = src/exportacao.h
-FONTES_DOMINIO   = src/dominio/model.cpp
+FONTES_DOMINIO   = src/dominio/model.cpp src/dominio/contadorHandleBody.cpp
 FONTES_NUCLEO    = src/nucleo/system.cpp src/nucleo/fabrica_sistema.cpp
 FONTES_SERVICOS  = src/servicos/services.cpp src/servicos/fabrica_servicos.cpp
 FONTES_APRESENT  = src/apresentacao/flow.cpp

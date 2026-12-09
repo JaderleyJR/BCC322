@@ -12,6 +12,8 @@ void unit_Oferta_copyConstructor(void);
 void unit_Oferta_assignmentOperator(void);
 /** @brief Testa o destrutor: destruir o original nao afeta a copia. */
 void unit_Oferta_destructor(void);
+/** @brief Testa Oferta::clonar() (copia independente, com body proprio). */
+void unit_Oferta_clonar(void);
 /** @brief Testa Oferta::valida(). */
 void unit_Oferta_valida(void);
 /** @brief Testa Oferta::reservar(). */

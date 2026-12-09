@@ -1,11 +1,13 @@
 /** @file
  * @brief Ponto de entrada do SaveFood (camada de apresentacao).
  *
- * O programa principal nao conhece nenhuma classe concreta: o sistema e
+ * O programa principal nao conhece nenhuma classe concreta (so le os
+ * contadores de depuracao do Handle/Body): o sistema e
  * criado pela FabricaSistema e os servicos pela FabricaServicos, cada um
  * implementado em sua propria biblioteca compartilhada.
  */
 #include "apresentacao/flow.h"
+#include "dominio/contadorHandleBody.h"
 
 #include <exception>
 #include <iostream>
@@ -16,9 +18,16 @@
  */
 int main() {
     try {
-        std::cout << "=== SaveFood - demonstracao da Sprint 7 (arquitetura em camadas) ===\n";
-        std::unique_ptr<ISistemaSaveFood> sistema = FabricaSistema::criarSistema();
-        executarDemonstracao(*sistema, std::cout);
+        std::cout << "=== SaveFood - demonstracao (camadas + Handle/Body) ===\n";
+        {
+            std::unique_ptr<ISistemaSaveFood> sistema = FabricaSistema::criarSistema();
+            executarDemonstracao(*sistema, std::cout);
+        }   // o sistema e destruido aqui: todos os bodies devem ser liberados
+        // Relatorio do idioma Handle/Body, como no main.cpp do professor.
+        std::cout << "Created handles: " << ContadorHandleBody::numHandleCreated() << '\n'
+                  << "Deleted handles: " << ContadorHandleBody::numHandleDeleted() << '\n'
+                  << "Created bodies: " << ContadorHandleBody::numBodyCreated() << '\n'
+                  << "Deleted bodies: " << ContadorHandleBody::numBodyDeleted() << '\n';
         return 0;
     } catch (const std::exception& erro) {
         std::cerr << "Erro: " << erro.what() << '\n';

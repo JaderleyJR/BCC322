@@ -4,6 +4,7 @@
 #include <assert.h>
 #include <cmath>
 #include "unit_ServicoIndicadores.h"
+#include "apoio_handle_body.h"
 #include "../../src/servicos/services.h"
 #include "../../src/nucleo/system.h"  // teste de caixa-branca: usa a classe concreta
 
@@ -38,6 +39,18 @@ void unit_ServicoIndicadores_copyConstructor(void) {
     ServicoIndicadores original(sistema, sistema.entrar("gerente@savefood.demo", "gerente123"));
     ServicoIndicadores copia(original);
     assert(quase(copia.obterResumo().pesoAproveitadoKg, 1.0));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gA = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao gB = sis.entrar("gerente2@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gA, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(cs, idOf, 2, idRes);
+    sis.confirmarRetirada(gA, idRes, 2, 1.0, 24.0);
+    auto ve24 = [](ServicoIndicadores& s) { return quase(s.obterResumo().receitaBrutaReais, 24.0); };
+    verificarCopiaCompartilhaBody<ServicoIndicadores>([&] { return ServicoIndicadores(sis, gA); },
+        [&](ServicoIndicadores& a, ServicoIndicadores& b) { return ve24(a) && ve24(b); });
 }
 
 void unit_ServicoIndicadores_assignmentOperator(void) {
@@ -46,6 +59,19 @@ void unit_ServicoIndicadores_assignmentOperator(void) {
     ServicoIndicadores atribuido;
     atribuido = ServicoIndicadores(sistema, sistema.entrar("gerente@savefood.demo", "gerente123"));
     assert(quase(atribuido.obterResumo().pesoAproveitadoKg, 1.0));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gA = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao gB = sis.entrar("gerente2@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gA, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(cs, idOf, 2, idRes);
+    sis.confirmarRetirada(gA, idRes, 2, 1.0, 24.0);
+    auto ve24 = [](ServicoIndicadores& s) { return quase(s.obterResumo().receitaBrutaReais, 24.0); };
+    verificarAtribuicaoCompartilhaBody<ServicoIndicadores>([&] { return ServicoIndicadores(sis, gB); },
+        [&] { return ServicoIndicadores(sis, gA); },
+        [&](ServicoIndicadores& a, ServicoIndicadores& b) { return ve24(a) && ve24(b); });
 }
 
 void unit_ServicoIndicadores_destructor(void) {
@@ -55,6 +81,16 @@ void unit_ServicoIndicadores_destructor(void) {
     ServicoIndicadores* temporario = new ServicoIndicadores(sistema, g);
     delete temporario;
     assert(quase(sistema.obterResumo(g).receitaBrutaReais, 24.0));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gA = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao gB = sis.entrar("gerente2@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    int idOf = sis.publicarOferta(gA, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    int idRes = 0;
+    sis.reservar(cs, idOf, 2, idRes);
+    sis.confirmarRetirada(gA, idRes, 2, 1.0, 24.0);
+    verificarDestrutorLiberaBody<ServicoIndicadores>([&] { return ServicoIndicadores(sis, gA); });
 }
 
 void unit_ServicoIndicadores_obterResumo(void) {

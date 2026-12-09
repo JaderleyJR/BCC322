@@ -3,6 +3,7 @@
  */
 #include <assert.h>
 #include "unit_ServicoAcesso.h"
+#include "apoio_handle_body.h"
 #include "../../src/servicos/services.h"
 #include "../../src/nucleo/system.h"  // teste de caixa-branca: usa a classe concreta
 
@@ -21,6 +22,11 @@ void unit_ServicoAcesso_copyConstructor(void) {
     ServicoAcesso original(sistema);
     ServicoAcesso copia(original);
     assert(copia.permitir(g, Papel::Gerente, 1));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    verificarCopiaCompartilhaBody<ServicoAcesso>([&] { return ServicoAcesso(sis); },
+        [&](ServicoAcesso& a, ServicoAcesso& b) { return a.permitir(gs, Papel::Gerente) && b.permitir(gs, Papel::Gerente); });
 }
 
 void unit_ServicoAcesso_assignmentOperator(void) {
@@ -29,6 +35,12 @@ void unit_ServicoAcesso_assignmentOperator(void) {
     ServicoAcesso atribuido;
     atribuido = ServicoAcesso(sistema);
     assert(atribuido.permitir(c, Papel::Consumidor));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    verificarAtribuicaoCompartilhaBody<ServicoAcesso>([] { return ServicoAcesso(); },
+        [&] { return ServicoAcesso(sis); },
+        [&](ServicoAcesso& a, ServicoAcesso& b) { return a.permitir(gs, Papel::Gerente) && b.permitir(gs, Papel::Gerente); });
 }
 
 void unit_ServicoAcesso_destructor(void) {
@@ -37,6 +49,10 @@ void unit_ServicoAcesso_destructor(void) {
     ServicoAcesso* acesso = new ServicoAcesso(sistema);
     delete acesso;
     assert(sistema.permitir(c, Perfil::Consumidor));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    verificarDestrutorLiberaBody<ServicoAcesso>([&] { return ServicoAcesso(sis); });
 }
 
 void unit_ServicoAcesso_permitir(void) {

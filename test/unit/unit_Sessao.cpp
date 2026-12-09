@@ -6,6 +6,7 @@
  */
 #include <assert.h>
 #include "unit_Sessao.h"
+#include "apoio_handle_body.h"
 #include "../../src/nucleo/system.h"
 
 void unit_Sessao_constructor(void) {
@@ -20,30 +21,39 @@ void unit_Sessao_constructor(void) {
 
 void unit_Sessao_copyConstructor(void) {
     SistemaSaveFood sistema;
+    verificarCopiaCompartilhaBody<Sessao>(
+        [&] { return sistema.entrar("gerente@savefood.demo", "gerente123"); },
+        [&](const Sessao& a, const Sessao& b) {
+            return a.ativa() && b.ativa() && sistema.permitir(a, Perfil::Gerente, 1);
+        });
+    // Encerrar uma copia encerra todas: o estado esta no body compartilhado.
     Sessao original = sistema.entrar("gerente@savefood.demo", "gerente123");
     Sessao copia(original);
-    assert(copia.ativa());
-    // A copia identifica o mesmo usuario perante o sistema.
-    assert(sistema.permitir(copia, Perfil::Gerente, 1));
+    assert(sistema.sair(copia));
+    assert(!original.ativa());
 }
 
 void unit_Sessao_assignmentOperator(void) {
     SistemaSaveFood sistema;
-    Sessao original = sistema.entrar("gerente@savefood.demo", "gerente123");
-    Sessao atribuida;
-    assert(!atribuida.ativa());
-    atribuida = original;
-    assert(atribuida.ativa());
-    assert(sistema.permitir(atribuida, Perfil::Gerente));
+    verificarAtribuicaoCompartilhaBody<Sessao>(
+        [&] { return sistema.entrar("gerente@savefood.demo", "gerente123"); },
+        [&] { return sistema.entrar("consumidor@savefood.demo", "consumidor123"); },
+        [&](const Sessao& a, const Sessao& b) {
+            // s3 passou a ser a sessao do consumidor (a de s4).
+            return a.ativa() && sistema.permitir(a, Perfil::Consumidor) &&
+                   !sistema.permitir(a, Perfil::Gerente) && b.ativa();
+        });
 }
 
 void unit_Sessao_destructor(void) {
     SistemaSaveFood sistema;
+    verificarDestrutorLiberaBody<Sessao>(
+        [&] { return sistema.entrar("consumidor@savefood.demo", "consumidor123"); });
+    // Destruir uma copia nao encerra a sessao no sistema.
     Sessao original = sistema.entrar("consumidor@savefood.demo", "consumidor123");
     Sessao* copia = new Sessao(original);
     delete copia;
-    assert(original.ativa());
-    assert(sistema.permitir(original, Perfil::Consumidor));
+    assert(original.ativa() && sistema.permitir(original, Perfil::Consumidor));
 }
 
 void unit_Sessao_ativa(void) {

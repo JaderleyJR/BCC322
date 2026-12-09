@@ -3,6 +3,7 @@
  */
 #include <assert.h>
 #include "unit_Restaurante.h"
+#include "apoio_handle_body.h"
 #include "../../src/dominio/model.h"
 
 void unit_Restaurante_constructor(void) {
@@ -16,29 +17,22 @@ void unit_Restaurante_constructor(void) {
 }
 
 void unit_Restaurante_copyConstructor(void) {
-    Restaurante original(2, "Restaurante B");
-    Restaurante copia(original);
-    assert(copia.id() == 2);
-    assert(copia.nome() == "Restaurante B");
+    // A copia nao duplica os dados: compartilha o mesmo body.
+    verificarCopiaCompartilhaBody<Restaurante>(
+        [] { return Restaurante(2, "Restaurante B"); },
+        [](const Restaurante& a, const Restaurante& b) { return a.id() == b.id() && &a.nome() == &b.nome(); });
 }
 
 void unit_Restaurante_assignmentOperator(void) {
-    Restaurante original(3, "Restaurante C");
-    Restaurante atribuido;
-    atribuido = original;
-    assert(atribuido.id() == 3);
-    assert(atribuido.nome() == "Restaurante C");
-
-    atribuido = atribuido; // autoatribuicao preserva os dados
-    assert(atribuido.id() == 3);
+    // Roteiro s3 = s4 / s3 = s3 do professor.
+    verificarAtribuicaoCompartilhaBody<Restaurante>(
+        [] { return Restaurante(3, "tiago"); },
+        [] { return Restaurante(4, "antonio"); },
+        [](const Restaurante& a, const Restaurante& b) { return a.nome() == "antonio" && &a.nome() == &b.nome(); });
 }
 
 void unit_Restaurante_destructor(void) {
-    Restaurante* original = new Restaurante(4, "Restaurante D");
-    Restaurante copia(*original);
-    delete original;
-    assert(copia.id() == 4);
-    assert(copia.nome() == "Restaurante D");
+    verificarDestrutorLiberaBody<Restaurante>([] { return Restaurante(4, "Restaurante D"); });
 }
 
 void unit_Restaurante_id(void) {

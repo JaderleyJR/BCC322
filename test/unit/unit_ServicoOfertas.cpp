@@ -3,6 +3,7 @@
  */
 #include <assert.h>
 #include "unit_ServicoOfertas.h"
+#include "apoio_handle_body.h"
 #include "../../src/servicos/services.h"
 #include "../../src/nucleo/system.h"  // teste de caixa-branca: usa a classe concreta
 
@@ -31,6 +32,14 @@ void unit_ServicoOfertas_copyConstructor(void) {
     ServicoOfertas copia(original);
     Oferta vista;
     assert(copia.detalhes(publicada.id(), vista)); // mesmo sistema e mesma sessao
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    sis.publicarOferta(gs, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    auto veCatalogo = [](ServicoOfertas& s) { return s.consultar(FiltroOferta{}).size() == 1; };
+    verificarCopiaCompartilhaBody<ServicoOfertas>([&] { return ServicoOfertas(sis, cs); },
+        [&](ServicoOfertas& a, ServicoOfertas& b) { return veCatalogo(a) && veCatalogo(b); });
 }
 
 void unit_ServicoOfertas_assignmentOperator(void) {
@@ -41,6 +50,15 @@ void unit_ServicoOfertas_assignmentOperator(void) {
     assert(!atribuido.publicar(MARMITA, o));
     atribuido = ServicoOfertas(sistema, g);
     assert(atribuido.publicar(MARMITA, o));
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    sis.publicarOferta(gs, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    auto veCatalogo = [](ServicoOfertas& s) { return s.consultar(FiltroOferta{}).size() == 1; };
+    verificarAtribuicaoCompartilhaBody<ServicoOfertas>([&] { return ServicoOfertas(sis, gs); },
+        [&] { return ServicoOfertas(sis, cs); },
+        [&](ServicoOfertas& a, ServicoOfertas& b) { return veCatalogo(a) && veCatalogo(b); });
 }
 
 void unit_ServicoOfertas_destructor(void) {
@@ -52,6 +70,12 @@ void unit_ServicoOfertas_destructor(void) {
         assert(temporario.publicar(MARMITA, publicada));
     }
     assert(sistema.saldoOferta(g, publicada.id()) == 5); // oferta permanece no sistema
+    // Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).
+    SistemaSaveFood sis;
+    Sessao gs = sis.entrar("gerente@savefood.demo", "gerente123");
+    Sessao cs = sis.entrar("consumidor@savefood.demo", "consumidor123");
+    sis.publicarOferta(gs, "Marmita", 5, 2.5, 12.0, "18h-19h");
+    verificarDestrutorLiberaBody<ServicoOfertas>([&] { return ServicoOfertas(sis, cs); });
 }
 
 void unit_ServicoOfertas_publicar(void) {
