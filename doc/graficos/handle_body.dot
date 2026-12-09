@@ -1,0 +1,31 @@
+digraph HandleBody {
+  graph [rankdir=TB, bgcolor="white", pad=.35, nodesep=.45, ranksep=.6, fontname="Arial", fontsize=18,
+         label="SaveFood - Handle/Body (Bridge) com o template do professor", labelloc=t];
+  node [shape=record, style=filled, fontname="Arial", fontsize=10, color="#475569"];
+  edge [color="#475569", arrowsize=.7, fontname="Arial", fontsize=9];
+
+  subgraph cluster_tpl { label="Template (src/dominio/handleBody.h)"; style="rounded,filled"; fillcolor="#f8fafc"; color="#94a3b8";
+    Handle [label="{Handle\<T\>|# pImpl_ : T*\l|+ Handle() : new T, attach\l+ Handle(const Handle&) : attach\l+ operator= : attach/detach\l+ ~Handle() : detach\l}", fillcolor="#e2e8f0"];
+    Body [label="{Body|- refCount_ : int\l|+ attach()\l+ detach() : delete this em zero\l+ refCount()\l}", fillcolor="#e2e8f0"];
+  }
+
+  subgraph cluster_pub { label="Cabecalhos publicos: a abstracao que os clientes usam"; style="rounded,filled"; fillcolor="#eff6ff"; color="#93c5fd";
+    ISis [label="{\<\<interface\>\>\nISistemaSaveFood|entrar() reservar() ...\l}", fillcolor="#bfdbfe", style="filled,dashed"];
+    Sis [label="{SistemaSaveFood (handle)|so delega: pImpl_-\>reservar(...)\l}", fillcolor="#93c5fd"];
+    Of [label="{Oferta (handle)|reservar() id() clonar()\l}", fillcolor="#fde68a"];
+  }
+
+  subgraph cluster_priv { label="Somente nos .cpp de cada componente: a implementacao escondida"; style="rounded,filled"; fillcolor="#f0fdf4"; color="#86efac";
+    SisB [label="{SistemaSaveFoodBody|mutex_, ofertas_, reservas_ ...\l|regras + trava\l}", fillcolor="#bbf7d0"];
+    OfB [label="{OfertaBody|Estado e_ (copiavel)\l|valida() reservar() copiarDe()\l}", fillcolor="#bbf7d0"];
+  }
+
+  Sis -> ISis [arrowhead=empty, style=dashed, label=" implementa"];
+  Sis -> Handle [arrowhead=empty, label=" Handle\<SistemaSaveFoodBody\>"];
+  Of -> Handle [arrowhead=empty, label=" Handle\<OfertaBody\>"];
+  SisB -> Body [arrowhead=empty];
+  OfB -> Body [arrowhead=empty];
+  Sis -> SisB [label=" pImpl_", style=bold, color="#16a34a"];
+  Of -> OfB [label=" pImpl_", style=bold, color="#16a34a"];
+  SisB -> Of [label=" guarda handles;\n devolve clonar()", style=dashed];
+}
