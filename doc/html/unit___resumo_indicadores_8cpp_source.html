@@ -1,0 +1,192 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Código-Fonte de test/unit/unit_ResumoIndicadores.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___resumo_indicadores_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_ResumoIndicadores.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit___resumo_indicadores_8cpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;assert.h&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="unit___resumo_indicadores_8h.html">unit_ResumoIndicadores.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="model_8h.html">../../src/dominio/model.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="foldopen" id="foldopen00008" data-start="{" data-end="}">
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="unit___resumo_indicadores_8cpp.html#ade0d78282026a06a0b9188f7d9ec5fba">    8</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#ade0d78282026a06a0b9188f7d9ec5fba">unit_ResumoIndicadores_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> r;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    assert(r.<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a> == 0.0);</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    assert(r.<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a> == 0.0);</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>}</div>
+</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="}">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="unit___resumo_indicadores_8cpp.html#a0a1c417b1598221911853461622bf36c">   14</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#a0a1c417b1598221911853461622bf36c">unit_ResumoIndicadores_copyConstructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> original;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    original.<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a> = 1.5;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    original.<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a> = 36.0;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> copia(original);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    assert(copia.<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a> == 1.5);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    assert(copia.<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a> == 36.0);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
+</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="}">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="unit___resumo_indicadores_8cpp.html#a166b2e5b449dd24740b3ba65dd5bcbfd">   23</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#a166b2e5b449dd24740b3ba65dd5bcbfd">unit_ResumoIndicadores_assignmentOperator</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> original;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    original.<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a> = 2.0;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    original.<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a> = 48.0;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> atribuido;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    atribuido = original;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    assert(atribuido.<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a> == 2.0);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    assert(atribuido.<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a> == 48.0);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="unit___resumo_indicadores_8cpp.html#a44359c68fda9cdd6cecd52f33c5dd1f8">   33</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#a44359c68fda9cdd6cecd52f33c5dd1f8">unit_ResumoIndicadores_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a>* original = <span class="keyword">new</span> <a class="code hl_function" href="struct_resumo_indicadores.html#aba354dffabc054cbd2f6665488109861">ResumoIndicadores</a>();</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    original-&gt;<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a> = 10.0;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> copia(*original);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">delete</span> original;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    assert(copia.<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a> == 10.0);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>}</div>
+</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="foldopen" id="foldopen00041" data-start="{" data-end="}">
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="unit___resumo_indicadores_8cpp.html#ae50e53f3195ba90c8883a0329a6cdf0b">   41</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#ae50e53f3195ba90c8883a0329a6cdf0b">run_unit_test_ResumoIndicadores</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#ade0d78282026a06a0b9188f7d9ec5fba">unit_ResumoIndicadores_constructor</a>();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#a0a1c417b1598221911853461622bf36c">unit_ResumoIndicadores_copyConstructor</a>();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#a166b2e5b449dd24740b3ba65dd5bcbfd">unit_ResumoIndicadores_assignmentOperator</a>();</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_function" href="unit___resumo_indicadores_8cpp.html#a44359c68fda9cdd6cecd52f33c5dd1f8">unit_ResumoIndicadores_destructor</a>();</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>}</div>
+</div>
+<div class="ttc" id="amodel_8h_html"><div class="ttname"><a href="model_8h.html">model.h</a></div><div class="ttdoc">Classes do dominio, perfis e estados.</div></div>
+<div class="ttc" id="astruct_resumo_indicadores_html"><div class="ttname"><a href="struct_resumo_indicadores.html">ResumoIndicadores</a></div><div class="ttdoc">Totais de peso e receita de retiradas confirmadas.</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00216">model.h:216</a></div></div>
+<div class="ttc" id="astruct_resumo_indicadores_html_a23d3a47acd46b6427e99811244cbb4fe"><div class="ttname"><a href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">ResumoIndicadores::pesoAproveitadoKg</a></div><div class="ttdeci">double pesoAproveitadoKg</div><div class="ttdoc">Peso aproveitado em kg.</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00218">model.h:218</a></div></div>
+<div class="ttc" id="astruct_resumo_indicadores_html_a54de84b7ee8dffef97d284f017c77116"><div class="ttname"><a href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">ResumoIndicadores::receitaBrutaReais</a></div><div class="ttdeci">double receitaBrutaReais</div><div class="ttdoc">Receita bruta em reais.</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00220">model.h:220</a></div></div>
+<div class="ttc" id="astruct_resumo_indicadores_html_aba354dffabc054cbd2f6665488109861"><div class="ttname"><a href="struct_resumo_indicadores.html#aba354dffabc054cbd2f6665488109861">ResumoIndicadores::ResumoIndicadores</a></div><div class="ttdeci">ResumoIndicadores()=default</div><div class="ttdoc">Construtor padrao.</div></div>
+<div class="ttc" id="aunit___resumo_indicadores_8cpp_html_a0a1c417b1598221911853461622bf36c"><div class="ttname"><a href="unit___resumo_indicadores_8cpp.html#a0a1c417b1598221911853461622bf36c">unit_ResumoIndicadores_copyConstructor</a></div><div class="ttdeci">void unit_ResumoIndicadores_copyConstructor(void)</div><div class="ttdoc">Testa o construtor de copia.</div><div class="ttdef"><b>Definição</b> <a href="#l00014">unit_ResumoIndicadores.cpp:14</a></div></div>
+<div class="ttc" id="aunit___resumo_indicadores_8cpp_html_a166b2e5b449dd24740b3ba65dd5bcbfd"><div class="ttname"><a href="unit___resumo_indicadores_8cpp.html#a166b2e5b449dd24740b3ba65dd5bcbfd">unit_ResumoIndicadores_assignmentOperator</a></div><div class="ttdeci">void unit_ResumoIndicadores_assignmentOperator(void)</div><div class="ttdoc">Testa o operador de atribuicao por copia.</div><div class="ttdef"><b>Definição</b> <a href="#l00023">unit_ResumoIndicadores.cpp:23</a></div></div>
+<div class="ttc" id="aunit___resumo_indicadores_8cpp_html_a44359c68fda9cdd6cecd52f33c5dd1f8"><div class="ttname"><a href="unit___resumo_indicadores_8cpp.html#a44359c68fda9cdd6cecd52f33c5dd1f8">unit_ResumoIndicadores_destructor</a></div><div class="ttdeci">void unit_ResumoIndicadores_destructor(void)</div><div class="ttdoc">Testa o destrutor: destruir o original nao afeta a copia.</div><div class="ttdef"><b>Definição</b> <a href="#l00033">unit_ResumoIndicadores.cpp:33</a></div></div>
+<div class="ttc" id="aunit___resumo_indicadores_8cpp_html_ade0d78282026a06a0b9188f7d9ec5fba"><div class="ttname"><a href="unit___resumo_indicadores_8cpp.html#ade0d78282026a06a0b9188f7d9ec5fba">unit_ResumoIndicadores_constructor</a></div><div class="ttdeci">void unit_ResumoIndicadores_constructor(void)</div><div class="ttdoc">Testa o construtor padrao (indicadores zerados).</div><div class="ttdef"><b>Definição</b> <a href="#l00008">unit_ResumoIndicadores.cpp:8</a></div></div>
+<div class="ttc" id="aunit___resumo_indicadores_8cpp_html_ae50e53f3195ba90c8883a0329a6cdf0b"><div class="ttname"><a href="unit___resumo_indicadores_8cpp.html#ae50e53f3195ba90c8883a0329a6cdf0b">run_unit_test_ResumoIndicadores</a></div><div class="ttdeci">void run_unit_test_ResumoIndicadores(void)</div><div class="ttdoc">Executa todos os testes unitarios de ResumoIndicadores.</div><div class="ttdef"><b>Definição</b> <a href="#l00041">unit_ResumoIndicadores.cpp:41</a></div></div>
+<div class="ttc" id="aunit___resumo_indicadores_8h_html"><div class="ttname"><a href="unit___resumo_indicadores_8h.html">unit_ResumoIndicadores.h</a></div><div class="ttdoc">Assinaturas dos testes unitarios de ResumoIndicadores.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___resumo_indicadores_8cpp.html">unit_ResumoIndicadores.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

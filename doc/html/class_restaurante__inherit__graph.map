@@ -1,0 +1,5 @@
+<map id="Restaurante" name="Restaurante">
+<area shape="rect" id="Node000001" title="Estabelecimento responsavel pelas ofertas comerciais (handle)." alt="" coords="38,165,149,363"/>
+<area shape="rect" id="Node000002" href="$class_handle.html" title=" " alt="" coords="5,5,182,117"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,130,96,166,91,165,93,135"/>
+</map>

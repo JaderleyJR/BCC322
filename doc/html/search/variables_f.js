@@ -1,0 +1,10 @@
+var searchData=
+[
+  ['sessao_0',['sessao',['../struct_sistema_composto_body_1_1_destino.html#a469aa3abd4064fd653199095eaafcb1c',1,'SistemaCompostoBody::Destino']]],
+  ['sessao_5f_1',['sessao_',['../class_servico_ofertas_body.html#a19b133252efdf252bfc4ed24f42dff70',1,'ServicoOfertasBody::sessao_'],['../class_servico_reservas_body.html#a8c113b0b3c91bc958c78d0e0e0b4668b',1,'ServicoReservasBody::sessao_'],['../class_servico_retiradas_body.html#abeecb923bdd3fe9d0fea9ed36ee503df',1,'ServicoRetiradasBody::sessao_'],['../class_servico_indicadores_body.html#ad7e7d6315bc16aa66f171ea03aad4a02',1,'ServicoIndicadoresBody::sessao_']]],
+  ['sessoes_5f_2',['sessoes_',['../class_sistema_composto_body.html#a21222e3f83881d260cb3df88ebe73fa1',1,'SistemaCompostoBody']]],
+  ['sessoesativas_5f_3',['sessoesAtivas_',['../class_sistema_save_food_body.html#a793fe2e75d2beb42ba89c10cdc62dc84',1,'SistemaSaveFoodBody']]],
+  ['sistema_4',['sistema',['../struct_sistema_composto_body_1_1_filho.html#aab92bf161d65b0a5bac35ab4d449012a',1,'SistemaCompostoBody::Filho::sistema'],['../struct_sistema_composto_body_1_1_destino.html#adfe77a5435b73c4c0fc29de4251d417d',1,'SistemaCompostoBody::Destino::sistema']]],
+  ['sistema_5f_5',['sistema_',['../class_servico_autenticacao_body.html#a0b467d2131364fb08dd4416e98e31c4b',1,'ServicoAutenticacaoBody::sistema_'],['../class_servico_acesso_body.html#a4f80a97c317cf42552838a5637fc7f19',1,'ServicoAcessoBody::sistema_'],['../class_servico_ofertas_body.html#af08326303242bad4416ba5e6367c8682',1,'ServicoOfertasBody::sistema_'],['../class_servico_reservas_body.html#a8a09620c7a14d10b5ac0dd1df26bf8eb',1,'ServicoReservasBody::sistema_'],['../class_servico_retiradas_body.html#a3f703f72f2d43cf7ff9671f46a1914cc',1,'ServicoRetiradasBody::sistema_'],['../class_servico_indicadores_body.html#a106d5aa4539b50f464ffcbb879c2ee1d',1,'ServicoIndicadoresBody::sistema_']]],
+  ['situacao_6',['situacao',['../struct_reserva_body_1_1_estado.html#ae6d596f37b4d6eeb4e4b763a891816f3',1,'ReservaBody::Estado']]]
+];

@@ -1,0 +1,7 @@
+<map id="Gráfico de Hierarquia de Classes" name="Gráfico de Hierarquia de Classes">
+<area shape="rect" id="Node000000" href="$class_handle.html" title=" " alt="" coords="5,5,209,32"/>
+<area shape="rect" id="Node000001" href="$class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body." alt="" coords="257,31,365,57"/>
+<area shape="poly" id="edge23_Node000000_Node000001" title=" " alt="" coords="224,31,259,37,253,37,224,36"/>
+<area shape="rect" id="Node000002" href="$class_i_servico_ofertas.html" title="Contrato de publicacao, pesquisa e detalhamento de ofertas (SB01 e SB02)." alt="" coords="51,56,163,83"/>
+<area shape="poly" id="edge24_Node000002_Node000001" title=" " alt="" coords="178,58,259,50,254,51,179,63"/>
+</map>

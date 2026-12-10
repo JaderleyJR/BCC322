@@ -1,0 +1,29 @@
+<map id="Gráfico de Hierarquia de Classes" name="Gráfico de Hierarquia de Classes">
+<area shape="rect" id="Node000000" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="5,309,57,336"/>
+<area shape="rect" id="Node000001" href="$class_oferta_body.html" title="Body de Oferta: estado e regras de estoque." alt="" coords="147,5,234,32"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="29,294,30,241,40,174,49,138,62,104,80,71,103,42,123,28,148,21,145,25,125,33,106,46,84,74,67,106,54,140,45,175,36,241,34,294"/>
+<area shape="rect" id="Node000002" href="$class_reserva_body.html" title="Body de Reserva: estado e regras de cancelamento e retirada." alt="" coords="140,56,240,83"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="31,294,35,250,47,196,68,141,84,115,103,93,120,81,141,74,138,78,122,85,106,97,88,119,73,143,52,198,40,251,36,295"/>
+<area shape="rect" id="Node000003" href="$class_restaurante_body.html" title="Body de Restaurante: estado e implementacao." alt="" coords="129,107,252,133"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="34,294,41,259,54,219,74,178,103,143,130,129,127,133,106,147,79,181,59,221,46,261,39,295"/>
+<area shape="rect" id="Node000004" href="$class_servico_acesso_body.html" title="Body de ServicoAcesso: estado e implementacao das operacoes." alt="" coords="121,157,260,184"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="39,294,63,243,81,217,103,194,125,182,122,187,106,198,85,220,67,246,44,296"/>
+<area shape="rect" id="Node000005" href="$class_servico_autenticacao_body.html" title="Body de ServicoAutenticacao: estado e implementacao das operacoes." alt="" coords="105,208,276,235"/>
+<area shape="poly" id="edge5_Node000000_Node000005" title=" " alt="" coords="49,295,73,268,103,244,130,233,127,237,106,249,77,272,54,298"/>
+<area shape="rect" id="Node000006" href="$class_servico_indicadores_body.html" title="Body de ServicoIndicadores: estado e implementacao das operacoes." alt="" coords="109,259,272,285"/>
+<area shape="poly" id="edge6_Node000000_Node000006" title=" " alt="" coords="70,307,104,295,143,284,139,288,105,300,73,311"/>
+<area shape="rect" id="Node000007" href="$class_servico_ofertas_body.html" title="Body de ServicoOfertas: estado e implementacao das operacoes." alt="" coords="121,309,260,336"/>
+<area shape="poly" id="edge7_Node000000_Node000007" title=" " alt="" coords="71,320,123,321,119,324,73,325"/>
+<area shape="rect" id="Node000008" href="$class_servico_reservas_body.html" title="Body de ServicoReservas: estado e implementacao das operacoes." alt="" coords="115,360,266,387"/>
+<area shape="poly" id="edge8_Node000000_Node000008" title=" " alt="" coords="70,334,105,345,143,358,139,361,104,351,72,339"/>
+<area shape="rect" id="Node000009" href="$class_servico_retiradas_body.html" title="Body de ServicoRetiradas: estado e implementacao das operacoes." alt="" coords="115,411,266,437"/>
+<area shape="poly" id="edge9_Node000000_Node000009" title=" " alt="" coords="51,346,77,373,106,396,131,409,126,411,103,401,73,377,52,351"/>
+<area shape="rect" id="Node000010" href="$class_sessao_body.html" title="Body de Sessao: estado e implementacao." alt="" coords="143,461,238,488"/>
+<area shape="poly" id="edge10_Node000000_Node000010" title=" " alt="" coords="41,348,67,400,85,425,106,447,124,458,145,466,140,468,121,463,103,451,81,429,63,402,41,353"/>
+<area shape="rect" id="Node000011" href="$class_sistema_composto_body.html" title="Body do SistemaComposto: filhos, sessoes e tabelas de traducao de IDs." alt="" coords="111,512,270,539"/>
+<area shape="poly" id="edge11_Node000000_Node000011" title=" " alt="" coords="36,349,46,385,59,424,79,464,106,498,125,511,119,512,103,502,74,467,54,426,41,386,36,354"/>
+<area shape="rect" id="Node000012" href="$class_sistema_save_food_body.html" title="Body do SistemaSaveFood: dados em memoria, mutex e regras de negocio." alt="" coords="111,563,270,589"/>
+<area shape="poly" id="edge12_Node000000_Node000012" title=" " alt="" coords="33,348,40,394,52,447,73,502,88,527,106,549,123,562,118,562,103,553,84,530,68,504,47,449,35,395,33,354"/>
+<area shape="rect" id="Node000013" href="$class_usuario_body.html" title="Body de Usuario: estado e implementacao." alt="" coords="142,613,238,640"/>
+<area shape="poly" id="edge13_Node000000_Node000013" title=" " alt="" coords="31,349,36,404,45,471,54,506,67,540,84,571,107,599,123,611,144,621,139,621,120,616,103,603,80,574,62,542,49,507,40,472,30,405,31,354"/>
+</map>

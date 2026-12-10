@@ -1,0 +1,5 @@
+<map id="ReservaBody" name="ReservaBody">
+<area shape="rect" id="Node000001" title="Body de Reserva: estado e regras de cancelamento e retirada." alt="" coords="5,251,163,555"/>
+<area shape="rect" id="Node000002" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="41,5,128,203"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,215,87,251,82,251,84,220"/>
+</map>

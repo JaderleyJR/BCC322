@@ -1,0 +1,276 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Código-Fonte de test/unit/unit_ServicoIndicadores.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___servico_indicadores_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_ServicoIndicadores.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit___servico_indicadores_8cpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;assert.h&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="unit___servico_indicadores_8h.html">unit_ServicoIndicadores.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="apoio__handle__body_8h.html">apoio_handle_body.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="services_8h.html">../../src/servicos/services.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="system_8h.html">../../src/nucleo/system.h</a>&quot;</span>  <span class="comment">// teste de caixa-branca: usa a classe concreta</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keywordtype">bool</span> quase(<span class="keywordtype">double</span> a, <span class="keywordtype">double</span> b) { <span class="keywordflow">return</span> std::fabs(a - b) &lt; 1e-9; }</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keywordtype">void</span> prepararRetirada(<a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a>&amp; sistema) {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> g = sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> c = sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;consumidor@savefood.demo&quot;</span>, <span class="stringliteral">&quot;consumidor123&quot;</span>);</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keywordtype">int</span> oferta = sistema.<a class="code hl_function" href="class_sistema_save_food.html#a6a87d4a75f0e2c55280f644e30a2368f">publicarOferta</a>(g, <span class="stringliteral">&quot;Marmita&quot;</span>, 5, 2.5, 12.0, <span class="stringliteral">&quot;18h-19h&quot;</span>);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordtype">int</span> <span class="keywordtype">id</span> = 0;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    sistema.<a class="code hl_function" href="class_sistema_save_food.html#a9d037641d97ae34993cee98da2758740">reservar</a>(c, oferta, 2, <span class="keywordtype">id</span>);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    sistema.<a class="code hl_function" href="class_sistema_save_food.html#a8b926bbff3fcf7a35ee19dc4dbe1fb52">confirmarRetirada</a>(g, <span class="keywordtype">id</span>, 2, 1.0, 24.0);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>}</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>}</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="foldopen" id="foldopen00025" data-start="{" data-end="}">
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="unit___servico_indicadores_8cpp.html#ab763dcbc802370f9e638c884c9785406">   25</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#ab763dcbc802370f9e638c884c9785406">unit_ServicoIndicadores_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a> semSistema;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> vazio = semSistema.<a class="code hl_function" href="class_servico_indicadores.html#a3326245e0f2e19626072269aa7d2bb8d">obterResumo</a>();</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    assert(quase(vazio.<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a>, 0.0) &amp;&amp; quase(vazio.<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a>, 0.0));</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sistema;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    prepararRetirada(sistema);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a> indicadores(sistema, sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>));</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    assert(quase(indicadores.<a class="code hl_function" href="class_servico_indicadores.html#a3326245e0f2e19626072269aa7d2bb8d">obterResumo</a>().<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a>, 24.0));</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>}</div>
+</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="}">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="unit___servico_indicadores_8cpp.html#a977dbe848a5928435f80d1fca5b48248">   36</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#a977dbe848a5928435f80d1fca5b48248">unit_ServicoIndicadores_copyConstructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sistema;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    prepararRetirada(sistema);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a> original(sistema, sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>));</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a> copia(original);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    assert(quase(copia.<a class="code hl_function" href="class_servico_indicadores.html#a3326245e0f2e19626072269aa7d2bb8d">obterResumo</a>().<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a>, 1.0));</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="comment">// Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sis;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> gA = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> gB = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente2@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> cs = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;consumidor@savefood.demo&quot;</span>, <span class="stringliteral">&quot;consumidor123&quot;</span>);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">int</span> idOf = sis.<a class="code hl_function" href="class_sistema_save_food.html#a6a87d4a75f0e2c55280f644e30a2368f">publicarOferta</a>(gA, <span class="stringliteral">&quot;Marmita&quot;</span>, 5, 2.5, 12.0, <span class="stringliteral">&quot;18h-19h&quot;</span>);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordtype">int</span> idRes = 0;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    sis.<a class="code hl_function" href="class_sistema_save_food.html#a9d037641d97ae34993cee98da2758740">reservar</a>(cs, idOf, 2, idRes);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    sis.<a class="code hl_function" href="class_sistema_save_food.html#a8b926bbff3fcf7a35ee19dc4dbe1fb52">confirmarRetirada</a>(gA, idRes, 2, 1.0, 24.0);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keyword">auto</span> ve24 = [](<a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a>&amp; s) { <span class="keywordflow">return</span> quase(s.obterResumo().receitaBrutaReais, 24.0); };</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <a class="code hl_function" href="apoio__handle__body_8h.html#aa8ccf037bf8523829e1aef4dd9e19b6b">verificarCopiaCompartilhaBody&lt;ServicoIndicadores&gt;</a>([&amp;] { <span class="keywordflow">return</span> <a class="code hl_function" href="class_servico_indicadores.html#a11720c31f81cb222fad7b849546f516e">ServicoIndicadores</a>(sis, gA); },</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        [&amp;](<a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a>&amp; a, <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a>&amp; b) { <span class="keywordflow">return</span> ve24(a) &amp;&amp; ve24(b); });</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}</div>
+</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="unit___servico_indicadores_8cpp.html#ab601648a6e03452be2bc696a2dd677a1">   56</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#ab601648a6e03452be2bc696a2dd677a1">unit_ServicoIndicadores_assignmentOperator</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sistema;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    prepararRetirada(sistema);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a> atribuido;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    atribuido = <a class="code hl_function" href="class_servico_indicadores.html#a11720c31f81cb222fad7b849546f516e">ServicoIndicadores</a>(sistema, sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>));</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    assert(quase(atribuido.<a class="code hl_function" href="class_servico_indicadores.html#a3326245e0f2e19626072269aa7d2bb8d">obterResumo</a>().<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a>, 1.0));</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="comment">// Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sis;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> gA = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> gB = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente2@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> cs = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;consumidor@savefood.demo&quot;</span>, <span class="stringliteral">&quot;consumidor123&quot;</span>);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordtype">int</span> idOf = sis.<a class="code hl_function" href="class_sistema_save_food.html#a6a87d4a75f0e2c55280f644e30a2368f">publicarOferta</a>(gA, <span class="stringliteral">&quot;Marmita&quot;</span>, 5, 2.5, 12.0, <span class="stringliteral">&quot;18h-19h&quot;</span>);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="keywordtype">int</span> idRes = 0;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    sis.<a class="code hl_function" href="class_sistema_save_food.html#a9d037641d97ae34993cee98da2758740">reservar</a>(cs, idOf, 2, idRes);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    sis.<a class="code hl_function" href="class_sistema_save_food.html#a8b926bbff3fcf7a35ee19dc4dbe1fb52">confirmarRetirada</a>(gA, idRes, 2, 1.0, 24.0);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    <span class="keyword">auto</span> ve24 = [](<a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a>&amp; s) { <span class="keywordflow">return</span> quase(s.obterResumo().receitaBrutaReais, 24.0); };</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <a class="code hl_function" href="apoio__handle__body_8h.html#afb06534c9385e0f34399e8b3c6d552ea">verificarAtribuicaoCompartilhaBody&lt;ServicoIndicadores&gt;</a>([&amp;] { <span class="keywordflow">return</span> <a class="code hl_function" href="class_servico_indicadores.html#a11720c31f81cb222fad7b849546f516e">ServicoIndicadores</a>(sis, gB); },</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        [&amp;] { <span class="keywordflow">return</span> <a class="code hl_function" href="class_servico_indicadores.html#a11720c31f81cb222fad7b849546f516e">ServicoIndicadores</a>(sis, gA); },</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        [&amp;](<a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a>&amp; a, <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a>&amp; b) { <span class="keywordflow">return</span> ve24(a) &amp;&amp; ve24(b); });</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="foldopen" id="foldopen00077" data-start="{" data-end="}">
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="unit___servico_indicadores_8cpp.html#a4d30a0e281dc842b7585d0e2041c7724">   77</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#a4d30a0e281dc842b7585d0e2041c7724">unit_ServicoIndicadores_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sistema;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    prepararRetirada(sistema);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> g = sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a>* temporario = <span class="keyword">new</span> <a class="code hl_function" href="class_servico_indicadores.html#a11720c31f81cb222fad7b849546f516e">ServicoIndicadores</a>(sistema, g);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keyword">delete</span> temporario;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    assert(quase(sistema.<a class="code hl_function" href="class_sistema_save_food.html#ab48293e15906be60f6168ba23d48e5b4">obterResumo</a>(g).<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a>, 24.0));</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="comment">// Handle/Body: copia e atribuicao compartilham o body (roteiro do professor).</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sis;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> gA = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> gB = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente2@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>);</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> cs = sis.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;consumidor@savefood.demo&quot;</span>, <span class="stringliteral">&quot;consumidor123&quot;</span>);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keywordtype">int</span> idOf = sis.<a class="code hl_function" href="class_sistema_save_food.html#a6a87d4a75f0e2c55280f644e30a2368f">publicarOferta</a>(gA, <span class="stringliteral">&quot;Marmita&quot;</span>, 5, 2.5, 12.0, <span class="stringliteral">&quot;18h-19h&quot;</span>);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    <span class="keywordtype">int</span> idRes = 0;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    sis.<a class="code hl_function" href="class_sistema_save_food.html#a9d037641d97ae34993cee98da2758740">reservar</a>(cs, idOf, 2, idRes);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    sis.<a class="code hl_function" href="class_sistema_save_food.html#a8b926bbff3fcf7a35ee19dc4dbe1fb52">confirmarRetirada</a>(gA, idRes, 2, 1.0, 24.0);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <a class="code hl_function" href="apoio__handle__body_8h.html#a1fc89beeec4029ba0e1084ca19bbfc7e">verificarDestrutorLiberaBody&lt;ServicoIndicadores&gt;</a>([&amp;] { <span class="keywordflow">return</span> <a class="code hl_function" href="class_servico_indicadores.html#a11720c31f81cb222fad7b849546f516e">ServicoIndicadores</a>(sis, gA); });</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>}</div>
+</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
+<div class="foldopen" id="foldopen00096" data-start="{" data-end="}">
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="unit___servico_indicadores_8cpp.html#aee366ad81c122133461ad2295c112cc4">   96</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#aee366ad81c122133461ad2295c112cc4">unit_ServicoIndicadores_obterResumo</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sistema;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    prepararRetirada(sistema);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a> doA(sistema, sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>));</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a> doB(sistema, sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;gerente2@savefood.demo&quot;</span>, <span class="stringliteral">&quot;gerente123&quot;</span>));</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <a class="code hl_class" href="class_servico_indicadores.html">ServicoIndicadores</a> doConsumidor(sistema, sistema.<a class="code hl_function" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">entrar</a>(<span class="stringliteral">&quot;consumidor@savefood.demo&quot;</span>, <span class="stringliteral">&quot;consumidor123&quot;</span>));</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> a = doA.<a class="code hl_function" href="class_servico_indicadores.html#a3326245e0f2e19626072269aa7d2bb8d">obterResumo</a>();</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    assert(quase(a.<a class="code hl_variable" href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">pesoAproveitadoKg</a>, 1.0) &amp;&amp; quase(a.<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a>, 24.0));</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    assert(quase(doB.<a class="code hl_function" href="class_servico_indicadores.html#a3326245e0f2e19626072269aa7d2bb8d">obterResumo</a>().<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a>, 0.0));          <span class="comment">// outro restaurante</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    assert(quase(doConsumidor.<a class="code hl_function" href="class_servico_indicadores.html#a3326245e0f2e19626072269aa7d2bb8d">obterResumo</a>().<a class="code hl_variable" href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">receitaBrutaReais</a>, 0.0)); <span class="comment">// sem permissao</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>}</div>
+</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="unit___servico_indicadores_8cpp.html#adcc6c377e320a98e120ef3377062aadc">  108</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#adcc6c377e320a98e120ef3377062aadc">run_unit_test_ServicoIndicadores</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#ab763dcbc802370f9e638c884c9785406">unit_ServicoIndicadores_constructor</a>();</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#a977dbe848a5928435f80d1fca5b48248">unit_ServicoIndicadores_copyConstructor</a>();</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#ab601648a6e03452be2bc696a2dd677a1">unit_ServicoIndicadores_assignmentOperator</a>();</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#a4d30a0e281dc842b7585d0e2041c7724">unit_ServicoIndicadores_destructor</a>();</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <a class="code hl_function" href="unit___servico_indicadores_8cpp.html#aee366ad81c122133461ad2295c112cc4">unit_ServicoIndicadores_obterResumo</a>();</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>}</div>
+</div>
+<div class="ttc" id="aapoio__handle__body_8h_html"><div class="ttname"><a href="apoio__handle__body_8h.html">apoio_handle_body.h</a></div><div class="ttdoc">Verificacoes reutilizaveis do uso do template Handle/Body.</div></div>
+<div class="ttc" id="aapoio__handle__body_8h_html_a1fc89beeec4029ba0e1084ca19bbfc7e"><div class="ttname"><a href="apoio__handle__body_8h.html#a1fc89beeec4029ba0e1084ca19bbfc7e">verificarDestrutorLiberaBody</a></div><div class="ttdeci">void verificarDestrutorLiberaBody(Criar criar)</div><div class="ttdoc">Destrutor: o body sobrevive enquanto houver handle e e liberado com o ultimo.</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00101">apoio_handle_body.h:101</a></div></div>
+<div class="ttc" id="aapoio__handle__body_8h_html_aa8ccf037bf8523829e1aef4dd9e19b6b"><div class="ttname"><a href="apoio__handle__body_8h.html#aa8ccf037bf8523829e1aef4dd9e19b6b">verificarCopiaCompartilhaBody</a></div><div class="ttdeci">void verificarCopiaCompartilhaBody(Criar criar, Compartilham compartilham)</div><div class="ttdoc">Construtor de copia: cria exatamente 1 handle, nenhum body, e compartilha o body.</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00047">apoio_handle_body.h:47</a></div></div>
+<div class="ttc" id="aapoio__handle__body_8h_html_afb06534c9385e0f34399e8b3c6d552ea"><div class="ttname"><a href="apoio__handle__body_8h.html#afb06534c9385e0f34399e8b3c6d552ea">verificarAtribuicaoCompartilhaBody</a></div><div class="ttdeci">void verificarAtribuicaoCompartilhaBody(CriarA criarA, CriarB criarB, Compartilham compartilham)</div><div class="ttdoc">Roteiro s3 = s4 / s3 = s3 do main.cpp do professor.</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00070">apoio_handle_body.h:70</a></div></div>
+<div class="ttc" id="aclass_servico_indicadores_html"><div class="ttname"><a href="class_servico_indicadores.html">ServicoIndicadores</a></div><div class="ttdoc">Handle do servico IServicoIndicadores: delega ao body.</div><div class="ttdef"><b>Definição</b> <a href="services_8h_source.html#l00135">services.h:136</a></div></div>
+<div class="ttc" id="aclass_servico_indicadores_html_a11720c31f81cb222fad7b849546f516e"><div class="ttname"><a href="class_servico_indicadores.html#a11720c31f81cb222fad7b849546f516e">ServicoIndicadores::ServicoIndicadores</a></div><div class="ttdeci">ServicoIndicadores()</div><div class="ttdoc">Construtor padrao: servico sem sistema (recusa todas as operacoes).</div></div>
+<div class="ttc" id="aclass_servico_indicadores_html_a3326245e0f2e19626072269aa7d2bb8d"><div class="ttname"><a href="class_servico_indicadores.html#a3326245e0f2e19626072269aa7d2bb8d">ServicoIndicadores::obterResumo</a></div><div class="ttdeci">ResumoIndicadores obterResumo() const override</div><div class="ttdoc">Soma peso e receita de retiradas confirmadas do restaurante autorizado.</div><div class="ttdef"><b>Definição</b> <a href="services_8cpp_source.html#l00255">services.cpp:255</a></div></div>
+<div class="ttc" id="aclass_sessao_html"><div class="ttname"><a href="class_sessao.html">Sessao</a></div><div class="ttdoc">Identificacao temporaria de um usuario autenticado (handle).</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00089">model.h:89</a></div></div>
+<div class="ttc" id="aclass_sistema_save_food_html"><div class="ttname"><a href="class_sistema_save_food.html">SistemaSaveFood</a></div><div class="ttdoc">Handle da implementacao em memoria de ISistemaSaveFood.</div><div class="ttdef"><b>Definição</b> <a href="system_8h_source.html#l00022">system.h:23</a></div></div>
+<div class="ttc" id="aclass_sistema_save_food_html_a6a87d4a75f0e2c55280f644e30a2368f"><div class="ttname"><a href="class_sistema_save_food.html#a6a87d4a75f0e2c55280f644e30a2368f">SistemaSaveFood::publicarOferta</a></div><div class="ttdeci">int publicarOferta(const Sessao &amp;gerente, const std::string &amp;descricao, int quantidade, double pesoTotalKg, double precoUnitario, const std::string &amp;janelaRetirada, Oferta *ofertaPublicada=nullptr) override</div><div class="ttdoc">Publica oferta de gerente autorizado; retorna ID positivo ou zero em caso de recusa.</div><div class="ttdef"><b>Definição</b> <a href="system_8cpp_source.html#l00410">system.cpp:410</a></div></div>
+<div class="ttc" id="aclass_sistema_save_food_html_a764e0ef4890402c39e795adaeb1bb052"><div class="ttname"><a href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052">SistemaSaveFood::entrar</a></div><div class="ttdeci">Sessao entrar(const std::string &amp;email, const std::string &amp;senha) override</div><div class="ttdoc">Valida credenciais e abre uma sessao; credenciais invalidas nao autenticam.</div><div class="ttdef"><b>Definição</b> <a href="system_8cpp_source.html#l00406">system.cpp:406</a></div></div>
+<div class="ttc" id="aclass_sistema_save_food_html_a8b926bbff3fcf7a35ee19dc4dbe1fb52"><div class="ttname"><a href="class_sistema_save_food.html#a8b926bbff3fcf7a35ee19dc4dbe1fb52">SistemaSaveFood::confirmarRetirada</a></div><div class="ttdeci">bool confirmarRetirada(const Sessao &amp;gerente, int idReserva, int quantidadeRetirada, double pesoAproveitadoKg, double valorRecebido) override</div><div class="ttdoc">Registra uma retirada integral, com peso e valor positivos e finitos.</div><div class="ttdef"><b>Definição</b> <a href="system_8cpp_source.html#l00439">system.cpp:439</a></div></div>
+<div class="ttc" id="aclass_sistema_save_food_html_a9d037641d97ae34993cee98da2758740"><div class="ttname"><a href="class_sistema_save_food.html#a9d037641d97ae34993cee98da2758740">SistemaSaveFood::reservar</a></div><div class="ttdeci">bool reservar(const Sessao &amp;consumidor, int idOferta, int quantidade, int &amp;idReservaCriada, Reserva *reservaCriada=nullptr) override</div><div class="ttdoc">Solicita reserva de unidades; retorna false se a operacao for recusada.</div><div class="ttdef"><b>Definição</b> <a href="system_8cpp_source.html#l00423">system.cpp:423</a></div></div>
+<div class="ttc" id="aclass_sistema_save_food_html_ab48293e15906be60f6168ba23d48e5b4"><div class="ttname"><a href="class_sistema_save_food.html#ab48293e15906be60f6168ba23d48e5b4">SistemaSaveFood::obterResumo</a></div><div class="ttdeci">ResumoIndicadores obterResumo(const Sessao &amp;gerente) const override</div><div class="ttdoc">Soma peso e receita de retiradas confirmadas do restaurante autorizado.</div><div class="ttdef"><b>Definição</b> <a href="system_8cpp_source.html#l00445">system.cpp:445</a></div></div>
+<div class="ttc" id="aservices_8h_html"><div class="ttname"><a href="services_8h.html">services.h</a></div><div class="ttdoc">Implementacoes concretas dos servicos da API no idioma Handle/Body.</div></div>
+<div class="ttc" id="astruct_resumo_indicadores_html"><div class="ttname"><a href="struct_resumo_indicadores.html">ResumoIndicadores</a></div><div class="ttdoc">Totais de peso e receita de retiradas confirmadas.</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00216">model.h:216</a></div></div>
+<div class="ttc" id="astruct_resumo_indicadores_html_a23d3a47acd46b6427e99811244cbb4fe"><div class="ttname"><a href="struct_resumo_indicadores.html#a23d3a47acd46b6427e99811244cbb4fe">ResumoIndicadores::pesoAproveitadoKg</a></div><div class="ttdeci">double pesoAproveitadoKg</div><div class="ttdoc">Peso aproveitado em kg.</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00218">model.h:218</a></div></div>
+<div class="ttc" id="astruct_resumo_indicadores_html_a54de84b7ee8dffef97d284f017c77116"><div class="ttname"><a href="struct_resumo_indicadores.html#a54de84b7ee8dffef97d284f017c77116">ResumoIndicadores::receitaBrutaReais</a></div><div class="ttdeci">double receitaBrutaReais</div><div class="ttdoc">Receita bruta em reais.</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00220">model.h:220</a></div></div>
+<div class="ttc" id="asystem_8h_html"><div class="ttname"><a href="system_8h.html">system.h</a></div><div class="ttdoc">Implementacao concreta do nucleo no idioma Handle/Body.</div></div>
+<div class="ttc" id="aunit___servico_indicadores_8cpp_html_a4d30a0e281dc842b7585d0e2041c7724"><div class="ttname"><a href="unit___servico_indicadores_8cpp.html#a4d30a0e281dc842b7585d0e2041c7724">unit_ServicoIndicadores_destructor</a></div><div class="ttdeci">void unit_ServicoIndicadores_destructor(void)</div><div class="ttdoc">Testa o destrutor: destruir o servico nao destroi o sistema.</div><div class="ttdef"><b>Definição</b> <a href="#l00077">unit_ServicoIndicadores.cpp:77</a></div></div>
+<div class="ttc" id="aunit___servico_indicadores_8cpp_html_a977dbe848a5928435f80d1fca5b48248"><div class="ttname"><a href="unit___servico_indicadores_8cpp.html#a977dbe848a5928435f80d1fca5b48248">unit_ServicoIndicadores_copyConstructor</a></div><div class="ttdeci">void unit_ServicoIndicadores_copyConstructor(void)</div><div class="ttdoc">Testa o construtor de copia (a copia compartilha o mesmo sistema).</div><div class="ttdef"><b>Definição</b> <a href="#l00036">unit_ServicoIndicadores.cpp:36</a></div></div>
+<div class="ttc" id="aunit___servico_indicadores_8cpp_html_ab601648a6e03452be2bc696a2dd677a1"><div class="ttname"><a href="unit___servico_indicadores_8cpp.html#ab601648a6e03452be2bc696a2dd677a1">unit_ServicoIndicadores_assignmentOperator</a></div><div class="ttdeci">void unit_ServicoIndicadores_assignmentOperator(void)</div><div class="ttdoc">Testa o operador de atribuicao por copia.</div><div class="ttdef"><b>Definição</b> <a href="#l00056">unit_ServicoIndicadores.cpp:56</a></div></div>
+<div class="ttc" id="aunit___servico_indicadores_8cpp_html_ab763dcbc802370f9e638c884c9785406"><div class="ttname"><a href="unit___servico_indicadores_8cpp.html#ab763dcbc802370f9e638c884c9785406">unit_ServicoIndicadores_constructor</a></div><div class="ttdeci">void unit_ServicoIndicadores_constructor(void)</div><div class="ttdoc">Testa o construtor padrao (sem sistema) e o construtor com sistema.</div><div class="ttdef"><b>Definição</b> <a href="#l00025">unit_ServicoIndicadores.cpp:25</a></div></div>
+<div class="ttc" id="aunit___servico_indicadores_8cpp_html_adcc6c377e320a98e120ef3377062aadc"><div class="ttname"><a href="unit___servico_indicadores_8cpp.html#adcc6c377e320a98e120ef3377062aadc">run_unit_test_ServicoIndicadores</a></div><div class="ttdeci">void run_unit_test_ServicoIndicadores(void)</div><div class="ttdoc">Executa todos os testes unitarios de ServicoIndicadores.</div><div class="ttdef"><b>Definição</b> <a href="#l00108">unit_ServicoIndicadores.cpp:108</a></div></div>
+<div class="ttc" id="aunit___servico_indicadores_8cpp_html_aee366ad81c122133461ad2295c112cc4"><div class="ttname"><a href="unit___servico_indicadores_8cpp.html#aee366ad81c122133461ad2295c112cc4">unit_ServicoIndicadores_obterResumo</a></div><div class="ttdeci">void unit_ServicoIndicadores_obterResumo(void)</div><div class="ttdoc">Testa ServicoIndicadores::obterResumo() (SB06).</div><div class="ttdef"><b>Definição</b> <a href="#l00096">unit_ServicoIndicadores.cpp:96</a></div></div>
+<div class="ttc" id="aunit___servico_indicadores_8h_html"><div class="ttname"><a href="unit___servico_indicadores_8h.html">unit_ServicoIndicadores.h</a></div><div class="ttdoc">Assinaturas dos testes unitarios da classe ServicoIndicadores.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___servico_indicadores_8cpp.html">unit_ServicoIndicadores.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Referência do Arquivo test/unit/unit_ServicoOfertas.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___servico_ofertas_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo unit_ServicoOfertas.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Testes unitarios da classe <a class="el" href="class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body.">ServicoOfertas</a>.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;assert.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="unit___servico_ofertas_8h_source.html">unit_ServicoOfertas.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="apoio__handle__body_8h_source.html">apoio_handle_body.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="services_8h_source.html">../../src/servicos/services.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="system_8h_source.html">../../src/nucleo/system.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para unit_ServicoOfertas.cpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ofertas_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="unit___servico_ofertas_8cpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a8913ef02e7ad4fb7d58e418f786b00b8" id="r_a8913ef02e7ad4fb7d58e418f786b00b8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8913ef02e7ad4fb7d58e418f786b00b8">unit_ServicoOfertas_constructor</a> (void)</td></tr>
+<tr class="memdesc:a8913ef02e7ad4fb7d58e418f786b00b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa o construtor padrao (sem sistema) e o construtor com sistema.  <br /></td></tr>
+<tr class="memitem:abc553ea01d90e133df7550496ca13903" id="r_abc553ea01d90e133df7550496ca13903"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abc553ea01d90e133df7550496ca13903">unit_ServicoOfertas_copyConstructor</a> (void)</td></tr>
+<tr class="memdesc:abc553ea01d90e133df7550496ca13903"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa o construtor de copia (a copia compartilha o mesmo sistema).  <br /></td></tr>
+<tr class="memitem:a55664b74258b93914ba5377b012a4e79" id="r_a55664b74258b93914ba5377b012a4e79"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a55664b74258b93914ba5377b012a4e79">unit_ServicoOfertas_assignmentOperator</a> (void)</td></tr>
+<tr class="memdesc:a55664b74258b93914ba5377b012a4e79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa o operador de atribuicao por copia.  <br /></td></tr>
+<tr class="memitem:a6ce30c42bd2a3fe325676b058f096bb4" id="r_a6ce30c42bd2a3fe325676b058f096bb4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6ce30c42bd2a3fe325676b058f096bb4">unit_ServicoOfertas_destructor</a> (void)</td></tr>
+<tr class="memdesc:a6ce30c42bd2a3fe325676b058f096bb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa o destrutor: destruir o servico nao destroi o sistema.  <br /></td></tr>
+<tr class="memitem:a5638bbfbfb2c090774e40f7fb3c6e630" id="r_a5638bbfbfb2c090774e40f7fb3c6e630"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5638bbfbfb2c090774e40f7fb3c6e630">unit_ServicoOfertas_publicar</a> (void)</td></tr>
+<tr class="memdesc:a5638bbfbfb2c090774e40f7fb3c6e630"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_servico_ofertas.html#a660f28f31482a193ab7bc5754041a977" title="Publica oferta comercial com os dados informados pelo gerente.">ServicoOfertas::publicar()</a> (SB01).  <br /></td></tr>
+<tr class="memitem:ad64e2f0bfe4347e9565925f7947c9ac9" id="r_ad64e2f0bfe4347e9565925f7947c9ac9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad64e2f0bfe4347e9565925f7947c9ac9">unit_ServicoOfertas_consultar</a> (void)</td></tr>
+<tr class="memdesc:ad64e2f0bfe4347e9565925f7947c9ac9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_servico_ofertas.html#a2b451b012958038d5638a500c040a18f" title="Pesquisa ofertas disponiveis pelo termo informado.">ServicoOfertas::consultar()</a> (SB02).  <br /></td></tr>
+<tr class="memitem:a6c8f1da9fe7d71f664611be963bf0a63" id="r_a6c8f1da9fe7d71f664611be963bf0a63"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6c8f1da9fe7d71f664611be963bf0a63">unit_ServicoOfertas_detalhes</a> (void)</td></tr>
+<tr class="memdesc:a6c8f1da9fe7d71f664611be963bf0a63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_servico_ofertas.html#ab96f3eb2def33ff16d98a909be801f45" title="Retorna detalhes de uma oferta acessivel sem alterar dados.">ServicoOfertas::detalhes()</a> (SB02).  <br /></td></tr>
+<tr class="memitem:aff3690a130a3081c623ea57b4fcce0ad" id="r_aff3690a130a3081c623ea57b4fcce0ad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aff3690a130a3081c623ea57b4fcce0ad">run_unit_test_ServicoOfertas</a> (void)</td></tr>
+<tr class="memdesc:aff3690a130a3081c623ea57b4fcce0ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa todos os testes unitarios de <a class="el" href="class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body.">ServicoOfertas</a>.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Testes unitarios da classe <a class="el" href="class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body.">ServicoOfertas</a>. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Funções</h2>
+<a id="aff3690a130a3081c623ea57b4fcce0ad" name="aff3690a130a3081c623ea57b4fcce0ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff3690a130a3081c623ea57b4fcce0ad">&#9670;&#160;</a></span>run_unit_test_ServicoOfertas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void run_unit_test_ServicoOfertas </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Executa todos os testes unitarios de <a class="el" href="class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body.">ServicoOfertas</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">123</a> do arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00045">unit_ServicoOfertas_assignmentOperator()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00014">unit_ServicoOfertas_constructor()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00097">unit_ServicoOfertas_consultar()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00026">unit_ServicoOfertas_copyConstructor()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00064">unit_ServicoOfertas_destructor()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00110">unit_ServicoOfertas_detalhes()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00081">unit_ServicoOfertas_publicar()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="test_2unit_2main_8cpp_source.html#l00039">main()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a>.</p>
+
+</div>
+</div>
+<a id="a55664b74258b93914ba5377b012a4e79" name="a55664b74258b93914ba5377b012a4e79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55664b74258b93914ba5377b012a4e79">&#9670;&#160;</a></span>unit_ServicoOfertas_assignmentOperator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOfertas_assignmentOperator </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa o operador de atribuicao por copia. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00045">45</a> do arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="services_8cpp_source.html#l00124">ServicoOfertas::publicar()</a>, <a class="el" href="system_8cpp_source.html#l00410">SistemaSaveFood::publicarOferta()</a>, <a class="el" href="class_servico_ofertas.html#ad3ad960c5eb465411400d54e200dcbff">ServicoOfertas::ServicoOfertas()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00045">unit_ServicoOfertas_assignmentOperator()</a> e <a class="el" href="apoio__handle__body_8h_source.html#l00070">verificarAtribuicaoCompartilhaBody()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00045">unit_ServicoOfertas_assignmentOperator()</a>.</p>
+
+</div>
+</div>
+<a id="a8913ef02e7ad4fb7d58e418f786b00b8" name="a8913ef02e7ad4fb7d58e418f786b00b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8913ef02e7ad4fb7d58e418f786b00b8">&#9670;&#160;</a></span>unit_ServicoOfertas_constructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOfertas_constructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa o construtor padrao (sem sistema) e o construtor com sistema. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00014">14</a> do arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="services_8cpp_source.html#l00127">ServicoOfertas::consultar()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="services_8cpp_source.html#l00124">ServicoOfertas::publicar()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00014">unit_ServicoOfertas_constructor()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00014">unit_ServicoOfertas_constructor()</a>.</p>
+
+</div>
+</div>
+<a id="ad64e2f0bfe4347e9565925f7947c9ac9" name="ad64e2f0bfe4347e9565925f7947c9ac9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad64e2f0bfe4347e9565925f7947c9ac9">&#9670;&#160;</a></span>unit_ServicoOfertas_consultar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOfertas_consultar </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_servico_ofertas.html#a2b451b012958038d5638a500c040a18f" title="Pesquisa ofertas disponiveis pelo termo informado.">ServicoOfertas::consultar()</a> (SB02). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00097">97</a> do arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="services_8cpp_source.html#l00127">ServicoOfertas::consultar()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00097">unit_ServicoOfertas_consultar()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00097">unit_ServicoOfertas_consultar()</a>.</p>
+
+</div>
+</div>
+<a id="abc553ea01d90e133df7550496ca13903" name="abc553ea01d90e133df7550496ca13903"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc553ea01d90e133df7550496ca13903">&#9670;&#160;</a></span>unit_ServicoOfertas_copyConstructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOfertas_copyConstructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa o construtor de copia (a copia compartilha o mesmo sistema). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00026">26</a> do arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="services_8cpp_source.html#l00130">ServicoOfertas::detalhes()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8cpp_source.html#l00310">Oferta::id()</a>, <a class="el" href="services_8cpp_source.html#l00124">ServicoOfertas::publicar()</a>, <a class="el" href="system_8cpp_source.html#l00410">SistemaSaveFood::publicarOferta()</a>, <a class="el" href="class_servico_ofertas.html#ad3ad960c5eb465411400d54e200dcbff">ServicoOfertas::ServicoOfertas()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00026">unit_ServicoOfertas_copyConstructor()</a> e <a class="el" href="apoio__handle__body_8h_source.html#l00047">verificarCopiaCompartilhaBody()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00026">unit_ServicoOfertas_copyConstructor()</a>.</p>
+
+</div>
+</div>
+<a id="a6ce30c42bd2a3fe325676b058f096bb4" name="a6ce30c42bd2a3fe325676b058f096bb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ce30c42bd2a3fe325676b058f096bb4">&#9670;&#160;</a></span>unit_ServicoOfertas_destructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOfertas_destructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa o destrutor: destruir o servico nao destroi o sistema. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00064">64</a> do arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8cpp_source.html#l00310">Oferta::id()</a>, <a class="el" href="services_8cpp_source.html#l00124">ServicoOfertas::publicar()</a>, <a class="el" href="system_8cpp_source.html#l00410">SistemaSaveFood::publicarOferta()</a>, <a class="el" href="system_8cpp_source.html#l00448">SistemaSaveFood::saldoOferta()</a>, <a class="el" href="class_servico_ofertas.html#ad3ad960c5eb465411400d54e200dcbff">ServicoOfertas::ServicoOfertas()</a>, <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00064">unit_ServicoOfertas_destructor()</a> e <a class="el" href="apoio__handle__body_8h_source.html#l00101">verificarDestrutorLiberaBody()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00064">unit_ServicoOfertas_destructor()</a>.</p>
+
+</div>
+</div>
+<a id="a6c8f1da9fe7d71f664611be963bf0a63" name="a6c8f1da9fe7d71f664611be963bf0a63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c8f1da9fe7d71f664611be963bf0a63">&#9670;&#160;</a></span>unit_ServicoOfertas_detalhes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOfertas_detalhes </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_servico_ofertas.html#ab96f3eb2def33ff16d98a909be801f45" title="Retorna detalhes de uma oferta acessivel sem alterar dados.">ServicoOfertas::detalhes()</a> (SB02). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00110">110</a> do arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="services_8cpp_source.html#l00130">ServicoOfertas::detalhes()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8cpp_source.html#l00310">Oferta::id()</a>, <a class="el" href="model_8cpp_source.html#l00317">Oferta::janelaRetirada()</a>, <a class="el" href="model_8cpp_source.html#l00314">Oferta::quantidadeDisponivel()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00110">unit_ServicoOfertas_detalhes()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00110">unit_ServicoOfertas_detalhes()</a>.</p>
+
+</div>
+</div>
+<a id="a5638bbfbfb2c090774e40f7fb3c6e630" name="a5638bbfbfb2c090774e40f7fb3c6e630"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5638bbfbfb2c090774e40f7fb3c6e630">&#9670;&#160;</a></span>unit_ServicoOfertas_publicar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOfertas_publicar </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_servico_ofertas.html#a660f28f31482a193ab7bc5754041a977" title="Publica oferta comercial com os dados informados pelo gerente.">ServicoOfertas::publicar()</a> (SB01). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00081">81</a> do arquivo <a class="el" href="unit___servico_ofertas_8cpp_source.html">unit_ServicoOfertas.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8cpp_source.html#l00310">Oferta::id()</a>, <a class="el" href="model_8cpp_source.html#l00311">Oferta::idRestaurante()</a>, <a class="el" href="services_8cpp_source.html#l00124">ServicoOfertas::publicar()</a>, <a class="el" href="model_8cpp_source.html#l00314">Oferta::quantidadeDisponivel()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00081">unit_ServicoOfertas_publicar()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00123">run_unit_test_ServicoOfertas()</a> e <a class="el" href="unit___servico_ofertas_8cpp_source.html#l00081">unit_ServicoOfertas_publicar()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___servico_ofertas_8cpp.html">unit_ServicoOfertas.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<map id="IServicoIndicadores" name="IServicoIndicadores">
+<area shape="rect" id="Node000001" title="Contrato de consulta de indicadores do restaurante (SB06)." alt="" coords="5,5,160,160"/>
+<area shape="rect" id="Node000002" href="$class_servico_indicadores.html" title="Handle do servico IServicoIndicadores: delega ao body." alt="" coords="7,208,158,384"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,172,85,209,80,208,82,177"/>
+</map>

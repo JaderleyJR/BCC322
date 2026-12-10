@@ -1,0 +1,5 @@
+<map id="IServicoAcesso" name="IServicoAcesso">
+<area shape="rect" id="Node000001" title="Contrato auxiliar para verificar autorizacao." alt="" coords="5,5,137,160"/>
+<area shape="rect" id="Node000002" href="$class_servico_acesso.html" title="Handle do servico IServicoAcesso: delega ao body." alt="" coords="7,208,135,384"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,172,74,209,69,208,71,177"/>
+</map>

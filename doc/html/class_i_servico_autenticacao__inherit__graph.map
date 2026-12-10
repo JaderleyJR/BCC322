@@ -1,0 +1,5 @@
+<map id="IServicoAutenticacao" name="IServicoAutenticacao">
+<area shape="rect" id="Node000001" title="Contrato para abrir e encerrar sessoes." alt="" coords="5,5,169,181"/>
+<area shape="rect" id="Node000002" href="$class_servico_autenticacao.html" title="Handle do servico IServicoAutenticacao: delega ao body." alt="" coords="7,229,167,427"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,194,90,230,85,229,87,199"/>
+</map>

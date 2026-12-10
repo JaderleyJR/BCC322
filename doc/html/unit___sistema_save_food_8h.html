@@ -1,0 +1,666 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Referência do Arquivo test/unit/unit_SistemaSaveFood.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___sistema_save_food_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo unit_SistemaSaveFood.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Assinaturas dos testes unitarios da classe <a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a>.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___sistema_save_food_8h__dep__incl.svg" width="339" height="144"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="unit___sistema_save_food_8h_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:abf849c5482d8476c09047d6db34ae1f2" id="r_abf849c5482d8476c09047d6db34ae1f2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abf849c5482d8476c09047d6db34ae1f2">unit_SistemaSaveFood_constructor</a> (void)</td></tr>
+<tr class="memdesc:abf849c5482d8476c09047d6db34ae1f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa o construtor padrao (contas de demonstracao disponiveis).  <br /></td></tr>
+<tr class="memitem:a4e8c50c44b12598af2220bcc63c8f784" id="r_a4e8c50c44b12598af2220bcc63c8f784"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4e8c50c44b12598af2220bcc63c8f784">unit_SistemaSaveFood_copyConstructor</a> (void)</td></tr>
+<tr class="memdesc:a4e8c50c44b12598af2220bcc63c8f784"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa o construtor de copia (dados copiados, estados independentes).  <br /></td></tr>
+<tr class="memitem:a7d4470014ab81b61f75a50001d1b30e6" id="r_a7d4470014ab81b61f75a50001d1b30e6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7d4470014ab81b61f75a50001d1b30e6">unit_SistemaSaveFood_assignmentOperator</a> (void)</td></tr>
+<tr class="memdesc:a7d4470014ab81b61f75a50001d1b30e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa o operador de atribuicao por copia.  <br /></td></tr>
+<tr class="memitem:a52529b66f60d846b612c230f0f0c87f6" id="r_a52529b66f60d846b612c230f0f0c87f6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a52529b66f60d846b612c230f0f0c87f6">unit_SistemaSaveFood_destructor</a> (void)</td></tr>
+<tr class="memdesc:a52529b66f60d846b612c230f0f0c87f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa o destrutor: destruir uma copia nao afeta o original.  <br /></td></tr>
+<tr class="memitem:a9a6ec2d60a711434835ca2fe7d5a44ac" id="r_a9a6ec2d60a711434835ca2fe7d5a44ac"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9a6ec2d60a711434835ca2fe7d5a44ac">unit_SistemaSaveFood_entrar</a> (void)</td></tr>
+<tr class="memdesc:a9a6ec2d60a711434835ca2fe7d5a44ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052" title="Valida credenciais e abre uma sessao; credenciais invalidas nao autenticam.">SistemaSaveFood::entrar()</a>.  <br /></td></tr>
+<tr class="memitem:ad2aff4379ea156610e6b136c0584fe3e" id="r_ad2aff4379ea156610e6b136c0584fe3e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad2aff4379ea156610e6b136c0584fe3e">unit_SistemaSaveFood_sair</a> (void)</td></tr>
+<tr class="memdesc:ad2aff4379ea156610e6b136c0584fe3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a863c26ef5d86679fad5b93e1475bc659" title="Encerra uma sessao de acesso ao sistema.">SistemaSaveFood::sair()</a>.  <br /></td></tr>
+<tr class="memitem:a170d656826b74c8326e4209a982d7019" id="r_a170d656826b74c8326e4209a982d7019"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a170d656826b74c8326e4209a982d7019">unit_SistemaSaveFood_publicarOferta</a> (void)</td></tr>
+<tr class="memdesc:a170d656826b74c8326e4209a982d7019"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a6a87d4a75f0e2c55280f644e30a2368f" title="Publica oferta de gerente autorizado; retorna ID positivo ou zero em caso de recusa.">SistemaSaveFood::publicarOferta()</a> (SB01).  <br /></td></tr>
+<tr class="memitem:ab91077d295ccbcccdb5d996e97370e63" id="r_ab91077d295ccbcccdb5d996e97370e63"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab91077d295ccbcccdb5d996e97370e63">unit_SistemaSaveFood_consultarOfertas</a> (void)</td></tr>
+<tr class="memdesc:ab91077d295ccbcccdb5d996e97370e63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#ae588b9a91bf9141f632973734abf7b18" title="Lista clones das ofertas ativas e disponiveis que correspondem ao filtro.">SistemaSaveFood::consultarOfertas()</a> (SB02).  <br /></td></tr>
+<tr class="memitem:ab2ceb7a00fbec523b9ac6ba93d71872c" id="r_ab2ceb7a00fbec523b9ac6ba93d71872c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab2ceb7a00fbec523b9ac6ba93d71872c">unit_SistemaSaveFood_detalhesOferta</a> (void)</td></tr>
+<tr class="memdesc:ab2ceb7a00fbec523b9ac6ba93d71872c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a6cd830f2ce128c8b2cd122ec7daeca38" title="Entrega um clone de uma oferta acessivel ao usuario, sem alterar o estoque.">SistemaSaveFood::detalhesOferta()</a> (SB02).  <br /></td></tr>
+<tr class="memitem:a14ae9b29073a1bec9d391b7ea14191a9" id="r_a14ae9b29073a1bec9d391b7ea14191a9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a14ae9b29073a1bec9d391b7ea14191a9">unit_SistemaSaveFood_reservar</a> (void)</td></tr>
+<tr class="memdesc:a14ae9b29073a1bec9d391b7ea14191a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a9d037641d97ae34993cee98da2758740" title="Solicita reserva de unidades; retorna false se a operacao for recusada.">SistemaSaveFood::reservar()</a> (SB03), inclusive a disputa concorrente da secao 3.3.  <br /></td></tr>
+<tr class="memitem:acee8a17d74e5b6a97e7955451cebcbbd" id="r_acee8a17d74e5b6a97e7955451cebcbbd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acee8a17d74e5b6a97e7955451cebcbbd">unit_SistemaSaveFood_cancelarReserva</a> (void)</td></tr>
+<tr class="memdesc:acee8a17d74e5b6a97e7955451cebcbbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#aee504a900fbf1ea296f0d523926f84a5" title="Cancela reserva do titular e restaura o saldo uma unica vez.">SistemaSaveFood::cancelarReserva()</a> (SB04).  <br /></td></tr>
+<tr class="memitem:a7c5b5c8002fe1e6ef5cf12d58356b649" id="r_a7c5b5c8002fe1e6ef5cf12d58356b649"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7c5b5c8002fe1e6ef5cf12d58356b649">unit_SistemaSaveFood_minhasReservas</a> (void)</td></tr>
+<tr class="memdesc:a7c5b5c8002fe1e6ef5cf12d58356b649"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a48365c371ed4a91d04570784614c3c0b" title="Lista clones das reservas do consumidor autenticado.">SistemaSaveFood::minhasReservas()</a> (SB04).  <br /></td></tr>
+<tr class="memitem:a0bdf6ff60e32be9e73382589ad37229e" id="r_a0bdf6ff60e32be9e73382589ad37229e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0bdf6ff60e32be9e73382589ad37229e">unit_SistemaSaveFood_permitir</a> (void)</td></tr>
+<tr class="memdesc:a0bdf6ff60e32be9e73382589ad37229e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#ac355ea163b63969d72b92b384bc32a8d" title="Verifica sessao, perfil e, quando informado, restaurante de vinculo.">SistemaSaveFood::permitir()</a>.  <br /></td></tr>
+<tr class="memitem:a0b249dc47612b3aaa545ab7d9987f018" id="r_a0b249dc47612b3aaa545ab7d9987f018"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0b249dc47612b3aaa545ab7d9987f018">unit_SistemaSaveFood_listarReservas</a> (void)</td></tr>
+<tr class="memdesc:a0b249dc47612b3aaa545ab7d9987f018"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a81620bdfa5cad325c900e62764dde8c1" title="Lista clones das reservas do restaurante do gerente autenticado.">SistemaSaveFood::listarReservas()</a> (SB05).  <br /></td></tr>
+<tr class="memitem:a13593b80c7fa77e9cb8bca4ab707177d" id="r_a13593b80c7fa77e9cb8bca4ab707177d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a13593b80c7fa77e9cb8bca4ab707177d">unit_SistemaSaveFood_confirmarRetirada</a> (void)</td></tr>
+<tr class="memdesc:a13593b80c7fa77e9cb8bca4ab707177d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a8b926bbff3fcf7a35ee19dc4dbe1fb52" title="Registra uma retirada integral, com peso e valor positivos e finitos.">SistemaSaveFood::confirmarRetirada()</a> (SB05).  <br /></td></tr>
+<tr class="memitem:a356e0166c032832ebf9ed8422febeb7c" id="r_a356e0166c032832ebf9ed8422febeb7c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a356e0166c032832ebf9ed8422febeb7c">unit_SistemaSaveFood_obterResumo</a> (void)</td></tr>
+<tr class="memdesc:a356e0166c032832ebf9ed8422febeb7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#ab48293e15906be60f6168ba23d48e5b4" title="Soma peso e receita de retiradas confirmadas do restaurante autorizado.">SistemaSaveFood::obterResumo()</a> (SB06).  <br /></td></tr>
+<tr class="memitem:a3fb73892da5b64f2a566e1bcad63868e" id="r_a3fb73892da5b64f2a566e1bcad63868e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3fb73892da5b64f2a566e1bcad63868e">unit_SistemaSaveFood_saldoOferta</a> (void)</td></tr>
+<tr class="memdesc:a3fb73892da5b64f2a566e1bcad63868e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#aa4ae865be31f18c9830eaf4b47173e41" title="Retorna o saldo da oferta ou -1 se inexistente ou inacessivel.">SistemaSaveFood::saldoOferta()</a>.  <br /></td></tr>
+<tr class="memitem:af6f811bc6e15aed45fe4af053b893fb1" id="r_af6f811bc6e15aed45fe4af053b893fb1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af6f811bc6e15aed45fe4af053b893fb1">unit_SistemaSaveFood_nome</a> (void)</td></tr>
+<tr class="memdesc:af6f811bc6e15aed45fe4af053b893fb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_sistema_save_food.html#a17d1bac9a5fdecfcfae96e4c9adc93e3" title="Nome do sistema.">SistemaSaveFood::nome()</a>.  <br /></td></tr>
+<tr class="memitem:abd0674b872ba2c3a45667f952fb67ed8" id="r_abd0674b872ba2c3a45667f952fb67ed8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abd0674b872ba2c3a45667f952fb67ed8">run_unit_test_SistemaSaveFood</a> (void)</td></tr>
+<tr class="memdesc:abd0674b872ba2c3a45667f952fb67ed8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa todos os testes unitarios de <a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a>.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Assinaturas dos testes unitarios da classe <a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a>. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="unit___sistema_save_food_8h_source.html">unit_SistemaSaveFood.h</a>.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Funções</h2>
+<a id="abd0674b872ba2c3a45667f952fb67ed8" name="abd0674b872ba2c3a45667f952fb67ed8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd0674b872ba2c3a45667f952fb67ed8">&#9670;&#160;</a></span>run_unit_test_SistemaSaveFood()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void run_unit_test_SistemaSaveFood </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Executa todos os testes unitarios de <a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">409</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00069">unit_SistemaSaveFood_assignmentOperator()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00260">unit_SistemaSaveFood_cancelarReserva()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00347">unit_SistemaSaveFood_confirmarRetirada()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00032">unit_SistemaSaveFood_constructor()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00149">unit_SistemaSaveFood_consultarOfertas()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00049">unit_SistemaSaveFood_copyConstructor()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00087">unit_SistemaSaveFood_destructor()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00176">unit_SistemaSaveFood_detalhesOferta()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00098">unit_SistemaSaveFood_entrar()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00325">unit_SistemaSaveFood_listarReservas()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00287">unit_SistemaSaveFood_minhasReservas()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00401">unit_SistemaSaveFood_nome()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00365">unit_SistemaSaveFood_obterResumo()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00312">unit_SistemaSaveFood_permitir()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00124">unit_SistemaSaveFood_publicarOferta()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00204">unit_SistemaSaveFood_reservar()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00112">unit_SistemaSaveFood_sair()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00388">unit_SistemaSaveFood_saldoOferta()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="test_2unit_2main_8cpp_source.html#l00039">main()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a>.</p>
+
+</div>
+</div>
+<a id="a7d4470014ab81b61f75a50001d1b30e6" name="a7d4470014ab81b61f75a50001d1b30e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d4470014ab81b61f75a50001d1b30e6">&#9670;&#160;</a></span>unit_SistemaSaveFood_assignmentOperator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_assignmentOperator </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa o operador de atribuicao por copia. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00069">69</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00409">SistemaSaveFood::sair()</a>, <a class="el" href="system_8cpp_source.html#l00448">SistemaSaveFood::saldoOferta()</a>, <a class="el" href="class_sistema_save_food.html#a26bce92faed1b7ac20d8eef8bd703e51">SistemaSaveFood::SistemaSaveFood()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00069">unit_SistemaSaveFood_assignmentOperator()</a> e <a class="el" href="apoio__handle__body_8h_source.html#l00070">verificarAtribuicaoCompartilhaBody()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00069">unit_SistemaSaveFood_assignmentOperator()</a>.</p>
+
+</div>
+</div>
+<a id="acee8a17d74e5b6a97e7955451cebcbbd" name="acee8a17d74e5b6a97e7955451cebcbbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acee8a17d74e5b6a97e7955451cebcbbd">&#9670;&#160;</a></span>unit_SistemaSaveFood_cancelarReserva()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_cancelarReserva </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#aee504a900fbf1ea296f0d523926f84a5" title="Cancela reserva do titular e restaura o saldo uma unica vez.">SistemaSaveFood::cancelarReserva()</a> (SB04). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00260">260</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00427">SistemaSaveFood::cancelarReserva()</a>, <a class="el" href="system_8cpp_source.html#l00439">SistemaSaveFood::confirmarRetirada()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a>, <a class="el" href="system_8cpp_source.html#l00448">SistemaSaveFood::saldoOferta()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00260">unit_SistemaSaveFood_cancelarReserva()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00260">unit_SistemaSaveFood_cancelarReserva()</a>.</p>
+
+</div>
+</div>
+<a id="a13593b80c7fa77e9cb8bca4ab707177d" name="a13593b80c7fa77e9cb8bca4ab707177d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13593b80c7fa77e9cb8bca4ab707177d">&#9670;&#160;</a></span>unit_SistemaSaveFood_confirmarRetirada()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_confirmarRetirada </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a8b926bbff3fcf7a35ee19dc4dbe1fb52" title="Registra uma retirada integral, com peso e valor positivos e finitos.">SistemaSaveFood::confirmarRetirada()</a> (SB05). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00347">347</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00439">SistemaSaveFood::confirmarRetirada()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00436">SistemaSaveFood::listarReservas()</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a>, <a class="el" href="model_8h_source.html#l00026">Retirada</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00347">unit_SistemaSaveFood_confirmarRetirada()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00347">unit_SistemaSaveFood_confirmarRetirada()</a>.</p>
+
+</div>
+</div>
+<a id="abf849c5482d8476c09047d6db34ae1f2" name="abf849c5482d8476c09047d6db34ae1f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf849c5482d8476c09047d6db34ae1f2">&#9670;&#160;</a></span>unit_SistemaSaveFood_constructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_constructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa o construtor padrao (contas de demonstracao disponiveis). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00032">32</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00284">Sessao::ativa()</a>, <a class="el" href="system_8cpp_source.html#l00416">SistemaSaveFood::consultarOfertas()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00032">unit_SistemaSaveFood_constructor()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00032">unit_SistemaSaveFood_constructor()</a>.</p>
+
+</div>
+</div>
+<a id="ab91077d295ccbcccdb5d996e97370e63" name="ab91077d295ccbcccdb5d996e97370e63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab91077d295ccbcccdb5d996e97370e63">&#9670;&#160;</a></span>unit_SistemaSaveFood_consultarOfertas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_consultarOfertas </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#ae588b9a91bf9141f632973734abf7b18" title="Lista clones das ofertas ativas e disponiveis que correspondem ao filtro.">SistemaSaveFood::consultarOfertas()</a> (SB02). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00149">149</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00416">SistemaSaveFood::consultarOfertas()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00410">SistemaSaveFood::publicarOferta()</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a>, <a class="el" href="system_8cpp_source.html#l00448">SistemaSaveFood::saldoOferta()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00149">unit_SistemaSaveFood_consultarOfertas()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00149">unit_SistemaSaveFood_consultarOfertas()</a>.</p>
+
+</div>
+</div>
+<a id="a4e8c50c44b12598af2220bcc63c8f784" name="a4e8c50c44b12598af2220bcc63c8f784"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e8c50c44b12598af2220bcc63c8f784">&#9670;&#160;</a></span>unit_SistemaSaveFood_copyConstructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_copyConstructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa o construtor de copia (dados copiados, estados independentes). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00049">49</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8h_source.html#l00022">Gerente</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a>, <a class="el" href="system_8cpp_source.html#l00409">SistemaSaveFood::sair()</a>, <a class="el" href="class_sistema_save_food.html#a26bce92faed1b7ac20d8eef8bd703e51">SistemaSaveFood::SistemaSaveFood()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00049">unit_SistemaSaveFood_copyConstructor()</a> e <a class="el" href="apoio__handle__body_8h_source.html#l00047">verificarCopiaCompartilhaBody()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00049">unit_SistemaSaveFood_copyConstructor()</a>.</p>
+
+</div>
+</div>
+<a id="a52529b66f60d846b612c230f0f0c87f6" name="a52529b66f60d846b612c230f0f0c87f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52529b66f60d846b612c230f0f0c87f6">&#9670;&#160;</a></span>unit_SistemaSaveFood_destructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_destructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa o destrutor: destruir uma copia nao afeta o original. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00087">87</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00087">unit_SistemaSaveFood_destructor()</a> e <a class="el" href="apoio__handle__body_8h_source.html#l00101">verificarDestrutorLiberaBody()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00087">unit_SistemaSaveFood_destructor()</a>.</p>
+
+</div>
+</div>
+<a id="ab2ceb7a00fbec523b9ac6ba93d71872c" name="ab2ceb7a00fbec523b9ac6ba93d71872c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2ceb7a00fbec523b9ac6ba93d71872c">&#9670;&#160;</a></span>unit_SistemaSaveFood_detalhesOferta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_detalhesOferta </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a6cd830f2ce128c8b2cd122ec7daeca38" title="Entrega um clone de uma oferta acessivel ao usuario, sem alterar o estoque.">SistemaSaveFood::detalhesOferta()</a> (SB02). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00176">176</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00312">Oferta::descricao()</a>, <a class="el" href="system_8cpp_source.html#l00420">SistemaSaveFood::detalhesOferta()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8cpp_source.html#l00316">Oferta::precoUnitario()</a>, <a class="el" href="model_8cpp_source.html#l00314">Oferta::quantidadeDisponivel()</a>, <a class="el" href="model_8cpp_source.html#l00306">Oferta::reservar()</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a>, <a class="el" href="system_8cpp_source.html#l00448">SistemaSaveFood::saldoOferta()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00176">unit_SistemaSaveFood_detalhesOferta()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00176">unit_SistemaSaveFood_detalhesOferta()</a>.</p>
+
+</div>
+</div>
+<a id="a9a6ec2d60a711434835ca2fe7d5a44ac" name="a9a6ec2d60a711434835ca2fe7d5a44ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a6ec2d60a711434835ca2fe7d5a44ac">&#9670;&#160;</a></span>unit_SistemaSaveFood_entrar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_entrar </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052" title="Valida credenciais e abre uma sessao; credenciais invalidas nao autenticam.">SistemaSaveFood::entrar()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00098">98</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00284">Sessao::ativa()</a>, <a class="el" href="model_8h_source.html#l00022">Consumidor</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00433">SistemaSaveFood::permitir()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00098">unit_SistemaSaveFood_entrar()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00098">unit_SistemaSaveFood_entrar()</a>.</p>
+
+</div>
+</div>
+<a id="a0b249dc47612b3aaa545ab7d9987f018" name="a0b249dc47612b3aaa545ab7d9987f018"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b249dc47612b3aaa545ab7d9987f018">&#9670;&#160;</a></span>unit_SistemaSaveFood_listarReservas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_listarReservas </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a81620bdfa5cad325c900e62764dde8c1" title="Lista clones das reservas do restaurante do gerente autenticado.">SistemaSaveFood::listarReservas()</a> (SB05). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00325">325</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00436">SistemaSaveFood::listarReservas()</a>, <a class="el" href="model_8h_source.html#l00026">Pendente</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00325">unit_SistemaSaveFood_listarReservas()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00325">unit_SistemaSaveFood_listarReservas()</a>.</p>
+
+</div>
+</div>
+<a id="a7c5b5c8002fe1e6ef5cf12d58356b649" name="a7c5b5c8002fe1e6ef5cf12d58356b649"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c5b5c8002fe1e6ef5cf12d58356b649">&#9670;&#160;</a></span>unit_SistemaSaveFood_minhasReservas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_minhasReservas </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a48365c371ed4a91d04570784614c3c0b" title="Lista clones das reservas do consumidor autenticado.">SistemaSaveFood::minhasReservas()</a> (SB04). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00287">287</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8h_source.html#l00026">Cancelada</a>, <a class="el" href="system_8cpp_source.html#l00427">SistemaSaveFood::cancelarReserva()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00430">SistemaSaveFood::minhasReservas()</a>, <a class="el" href="model_8h_source.html#l00026">Pendente</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00287">unit_SistemaSaveFood_minhasReservas()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00287">unit_SistemaSaveFood_minhasReservas()</a>.</p>
+
+</div>
+</div>
+<a id="af6f811bc6e15aed45fe4af053b893fb1" name="af6f811bc6e15aed45fe4af053b893fb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6f811bc6e15aed45fe4af053b893fb1">&#9670;&#160;</a></span>unit_SistemaSaveFood_nome()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_nome </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a17d1bac9a5fdecfcfae96e4c9adc93e3" title="Nome do sistema.">SistemaSaveFood::nome()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00401">401</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00451">SistemaSaveFood::nome()</a>, <a class="el" href="class_sistema_save_food.html#a26bce92faed1b7ac20d8eef8bd703e51">SistemaSaveFood::SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00401">unit_SistemaSaveFood_nome()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00401">unit_SistemaSaveFood_nome()</a>.</p>
+
+</div>
+</div>
+<a id="a356e0166c032832ebf9ed8422febeb7c" name="a356e0166c032832ebf9ed8422febeb7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a356e0166c032832ebf9ed8422febeb7c">&#9670;&#160;</a></span>unit_SistemaSaveFood_obterResumo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_obterResumo </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#ab48293e15906be60f6168ba23d48e5b4" title="Soma peso e receita de retiradas confirmadas do restaurante autorizado.">SistemaSaveFood::obterResumo()</a> (SB06). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00365">365</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00439">SistemaSaveFood::confirmarRetirada()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00445">SistemaSaveFood::obterResumo()</a>, <a class="el" href="model_8h_source.html#l00218">ResumoIndicadores::pesoAproveitadoKg</a>, <a class="el" href="model_8h_source.html#l00220">ResumoIndicadores::receitaBrutaReais</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00365">unit_SistemaSaveFood_obterResumo()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00365">unit_SistemaSaveFood_obterResumo()</a>.</p>
+
+</div>
+</div>
+<a id="a0bdf6ff60e32be9e73382589ad37229e" name="a0bdf6ff60e32be9e73382589ad37229e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bdf6ff60e32be9e73382589ad37229e">&#9670;&#160;</a></span>unit_SistemaSaveFood_permitir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_permitir </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#ac355ea163b63969d72b92b384bc32a8d" title="Verifica sessao, perfil e, quando informado, restaurante de vinculo.">SistemaSaveFood::permitir()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00312">312</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8h_source.html#l00022">Consumidor</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8h_source.html#l00022">Gerente</a>, <a class="el" href="system_8cpp_source.html#l00433">SistemaSaveFood::permitir()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00312">unit_SistemaSaveFood_permitir()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00312">unit_SistemaSaveFood_permitir()</a>.</p>
+
+</div>
+</div>
+<a id="a170d656826b74c8326e4209a982d7019" name="a170d656826b74c8326e4209a982d7019"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a170d656826b74c8326e4209a982d7019">&#9670;&#160;</a></span>unit_SistemaSaveFood_publicarOferta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_publicarOferta </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a6a87d4a75f0e2c55280f644e30a2368f" title="Publica oferta de gerente autorizado; retorna ID positivo ou zero em caso de recusa.">SistemaSaveFood::publicarOferta()</a> (SB01). </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00124">124</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00318">Oferta::ativa()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8cpp_source.html#l00310">Oferta::id()</a>, <a class="el" href="model_8cpp_source.html#l00311">Oferta::idRestaurante()</a>, <a class="el" href="system_8cpp_source.html#l00410">SistemaSaveFood::publicarOferta()</a>, <a class="el" href="model_8cpp_source.html#l00314">Oferta::quantidadeDisponivel()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00124">unit_SistemaSaveFood_publicarOferta()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00124">unit_SistemaSaveFood_publicarOferta()</a>.</p>
+
+</div>
+</div>
+<a id="a14ae9b29073a1bec9d391b7ea14191a9" name="a14ae9b29073a1bec9d391b7ea14191a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14ae9b29073a1bec9d391b7ea14191a9">&#9670;&#160;</a></span>unit_SistemaSaveFood_reservar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_reservar </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a9d037641d97ae34993cee98da2758740" title="Solicita reserva de unidades; retorna false se a operacao for recusada.">SistemaSaveFood::reservar()</a> (SB03), inclusive a disputa concorrente da secao 3.3. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00204">204</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00427">SistemaSaveFood::cancelarReserva()</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="model_8cpp_source.html#l00341">Reserva::id()</a>, <a class="el" href="system_8cpp_source.html#l00436">SistemaSaveFood::listarReservas()</a>, <a class="el" href="system_8cpp_source.html#l00430">SistemaSaveFood::minhasReservas()</a>, <a class="el" href="model_8h_source.html#l00026">Pendente</a>, <a class="el" href="system_8cpp_source.html#l00423">SistemaSaveFood::reservar()</a>, <a class="el" href="system_8cpp_source.html#l00448">SistemaSaveFood::saldoOferta()</a>, <a class="el" href="model_8cpp_source.html#l00349">Reserva::situacao()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00204">unit_SistemaSaveFood_reservar()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00204">unit_SistemaSaveFood_reservar()</a>.</p>
+
+</div>
+</div>
+<a id="ad2aff4379ea156610e6b136c0584fe3e" name="ad2aff4379ea156610e6b136c0584fe3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2aff4379ea156610e6b136c0584fe3e">&#9670;&#160;</a></span>unit_SistemaSaveFood_sair()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_sair </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#a863c26ef5d86679fad5b93e1475bc659" title="Encerra uma sessao de acesso ao sistema.">SistemaSaveFood::sair()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00112">112</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00284">Sessao::ativa()</a>, <a class="el" href="model_8h_source.html#l00022">Consumidor</a>, <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00433">SistemaSaveFood::permitir()</a>, <a class="el" href="system_8cpp_source.html#l00409">SistemaSaveFood::sair()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00112">unit_SistemaSaveFood_sair()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00112">unit_SistemaSaveFood_sair()</a>.</p>
+
+</div>
+</div>
+<a id="a3fb73892da5b64f2a566e1bcad63868e" name="a3fb73892da5b64f2a566e1bcad63868e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fb73892da5b64f2a566e1bcad63868e">&#9670;&#160;</a></span>unit_SistemaSaveFood_saldoOferta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_SistemaSaveFood_saldoOferta </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_sistema_save_food.html#aa4ae865be31f18c9830eaf4b47173e41" title="Retorna o saldo da oferta ou -1 se inexistente ou inacessivel.">SistemaSaveFood::saldoOferta()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00388">388</a> do arquivo <a class="el" href="unit___sistema_save_food_8cpp_source.html">unit_SistemaSaveFood.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="system_8cpp_source.html#l00406">SistemaSaveFood::entrar()</a>, <a class="el" href="system_8cpp_source.html#l00448">SistemaSaveFood::saldoOferta()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00388">unit_SistemaSaveFood_saldoOferta()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00409">run_unit_test_SistemaSaveFood()</a> e <a class="el" href="unit___sistema_save_food_8cpp_source.html#l00388">unit_SistemaSaveFood_saldoOferta()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___sistema_save_food_8h.html">unit_SistemaSaveFood.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

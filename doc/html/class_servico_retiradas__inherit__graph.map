@@ -1,0 +1,7 @@
+<map id="ServicoRetiradas" name="ServicoRetiradas">
+<area shape="rect" id="Node000001" title="Handle do servico IServicoRetiradas: delega ao body." alt="" coords="95,229,235,427"/>
+<area shape="rect" id="Node000002" href="$class_i_servico_retiradas.html" title="Contrato de consulta e confirmacao de retirada (SB05)." alt="" coords="5,5,149,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,193,131,230,126,230,115,198"/>
+<area shape="rect" id="Node000003" href="$class_handle.html" title=" " alt="" coords="173,29,336,157"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="227,169,205,231,200,228,224,173"/>
+</map>

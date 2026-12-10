@@ -1,0 +1,29 @@
+digraph Composite {
+  graph [rankdir=TB, bgcolor="white", pad=.35, nodesep=.4, ranksep=.55, fontname="Arial", fontsize=18,
+         label="SaveFood - padrao Composite (variante segura)", labelloc=t, compound=true];
+  node [shape=record, style=filled, fontname="Arial", fontsize=10, color="#475569"];
+  edge [color="#475569", arrowsize=.7, fontname="Arial", fontsize=9];
+
+  subgraph cluster_classes { label="Classes (papeis do padrao)"; style="rounded,filled"; fillcolor="#f8fafc"; color="#94a3b8";
+    Comp [label="{\<\<interface\>\> ISistemaSaveFood   (Componente)|entrar() publicarOferta() consultarOfertas()\lreservar() obterResumo() ... nome()\l}", fillcolor="#bfdbfe", style="filled,dashed"];
+    IComp [label="{\<\<interface\>\> ISistemaComposto|adicionar(filho)\lremover(filho)\lnumeroDeFilhos()  filho(i)\l}", fillcolor="#bfdbfe", style="filled,dashed"];
+    Folha [label="{SistemaSaveFood   (Folha)|dados reais: restaurantes, ofertas, reservas\l}", fillcolor="#fde68a"];
+    Composto [label="{SistemaComposto   (Composto)|filhos: ISistemaSaveFood 0..*\ltraducao de IDs e sessoes por nivel\l|consultas: agrega os filhos\loperacoes: encaminha ao filho dono\l}", fillcolor="#bbf7d0"];
+    Folha -> Comp [arrowhead=empty, style=dashed];
+    IComp -> Comp [arrowhead=empty];
+    Composto -> IComp [arrowhead=empty, style=dashed];
+    Composto -> Comp [arrowhead=odiamond, dir=back, label=" filhos 0..*", arrowtail=diamond];
+  }
+
+  subgraph cluster_objetos { label="Objetos da demonstracao (rede -> cidades -> sistemas locais)"; style="rounded,filled"; fillcolor="#f0fdf4"; color="#86efac";
+    node [shape=box, style="rounded,filled"];
+    rede [label="Rede Minas\n(SistemaComposto)", fillcolor="#bbf7d0"];
+    op [label="Ouro Preto\n(SistemaComposto)", fillcolor="#bbf7d0"];
+    mar [label="Mariana\n(SistemaComposto)", fillcolor="#bbf7d0"];
+    c1 [label="Ouro Preto - Centro\n(SistemaSaveFood)", fillcolor="#fde68a"];
+    c2 [label="Ouro Preto - Bauxita\n(SistemaSaveFood)", fillcolor="#fde68a"];
+    c3 [label="Mariana - Centro\n(SistemaSaveFood)", fillcolor="#fde68a"];
+    rede -> op; rede -> mar; op -> c1; op -> c2; mar -> c3;
+  }
+  Composto -> rede [style=invis];
+}

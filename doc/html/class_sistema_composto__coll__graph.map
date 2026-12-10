@@ -1,0 +1,13 @@
+<map id="SistemaComposto" name="SistemaComposto">
+<area shape="rect" id="Node000001" title="Handle do sistema composto (papel &quot;Composite&quot; do padrao)." alt="" coords="110,1536,258,2160"/>
+<area shape="rect" id="Node000002" href="$class_i_sistema_composto.html" title="Sistema composto por outros sistemas (padrao Composite, variante segura)." alt="" coords="5,1268,157,1487"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,1499,119,1536,113,1536,108,1504"/>
+<area shape="rect" id="Node000003" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="6,508,157,940"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="82,952,84,1268,79,1268,81,957"/>
+<area shape="rect" id="Node000004" href="$class_handle.html" title=" " alt="" coords="181,1321,395,1433"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="273,1445,255,1537,250,1536,272,1450"/>
+<area shape="rect" id="Node000005" href="$class_sistema_composto_body.html" title="Body do SistemaComposto: filhos, sessoes e tabelas de traducao de IDs." alt="" coords="199,252,377,1196"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="288,1193,291,1305,285,1304,288,1198"/>
+<area shape="rect" id="Node000006" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="244,5,332,203"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="288,215,291,253,285,252,288,220"/>
+</map>

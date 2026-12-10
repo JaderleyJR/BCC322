@@ -1,0 +1,12 @@
+<map id="src/dominio/model.h" name="src/dominio/model.h">
+<area shape="rect" id="Node000001" title="Classes do dominio, perfis e estados." alt="" coords="34,5,173,32"/>
+<area shape="rect" id="Node000002" href="$exportacao_8h.html" title="Macros de exportacao dos componentes (bibliotecas compartilhadas)." alt="" coords="5,229,114,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,35,64,55,44,81,32,107,26,130,26,152,31,181,46,215,40,216,26,182,21,153,21,129,27,106,40,79,60,51,87,30"/>
+<area shape="rect" id="Node000003" href="$handle_body_8h.html" title="The classes Handle and Body implements &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;)...." alt="" coords="54,80,153,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="104,30,106,65,101,64,103,35"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="177,80,230,107"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="121,30,176,70,171,71,121,35"/>
+<area shape="rect" id="Node000004" href="$contador_handle_body_8h.html" title="Contadores de depuracao do template Handle/Body." alt="" coords="41,155,193,181"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="107,105,114,140,109,139,105,110"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="109,181,81,219,77,215,104,183"/>
+</map>

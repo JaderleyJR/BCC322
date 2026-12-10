@@ -1,0 +1,21 @@
+<map id="test/unit/unit_ContadorHandleBody.cpp" name="test/unit/unit_ContadorHandleBody.cpp">
+<area shape="rect" id="Node000001" title="Testes unitarios da classe ContadorHandleBody." alt="" coords="200,5,394,48"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,96,74,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="229,51,90,95,87,90,232,46"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="98,96,181,123"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="255,51,179,91,176,86,258,47"/>
+<area shape="rect" id="Node000004" href="$unit___contador_handle_body_8h.html" title="Assinaturas dos testes unitarios da classe ContadorHandleBody." alt="" coords="205,96,388,123"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="298,46,299,81,294,79,296,51"/>
+<area shape="rect" id="Node000005" href="$contador_handle_body_8h.html" title="Contadores de depuracao do template Handle/Body." alt="" coords="396,245,563,288"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="339,46,373,67,403,94,431,149,467,232,462,231,427,152,399,98,370,71,339,51"/>
+<area shape="rect" id="Node000007" href="$model_8h.html" title="Classes do dominio, perfis e estados." alt="" coords="492,96,654,123"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="368,46,517,90,512,92,368,51"/>
+<area shape="rect" id="Node000006" href="$exportacao_8h.html" title="Macros de exportacao dos componentes (bibliotecas compartilhadas)." alt="" coords="485,336,594,363"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="496,286,524,324,519,323,494,291"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="577,121,585,194,584,241,577,289,560,325,556,321,572,287,579,241,580,194,574,125"/>
+<area shape="rect" id="Node000008" href="$handle_body_8h.html" title="The classes Handle and Body implements &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;)...." alt="" coords="463,171,562,197"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="565,122,534,161,531,157,560,125"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="637,171,690,197"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="589,121,639,161,634,161,588,126"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="510,196,496,233,492,229,506,200"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="Usuario" name="Usuario">
+<area shape="rect" id="Node000001" title="Conta de gerente ou consumidor, com credenciais de demonstracao (handle)." alt="" coords="24,747,137,1008"/>
+<area shape="rect" id="Node000002" href="$class_handle.html" title=" " alt="" coords="5,585,156,697"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,709,83,747,78,747,80,715"/>
+<area shape="rect" id="Node000003" href="$class_usuario_body.html" title="Body de Usuario: estado e implementacao." alt="" coords="24,252,137,513"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,510,83,569,78,568,80,516"/>
+<area shape="rect" id="Node000004" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="37,5,124,203"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="81,215,83,252,78,252,81,220"/>
+</map>

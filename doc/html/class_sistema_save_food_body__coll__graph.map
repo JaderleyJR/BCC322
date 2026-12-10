@@ -1,0 +1,5 @@
+<map id="SistemaSaveFoodBody" name="SistemaSaveFoodBody">
+<area shape="rect" id="Node000001" title="Body do SistemaSaveFood: dados em memoria, mutex e regras de negocio." alt="" coords="5,251,195,960"/>
+<area shape="rect" id="Node000002" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="57,5,144,203"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,215,103,251,98,251,100,220"/>
+</map>

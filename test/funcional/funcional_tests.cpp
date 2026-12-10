@@ -1,5 +1,5 @@
 /** @file funcional_tests.cpp
- * @brief Cenarios de aceitacao de SB03, SB04 e SB05.
+ * @brief Cenarios de aceitacao de SB03, SB04, SB05 e do Composite.
  *
  * Testes de caixa-preta: usam somente as interfaces publicas e as
  * fabricas dos componentes, como faria a camada de apresentacao.
@@ -188,6 +188,70 @@ bool testeConfirmarRetirada() {
         return true;
     } catch (const std::exception& erro) {
         std::cerr << "[FALHOU] SB05: " << erro.what() << '\n';
+        return false;
+    }
+}
+
+// Composite - sistemas feitos de sistemas (rede -> cidades -> sistemas locais).
+bool testeRedeDeSistemas() {
+    try {
+        auto rede = FabricaSistema::criarSistemaComposto("Rede Minas");
+        auto ouroPreto = FabricaSistema::criarSistemaComposto("Ouro Preto");
+        auto mariana = FabricaSistema::criarSistemaComposto("Mariana");
+        auto centro = FabricaSistema::criarSistema("Ouro Preto - Centro", "centro.");
+        auto bauxita = FabricaSistema::criarSistema("Ouro Preto - Bauxita", "bauxita.");
+        auto marianaCentro = FabricaSistema::criarSistema("Mariana - Centro", "mariana.");
+        verificar(ouroPreto->adicionar(*centro) && ouroPreto->adicionar(*bauxita) &&
+                  mariana->adicionar(*marianaCentro) && rede->adicionar(*ouroPreto) &&
+                  rede->adicionar(*mariana), "Falha ao montar a arvore");
+
+        // CT-02 (estrutura): a arvore recusa ciclos e um segundo pai.
+        verificar(!ouroPreto->adicionar(*rede), "Ciclo aceito");
+        verificar(!mariana->adicionar(*centro), "Sistema com dois pais aceito");
+
+        // CT-01: a raiz funciona como um unico sistema.
+        auto autenticacao = FabricaServicos::criarAutenticacao(*rede);
+        Sessao gCentro, gMariana, consumidor;
+        verificar(autenticacao->entrar("centro.gerente@savefood.demo", "gerente123", gCentro) &&
+                  autenticacao->entrar("mariana.gerente@savefood.demo", "gerente123", gMariana) &&
+                  autenticacao->entrar("consumidor@savefood.demo", "consumidor123", consumidor),
+                  "Falha no login pela raiz");
+        Oferta marmita, pao;
+        verificar(FabricaServicos::criarOfertas(*rede, gCentro)->publicar(
+                      DadosOferta{"Marmita", 5, 2.5, 12.0, "18h-19h"}, marmita) &&
+                  FabricaServicos::criarOfertas(*rede, gMariana)->publicar(
+                      DadosOferta{"Pao de queijo", 10, 1.0, 3.0, "8h-9h"}, pao),
+                  "Falha ao publicar pela raiz");
+        verificar(marmita.id() != pao.id(), "IDs de sistemas diferentes colidiram na raiz");
+
+        auto catalogo = FabricaServicos::criarOfertas(*rede, consumidor)->consultar(FiltroOferta{});
+        verificar(catalogo.size() == 2, "Catalogo da rede nao reuniu os sistemas locais");
+
+        auto reservas = FabricaServicos::criarReservas(*rede, consumidor);
+        Reserva r;
+        verificar(reservas->reservar(pao.id(), 4, r), "Reserva pela raiz recusada");
+        verificar(!FabricaServicos::criarRetiradas(*rede, gCentro)->confirmar(r.id(), DadosRetirada{4, 0.4, 12.0}),
+                  "Gerente de outro sistema confirmou a retirada");
+        verificar(FabricaServicos::criarRetiradas(*rede, gMariana)->confirmar(r.id(), DadosRetirada{4, 0.4, 12.0}),
+                  "Gerente de Mariana nao confirmou a retirada");
+        const auto resumo = FabricaServicos::criarIndicadores(*rede, gMariana)->obterResumo();
+        verificar(std::fabs(resumo.receitaBrutaReais - 12.0) < 1e-6, "Indicadores nao chegaram a raiz");
+
+        // A cidade ve apenas a propria subarvore.
+        auto autenticacaoOP = FabricaServicos::criarAutenticacao(*ouroPreto);
+        Sessao consumidorOP;
+        verificar(autenticacaoOP->entrar("consumidor@savefood.demo", "consumidor123", consumidorOP),
+                  "Falha no login na cidade");
+        verificar(FabricaServicos::criarOfertas(*ouroPreto, consumidorOP)->consultar(FiltroOferta{}).size() == 1,
+                  "Ouro Preto enxergou ofertas de Mariana");
+        autenticacaoOP->sair(consumidorOP);
+        autenticacao->sair(consumidor);
+        autenticacao->sair(gMariana);
+        autenticacao->sair(gCentro);
+        std::cout << "[OK] Composite - CT-01: rede usada como um unico sistema; CT-02: ciclo e segundo pai recusados\n";
+        return true;
+    } catch (const std::exception& erro) {
+        std::cerr << "[FALHOU] Composite: " << erro.what() << '\n';
         return false;
     }
 }

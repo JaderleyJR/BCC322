@@ -1,0 +1,14 @@
+<map id="ServicoRetiradasBody" name="ServicoRetiradasBody">
+<area shape="rect" id="Node000001" title="Body de ServicoRetiradas: estado e implementacao das operacoes." alt="" coords="61,1187,202,1299"/>
+<area shape="rect" id="Node000002" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="5,5,92,203"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="38,220,35,349,35,900,37,961,43,1009,54,1055,73,1114,104,1187,99,1188,68,1116,49,1057,38,1010,32,962,30,900,30,349,38,215"/>
+<area shape="rect" id="Node000006" href="$class_sessao_body.html" title="Body de Sessao: estado e implementacao." alt="" coords="85,252,172,449"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="85,214,100,252,94,252,86,219"/>
+<area shape="rect" id="Node000003" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="205,683,356,1115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="223,1113,201,1164,194,1175,190,1171,196,1161,219,1116"/>
+<area shape="rect" id="Node000004" href="$class_sessao.html" title="Identificacao temporaria de um usuario autenticado (handle)." alt="" coords="82,768,181,1029"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="133,1027,134,1170,129,1169,130,1031"/>
+<area shape="rect" id="Node000005" href="$class_handle.html" title=" " alt="" coords="70,521,220,633"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="142,645,140,769,134,768,141,651"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="136,446,142,504,137,504,136,452"/>
+</map>

@@ -1,5 +1,5 @@
 /** @file funcional_tests.h
- * @brief Declaracoes dos tres testes funcionais da Sprint 3.
+ * @brief Declaracoes dos testes funcionais (SB03, SB04, SB05 e Composite).
  */
 #ifndef SAVEFOOD_FUNCIONAL_TESTS_H
 #define SAVEFOOD_FUNCIONAL_TESTS_H
@@ -10,5 +10,7 @@ bool testeReservarQuantidade();  // SB03
 bool testeCancelarReserva();     // SB04
 /** @brief SB05: retirada valida e acesso de gerente de outro restaurante negado (CT-01 e CT-02). */
 bool testeConfirmarRetirada();   // SB05
+/** @brief Composite: rede -> cidades -> sistemas locais usada como um unico sistema (CT-01 e CT-02). */
+bool testeRedeDeSistemas();      // Composite
 
 #endif

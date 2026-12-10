@@ -1,0 +1,5 @@
+<map id="Gráfico de Hierarquia de Classes" name="Gráfico de Hierarquia de Classes">
+<area shape="rect" id="Node000000" href="$class_handle.html" title=" " alt="" coords="5,5,193,32"/>
+<area shape="rect" id="Node000001" href="$class_restaurante.html" title="Estabelecimento responsavel pelas ofertas comerciais (handle)." alt="" coords="241,5,333,32"/>
+<area shape="poly" id="edge16_Node000000_Node000001" title=" " alt="" coords="208,16,243,19,238,19,208,21"/>
+</map>

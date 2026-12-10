@@ -1,0 +1,10 @@
+digraph "Gráfico de Hierarquia de Classes"
+{
+ // INTERACTIVE_SVG=YES
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node0 [id="Node000000",label="SistemaCompostoBody\l::Filho",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$struct_sistema_composto_body_1_1_filho.html",tooltip="Um filho e o seu tipo concreto (para identidade e vinculo com o pai)."];
+}

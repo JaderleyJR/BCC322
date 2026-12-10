@@ -1,0 +1,14 @@
+digraph "Gráfico de Hierarquia de Classes"
+{
+ // INTERACTIVE_SVG=YES
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node0 [id="Node000000",label="Handle\< ServicoIndicadores\lBody \>",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_handle.html",tooltip=" "];
+  Node0 -> Node1 [id="edge21_Node000000_Node000001",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 [id="Node000001",label="ServicoIndicadores",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_servico_indicadores.html",tooltip="Handle do servico IServicoIndicadores: delega ao body."];
+  Node2 [id="Node000002",label="IServicoIndicadores",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_i_servico_indicadores.html",tooltip="Contrato de consulta de indicadores do restaurante (SB06)."];
+  Node2 -> Node1 [id="edge22_Node000002_Node000001",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

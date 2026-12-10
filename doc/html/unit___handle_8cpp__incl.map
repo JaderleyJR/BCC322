@@ -1,0 +1,19 @@
+<map id="test/unit/unit_Handle.cpp" name="test/unit/unit_Handle.cpp">
+<area shape="rect" id="Node000001" title="Testes unitarios do template Handle, baseados no main.cpp do professor." alt="" coords="69,5,235,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="36,179,105,205"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,35,45,53,28,66,14,81,9,92,8,103,14,125,29,147,47,167,42,169,24,151,10,128,3,103,4,91,10,79,24,62,42,48,84,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="24,88,77,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="135,35,80,80,76,77,137,30"/>
+<area shape="rect" id="Node000004" href="$unit___handle_8h.html" title="Assinaturas dos testes unitarios do template Handle (handleBody.h)." alt="" coords="101,88,203,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="153,30,154,73,149,72,151,35"/>
+<area shape="rect" id="Node000005" href="$apoio__handle__body_8h.html" title="Verificacoes reutilizaveis do uso do template Handle/Body." alt="" coords="226,88,368,115"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="175,30,264,79,259,81,174,35"/>
+<area shape="rect" id="Node000008" href="$handle_body_8h.html" title="The classes Handle and Body implements &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;)...." alt="" coords="392,80,546,123"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="202,30,379,75,375,78,202,35"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="264,118,118,175,116,170,266,113"/>
+<area shape="rect" id="Node000006" href="$contador_handle_body_8h.html" title="Contadores de depuracao do template Handle/Body." alt="" coords="299,171,466,213"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="310,113,355,160,350,160,309,118"/>
+<area shape="rect" id="Node000007" href="$exportacao_8h.html" title="Macros de exportacao dos componentes (bibliotecas compartilhadas)." alt="" coords="328,261,437,288"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="384,212,385,247,380,244,381,216"/>
+<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="451,122,414,162,411,158,447,124"/>
+</map>

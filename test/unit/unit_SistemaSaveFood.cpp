@@ -38,6 +38,12 @@ void unit_SistemaSaveFood_constructor(void) {
     // Nenhuma oferta existe no sistema recem-criado.
     Sessao c = s.entrar(EMAIL_CONSUMIDOR_1, SENHA_CONSUMIDOR);
     assert(s.consultarOfertas(c).empty());
+    // Construtor com nome e prefixo dos gerentes (sistemas locais de uma rede).
+    SistemaSaveFood local("Ouro Preto - Centro", "centro.");
+    assert(local.entrar("centro.gerente@savefood.demo", SENHA_GERENTE).ativa());
+    assert(local.entrar("centro.gerente2@savefood.demo", SENHA_GERENTE).ativa());
+    assert(!local.entrar(EMAIL_GERENTE_A, SENHA_GERENTE).ativa());           // sem o prefixo
+    assert(local.entrar(EMAIL_CONSUMIDOR_1, SENHA_CONSUMIDOR).ativa());       // consumidores da rede
 }
 
 void unit_SistemaSaveFood_copyConstructor(void) {
@@ -392,6 +398,14 @@ void unit_SistemaSaveFood_saldoOferta(void) {
     assert(s.saldoOferta(Sessao(), oferta) == -1); // sem sessao
 }
 
+void unit_SistemaSaveFood_nome(void) {
+    assert(SistemaSaveFood().nome() == "SaveFood");
+    assert(SistemaSaveFood("Mariana - Centro").nome() == "Mariana - Centro");
+    SistemaSaveFood original("Bauxita");
+    SistemaSaveFood copia(original);
+    assert(copia.nome() == "Bauxita");
+}
+
 void run_unit_test_SistemaSaveFood(void) {
     unit_SistemaSaveFood_constructor();
     unit_SistemaSaveFood_copyConstructor();
@@ -410,4 +424,5 @@ void run_unit_test_SistemaSaveFood(void) {
     unit_SistemaSaveFood_confirmarRetirada();
     unit_SistemaSaveFood_obterResumo();
     unit_SistemaSaveFood_saldoOferta();
+    unit_SistemaSaveFood_nome();
 }

@@ -1,0 +1,9 @@
+<map id="Restaurante" name="Restaurante">
+<area shape="rect" id="Node000001" title="Estabelecimento responsavel pelas ofertas comerciais (handle)." alt="" coords="38,619,149,816"/>
+<area shape="rect" id="Node000002" href="$class_handle.html" title=" " alt="" coords="5,457,182,569"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,582,96,619,91,618,93,587"/>
+<area shape="rect" id="Node000003" href="$class_restaurante_body.html" title="Body de Restaurante: estado e implementacao." alt="" coords="38,252,150,385"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,382,96,441,91,441,93,388"/>
+<area shape="rect" id="Node000004" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="50,5,137,203"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,215,96,252,91,252,93,220"/>
+</map>

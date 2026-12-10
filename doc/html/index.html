@@ -1,0 +1,425 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: SaveFood</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">SaveFood </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<p>Projeto em C++17 para a disciplina de Engenharia de Software da UFOP. O codigo implementa o fluxo comercial minimo definido no backlog: acesso, publicacao, consulta, reserva, cancelamento, confirmacao presencial e indicadores basicos (SB01 a SB06 do Projeto da API).</p>
+<p><b>Composite.</b> Sistemas podem ser feitos de sistemas (rede -&gt; cidades -&gt; sistemas locais); veja a secao "Padrao Composite".</p>
+<p><b>Handle/Body (Bridge).</b> Todas as classes concretas aplicam o template Handle/Body do professor; veja a secao "Idioma Handle/Body".</p>
+<p><b>Sprint 7 - Arquitetura em camadas: componentizacao + fabricas.</b> Cada camada do produto e um componente separado (biblioteca compartilhada: <span class="tt">.so</span> no Linux, <span class="tt">.dll</span> no Windows). As camadas superiores conhecem as inferiores apenas por interfaces abstratas e obtem os objetos por fabricas.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Arquitetura em camadas</h1>
+<div class="image">
+<object type="image/svg+xml" data="camadas.svg" style="pointer-events: none;"></object>
+<div class="caption">
+Camadas</div></div>
+    <table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Camada  </th><th class="markdownTableHeadNone">Pasta  </th><th class="markdownTableHeadNone">Componente  </th><th class="markdownTableHeadNone">Interface publica  </th><th class="markdownTableHeadNone">Fabrica  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">4 Apresentacao  </td><td class="markdownTableBodyNone"><span class="tt">src/main.cpp</span>, <span class="tt">src/apresentacao/</span>  </td><td class="markdownTableBodyNone"><span class="tt">bin/savefood</span> (executavel)  </td><td class="markdownTableBodyNone">-  </td><td class="markdownTableBodyNone">-  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">3 Servicos  </td><td class="markdownTableBodyNone"><span class="tt">src/servicos/</span>  </td><td class="markdownTableBodyNone"><span class="tt">libsavefood_servicos.so</span> / <span class="tt">savefood_servicos.dll</span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="servicos__api_8h.html" title="Interface publica da camada de servicos: tipos de entrada, interfaces IServico* e FabricaServicos.">servicos_api.h</a></span>: <span class="tt"><a class="el" href="class_i_servico_autenticacao.html" title="Contrato para abrir e encerrar sessoes.">IServicoAutenticacao</a></span>, <span class="tt"><a class="el" href="class_i_servico_acesso.html" title="Contrato auxiliar para verificar autorizacao.">IServicoAcesso</a></span>, <span class="tt"><a class="el" href="class_i_servico_ofertas.html" title="Contrato de publicacao, pesquisa e detalhamento de ofertas (SB01 e SB02).">IServicoOfertas</a></span>, <span class="tt"><a class="el" href="class_i_servico_reservas.html" title="Contrato de reserva e cancelamento de unidades (SB03 e SB04).">IServicoReservas</a></span>, <span class="tt"><a class="el" href="class_i_servico_retiradas.html" title="Contrato de consulta e confirmacao de retirada (SB05).">IServicoRetiradas</a></span>, <span class="tt"><a class="el" href="class_i_servico_indicadores.html" title="Contrato de consulta de indicadores do restaurante (SB06).">IServicoIndicadores</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_fabrica_servicos.html" title="Fabrica da camada de servicos: unico ponto de criacao dos servicos.">FabricaServicos</a></span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">2 Nucleo  </td><td class="markdownTableBodyNone"><span class="tt">src/nucleo/</span>  </td><td class="markdownTableBodyNone"><span class="tt">libsavefood_nucleo.so</span> / <span class="tt">savefood_nucleo.dll</span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="sistema__api_8h.html" title="Interface publica da camada de nucleo: ISistemaSaveFood e FabricaSistema.">sistema_api.h</a></span>: <span class="tt"><a class="el" href="class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo).">ISistemaSaveFood</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_fabrica_sistema.html" title="Fabrica da camada de nucleo: unico ponto de criacao do sistema.">FabricaSistema</a></span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">1 Dominio  </td><td class="markdownTableBodyNone"><span class="tt">src/dominio/</span>  </td><td class="markdownTableBodyNone"><span class="tt">libsavefood_dominio.so</span> / <span class="tt">savefood_dominio.dll</span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="model_8h.html" title="Classes do dominio, perfis e estados.">model.h</a></span>: <span class="tt"><a class="el" href="class_restaurante.html" title="Estabelecimento responsavel pelas ofertas comerciais (handle).">Restaurante</a></span>, <span class="tt"><a class="el" href="class_usuario.html" title="Conta de gerente ou consumidor, com credenciais de demonstracao (handle).">Usuario</a></span>, <span class="tt"><a class="el" href="class_sessao.html" title="Identificacao temporaria de um usuario autenticado (handle).">Sessao</a></span>, <span class="tt"><a class="el" href="class_oferta.html" title="Lote comercial com quantidade, peso, preco e janela de retirada (handle).">Oferta</a></span>, <span class="tt"><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a></span>, <span class="tt"><a class="el" href="struct_resumo_indicadores.html" title="Totais de peso e receita de retiradas confirmadas.">ResumoIndicadores</a></span>  </td><td class="markdownTableBodyNone">-  </td></tr>
+</table>
+<p>Regras seguidas:</p>
+<ul>
+<li><b>Dependencia so para baixo.</b> Cada camada inclui apenas cabecalhos da camada imediatamente inferior (ou do dominio). Nenhuma camada inclui algo de uma camada superior.</li>
+<li><b>Dependencia por abstracao.</b> A apresentacao inclui somente <span class="tt"><a class="el" href="servicos__api_8h.html" title="Interface publica da camada de servicos: tipos de entrada, interfaces IServico* e FabricaServicos.">servicos_api.h</a></span> (que traz <span class="tt"><a class="el" href="sistema__api_8h.html" title="Interface publica da camada de nucleo: ISistemaSaveFood e FabricaSistema.">sistema_api.h</a></span>); ela nunca ve <span class="tt"><a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a></span> nem <span class="tt"><a class="el" href="class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body.">ServicoOfertas</a></span>. Os servicos guardam um <span class="tt">ISistemaSaveFood*</span>, nao a classe concreta: por isso <span class="tt">libsavefood_servicos.so</span> nem precisa do nucleo para ser carregada (<span class="tt">readelf -d</span> lista apenas o dominio).</li>
+<li><b>Fabricas como unico ponto de criacao.</b> <span class="tt"><a class="el" href="class_fabrica_sistema.html#a598730f38c953697ed1cbd8ec790eb35" title="Cria um sistema em memoria com as contas de demonstracao.">FabricaSistema::criarSistema()</a></span> e <span class="tt">FabricaServicos::criar...()</span> devolvem <span class="tt">std::unique_ptr</span> para a interface. Trocar o sistema em memoria por uma versao com banco de dados exigira alterar so a fabrica do nucleo; a apresentacao e os servicos nao mudam. As fabricas tem construtor removido (<span class="tt">= delete</span>), pois so possuem metodos estaticos.</li>
+<li><b>Visibilidade controlada.</b> As bibliotecas sao compiladas com <span class="tt">-fvisibility=hidden</span> (Linux) e <span class="tt">__declspec(dllexport)</span> (Windows), via <span class="tt"><a class="el" href="exportacao_8h.html" title="Macros de exportacao dos componentes (bibliotecas compartilhadas).">src/exportacao.h</a></span>. So as classes marcadas com <span class="tt">SAVEFOOD_&lt;CAMADA&gt;_API</span> sao exportadas; funcoes internas, como <span class="tt">paraMinusculas</span> e o hash de senha, ficam invisiveis fora do componente (<span class="tt">make simbolos</span> lista o que cada um exporta).</li>
+<li><b>Interfaces com destrutor virtual.</b> Os destrutores das interfaces sao definidos nas fabricas (<span class="tt">fabrica_*.cpp</span>), ancorando a tabela virtual e as informacoes de tipo dentro do proprio componente.</li>
+<li>As classes concretas continuam exportadas apenas para os <b>testes unitarios de caixa-branca</b>. Os <b>testes funcionais sao de caixa-preta</b>: usam somente fabricas e interfaces, como a apresentacao.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Padrao Composite: sistemas feitos de sistemas</h1>
+<div class="image">
+<object type="image/svg+xml" data="composite.svg" style="pointer-events: none;"></object>
+<div class="caption">
+Composite</div></div>
+    <p>Um sistema do SaveFood pode ser formado por outros sistemas, que por sua vez sao formados por outros, em qualquer profundidade. A arvore adotada e <b>rede -&gt; cidades -&gt; sistemas locais de restaurantes</b>:</p>
+<div class="fragment"><div class="line">Rede Minas [composto, 2 filhos]</div>
+<div class="line">  Ouro Preto [composto, 2 filhos]</div>
+<div class="line">    Ouro Preto - Centro [sistema local]</div>
+<div class="line">    Ouro Preto - Bauxita [sistema local]</div>
+<div class="line">  Mariana [composto, 1 filho]</div>
+<div class="line">    Mariana - Centro [sistema local]</div>
+</div><!-- fragment --><table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone"><a class="el" href="model_8h.html#ad753c9760ea01294f409018f837341b4">Papel</a> no padrao  </th><th class="markdownTableHeadNone">Classe  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Componente  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo).">ISistemaSaveFood</a></span> (interface comum a folhas e compostos)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Folha  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a></span> (guarda restaurantes, ofertas e reservas de verdade)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Composto  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_sistema_composto.html" title="Handle do sistema composto (papel &quot;Composite&quot; do padrao).">SistemaComposto</a></span>, que implementa <span class="tt"><a class="el" href="class_i_sistema_composto.html" title="Sistema composto por outros sistemas (padrao Composite, variante segura).">ISistemaComposto</a></span> e guarda filhos <span class="tt"><a class="el" href="class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo).">ISistemaSaveFood</a></span>  </td></tr>
+</table>
+<p><b>Variante segura.</b> <span class="tt">adicionar</span>, <span class="tt">remover</span>, <span class="tt">numeroDeFilhos</span> e <span class="tt">filho</span> existem somente em <span class="tt"><a class="el" href="class_i_sistema_composto.html" title="Sistema composto por outros sistemas (padrao Composite, variante segura).">ISistemaComposto</a></span>, e nao em <span class="tt"><a class="el" href="class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo).">ISistemaSaveFood</a></span>: uma folha nao precisa ter metodos de filhos que nao fariam sentido para ela. O custo e que, para percorrer a arvore, o cliente pergunta se o componente e composto (<span class="tt">dynamic_cast</span>), como faz <span class="tt"><a class="el" href="flow_8cpp.html#a9031fdf5c910345d23d7c15e3aecf6ec" title="Escreve a arvore de sistemas, recursivamente, um nivel por recuo.">descreverArvore()</a></span>.</p>
+<p>Como o composto tambem e um <span class="tt"><a class="el" href="class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo).">ISistemaSaveFood</a></span>, a raiz da arvore e usada exatamente como um sistema simples: a mesma <span class="tt"><a class="el" href="class_fabrica_servicos.html" title="Fabrica da camada de servicos: unico ponto de criacao dos servicos.">FabricaServicos</a></span>, os mesmos servicos e as mesmas telas funcionam sobre uma folha, uma cidade ou a rede.</p>
+<ul>
+<li><b>Consultas agregam</b> o resultado de todos os filhos: <span class="tt">consultarOfertas</span> junta os catalogos, <span class="tt">minhasReservas</span> e <span class="tt">listarReservas</span> juntam as reservas e <span class="tt">obterResumo</span> soma os indicadores, recursivamente.</li>
+<li><b>Operacoes sobre um objeto sao encaminhadas</b> ao filho que o possui: <span class="tt">detalhesOferta</span>, <span class="tt">reservar</span>, <span class="tt">cancelarReserva</span>, <span class="tt">confirmarRetirada</span> e <span class="tt">saldoOferta</span>. <span class="tt">publicarOferta</span> vai para o unico filho em que a sessao e de gerente (se houver mais de um, o destino e ambiguo e a publicacao e recusada: publique no sistema local).</li>
+<li><b>Traducao de IDs por nivel.</b> Cada sistema local numera as proprias ofertas a partir de 1. O composto atribui IDs proprios e guarda a correspondencia com o par (filho, ID no filho); como cada nivel traduz so o seu pedaco, a traducao funciona em qualquer profundidade (os testes usam uma cadeia de 6 niveis).</li>
+<li><b>Sessoes.</b> Ao entrar pelo composto, o usuario e autenticado em todos os filhos que o reconhecem, e a sessao devolvida vale para todos eles. Os codigos de sessao sao unicos no processo inteiro, entao uma sessao de um sistema nunca e aceita por engano em outro.</li>
+<li><b>Contas de demonstracao.</b> Cada sistema local tem os proprios gerentes (<span class="tt"><a class="el" href="class_fabrica_sistema.html#a598730f38c953697ed1cbd8ec790eb35" title="Cria um sistema em memoria com as contas de demonstracao.">FabricaSistema::criarSistema</a>("Mariana - Centro", "mariana.")</span> cria <span class="tt">mariana.gerente@savefood.demo</span>); os consumidores sao clientes da rede e existem em todos os sistemas locais.</li>
+<li><b>Arvore valida.</b> <span class="tt">adicionar</span> recusa: o proprio composto, um ciclo (o novo filho ja contem o composto em algum nivel), um sistema que ja tem pai (um sistema contado duas vezes distorceria os totais) e implementacoes desconhecidas. Com Handle/Body isso tambem evita vazamento: um ciclo impediria a contagem de referencias de chegar a zero.</li>
+<li><b>Handle/Body.</b> <span class="tt"><a class="el" href="class_sistema_composto.html" title="Handle do sistema composto (papel &quot;Composite&quot; do padrao).">SistemaComposto</a></span> segue o mesmo idioma das demais classes (body em <span class="tt"><a class="el" href="sistema__composto_8cpp.html" title="Implementacao do SistemaComposto (Composite) no idioma Handle/Body.">sistema_composto.cpp</a></span>). Os filhos sao guardados como handles que compartilham o body do sistema adicionado; destruir a raiz libera a arvore inteira, o que os contadores de handles e bodies confirmam.</li>
+<li><b>Concorrencia.</b> Cada composto tem seu mutex e chama os filhos com ele travado; as travas sao sempre obtidas de cima para baixo numa arvore sem ciclos, entao nao ha espera circular. A disputa da secao 3.3 e repetida atraves da arvore nos testes.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Idioma Handle/Body (Bridge)</h1>
+<div class="image">
+<object type="image/svg+xml" data="handle_body.svg" style="pointer-events: none;"></object>
+<div class="caption">
+Handle/Body</div></div>
+    <p>Todas as classes concretas usam o template do professor (<span class="tt"><a class="el" href="handle_body_8h.html" title="The classes Handle and Body implements &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;)....">src/dominio/handleBody.h</a></span>): a classe publica e o <b>handle</b>, que herda de <span class="tt"><a class="el" href="class_handle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;XBody&gt;</span> e apenas delega (<span class="tt">pImpl_-&gt;metodo(...)</span>); o estado e a logica ficam no <b>body</b> (<span class="tt">XBody</span>, derivado de <span class="tt"><a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a></span>), declarado somente no <span class="tt">.cpp</span> do componente. Assim a implementacao fica de fato escondida atras do handle.</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Classe (handle)  </th><th class="markdownTableHeadNone"><a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a> (escondido em)  </th><th class="markdownTableHeadNone">Componente  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_restaurante.html" title="Estabelecimento responsavel pelas ofertas comerciais (handle).">Restaurante</a></span>, <span class="tt"><a class="el" href="class_usuario.html" title="Conta de gerente ou consumidor, com credenciais de demonstracao (handle).">Usuario</a></span>, <span class="tt"><a class="el" href="class_sessao.html" title="Identificacao temporaria de um usuario autenticado (handle).">Sessao</a></span>, <span class="tt"><a class="el" href="class_oferta.html" title="Lote comercial com quantidade, peso, preco e janela de retirada (handle).">Oferta</a></span>, <span class="tt"><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="model_8cpp.html" title="Implementacao das classes do dominio no idioma Handle/Body.">model.cpp</a></span>  </td><td class="markdownTableBodyNone">dominio  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="system_8cpp.html" title="Implementacao central das operacoes e validacoes (Handle/Body).">system.cpp</a></span> (<span class="tt"><a class="el" href="class_sistema_save_food_body.html" title="Body do SistemaSaveFood: dados em memoria, mutex e regras de negocio.">SistemaSaveFoodBody</a></span>, com o mutex)  </td><td class="markdownTableBodyNone">nucleo  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_servico_autenticacao.html" title="Handle do servico IServicoAutenticacao: delega ao body.">ServicoAutenticacao</a></span>, <span class="tt"><a class="el" href="class_servico_acesso.html" title="Handle do servico IServicoAcesso: delega ao body.">ServicoAcesso</a></span>, <span class="tt"><a class="el" href="class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body.">ServicoOfertas</a></span>, <span class="tt"><a class="el" href="class_servico_reservas.html" title="Handle do servico IServicoReservas: delega ao body.">ServicoReservas</a></span>, <span class="tt"><a class="el" href="class_servico_retiradas.html" title="Handle do servico IServicoRetiradas: delega ao body.">ServicoRetiradas</a></span>, <span class="tt"><a class="el" href="class_servico_indicadores.html" title="Handle do servico IServicoIndicadores: delega ao body.">ServicoIndicadores</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="services_8cpp.html" title="Implementacao dos servicos no idioma Handle/Body.">services.cpp</a></span>  </td><td class="markdownTableBodyNone">servicos  </td></tr>
+</table>
+<p><b>Faz sentido aplicar as interfaces? Nao.</b> O template e aplicado <em>ao lado</em> da interface, nao <em>na</em> interface: o handle implementa a interface e herda de <span class="tt"><a class="el" href="class_handle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;<a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a>&gt;</span>, exatamente como <span class="tt">SystemHandle : public System</span> no exemplo do professor. A interface nao tem estado nem implementacao para esconder ou compartilhar, e <span class="tt"><a class="el" href="class_handle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;T&gt;</span> faz <span class="tt">new T</span>, impossivel com classe abstrata. Por isso <span class="tt"><a class="el" href="class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo).">ISistemaSaveFood</a></span> e as <span class="tt">IServico*</span> continuam abstratas. Tambem nao usam o template as fabricas (so metodos estaticos, sem estado) e as structs de dados (<span class="tt"><a class="el" href="struct_resumo_indicadores.html" title="Totais de peso e receita de retiradas confirmadas.">ResumoIndicadores</a></span>, <span class="tt"><a class="el" href="struct_dados_oferta.html" title="Parametros para publicacao de uma oferta comercial.">DadosOferta</a></span>, <span class="tt"><a class="el" href="struct_filtro_oferta.html" title="Termo opcional para pesquisa no catalogo.">FiltroOferta</a></span>, <span class="tt"><a class="el" href="struct_dados_retirada.html" title="Quantidade, peso e valor efetivamente registrados na retirada.">DadosRetirada</a></span>), que nao tem comportamento a esconder.</p>
+<p>Aplicacao a interface <span class="tt">System</span> do professor, equivalente ao <span class="tt">SistemaImpl.h</span>:</p>
+<div class="fragment"><div class="line"><span class="keyword">class </span>SystemBody : <span class="keyword">public</span> <a class="code hl_class" href="class_body.html">Body</a> { <span class="comment">/* id_, value_, getValue(), getName(), setValue(), setName() */</span> };</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">class </span>SystemHandle : <span class="keyword">public</span> System, <span class="keyword">public</span> <a class="code hl_class" href="class_handle.html">Handle</a>&lt;SystemBody&gt; {</div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line">    SystemHandle(std::string <span class="keywordtype">id</span>, <span class="keywordtype">double</span> v) { pImpl_-&gt;setName(<span class="keywordtype">id</span>); pImpl_-&gt;setValue(v); }</div>
+<div class="line">    <span class="keywordtype">double</span> getValue()<span class="keyword"> override      </span>{ <span class="keywordflow">return</span> pImpl_-&gt;getValue(); }</div>
+<div class="line">    std::string getName()<span class="keyword"> override  </span>{ <span class="keywordflow">return</span> pImpl_-&gt;getName(); }</div>
+<div class="line">};</div>
+<div class="ttc" id="aclass_body_html"><div class="ttname"><a href="class_body.html">Body</a></div><div class="ttdoc">The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...</div><div class="ttdef"><b>Definição</b> <a href="handle_body_8h_source.html#l00089">handleBody.h:90</a></div></div>
+<div class="ttc" id="aclass_handle_html"><div class="ttname"><a href="class_handle.html">Handle</a></div><div class="ttdoc">The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...</div><div class="ttdef"><b>Definição</b> <a href="handle_body_8h_source.html#l00038">handleBody.h:39</a></div></div>
+</div><!-- fragment --><p>Consequencias tratadas no projeto:</p>
+<ul>
+<li><b>Copia compartilha.</b> Copiar ou atribuir um handle nao copia dados: os dois passam a usar o mesmo body (contagem de referencias), como no <span class="tt">s3 = s4</span> do <span class="tt"><a class="el" href="src_2main_8cpp.html" title="Ponto de entrada do SaveFood (camada de apresentacao).">main.cpp</a></span> do professor. Encerrar uma copia de <span class="tt"><a class="el" href="class_sessao.html" title="Identificacao temporaria de um usuario autenticado (handle).">Sessao</a></span> encerra todas.</li>
+<li><b><span class="tt">clonar()</span>.</b> <span class="tt"><a class="el" href="class_oferta.html" title="Lote comercial com quantidade, peso, preco e janela de retirada (handle).">Oferta</a></span> e <span class="tt"><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a></span> ganharam <span class="tt">clonar()</span>, que cria um body novo com os mesmos dados, para quando uma copia independente e necessaria.</li>
+<li><b>O sistema nunca entrega handles internos.</b> <span class="tt">consultarOfertas</span>, <span class="tt">detalhesOferta</span>, <span class="tt">minhasReservas</span>, <span class="tt">listarReservas</span> e as saidas de <span class="tt">publicarOferta</span>/<span class="tt">reservar</span> devolvem clones. Sem isso, quem recebesse uma oferta poderia chamar <span class="tt">reservar()</span> nela e mudar o estoque sem a trava nem as validacoes; os testes de <span class="tt"><a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a></span> verificam essa protecao.</li>
+<li><b>Construtores com parametros.</b> O template so tem <span class="tt"><a class="el" href="class_handle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle()</a></span> (faz <span class="tt">new T</span> sem argumentos); os handles preenchem o body depois, via <span class="tt">pImpl_</span>, sem alterar o template.</li>
+<li><b>Contadores de depuracao.</b> Como no <span class="tt">SistemaImpl.h</span>, o template conta handles e bodies criados e destruidos (<span class="tt"><a class="el" href="class_contador_handle_body.html" title="Contadores globais de handles e bodies criados e destruidos.">ContadorHandleBody</a></span>, no componente de dominio, para que DLLs e executaveis compartilhem os mesmos contadores). <span class="tt">bin/savefood</span> e <span class="tt">bin/testes_unitarios</span> terminam com o relatorio <span class="tt">Created/Deleted handles/bodies</span>, que precisa fechar igual.</li>
+<li><b>Ajuste de sintaxe.</b> No template, <span class="tt"><a class="el" href="class_handle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;T&gt;()</span> virou <span class="tt"><a class="el" href="class_handle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle()</a></span> (e o mesmo para copia e destrutor), unica mudanca no codigo do professor: a forma original nao compila em C++20. O comportamento nao mudou.</li>
+<li><b>Threads.</b> A contagem de referencias do template nao e atomica. No SaveFood os bodies internos so sao tocados com o mutex do sistema e os objetos entregues sao clones, entao handles nao sao compartilhados entre threads; o ThreadSanitizer nao acusa nada no teste concorrente.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Arvore de diretorios</h1>
+<p>O repositorio recebe o nome do produto. O codigo do produto fica em <span class="tt">src</span>, os executaveis em <span class="tt">bin</span> e os testes em <span class="tt">test</span>. Ha tres arquivos <span class="tt"><a class="el" href="src_2main_8cpp.html" title="Ponto de entrada do SaveFood (camada de apresentacao).">main.cpp</a></span>: um para o produto, um para os testes funcionais e um para os testes unitarios.</p>
+<div class="fragment"><div class="line">SaveFood/</div>
+<div class="line">|-- bin/                          # Componentes (.so/.dll) e executaveis gerados</div>
+<div class="line">|-- src/                          # Produto</div>
+<div class="line">|   |-- main.cpp                  # Camada 4 - ponto de entrada</div>
+<div class="line">|   |-- exportacao.h              # Macros de exportacao dos componentes</div>
+<div class="line">|   |-- apresentacao/             # Camada 4 - flow.h / flow.cpp (executarDemonstracao)</div>
+<div class="line">|   |-- servicos/                 # Camada 3 - componente savefood_servicos</div>
+<div class="line">|   |   |-- servicos_api.h        #   interfaces IServico*, tipos de entrada, FabricaServicos</div>
+<div class="line">|   |   |-- services.h / .cpp     #   implementacoes Servico*</div>
+<div class="line">|   |   `-- fabrica_servicos.cpp</div>
+<div class="line">|   |-- nucleo/                   # Camada 2 - componente savefood_nucleo</div>
+<div class="line">|   |   |-- sistema_api.h         #   interfaces ISistemaSaveFood e ISistemaComposto, FabricaSistema</div>
+<div class="line">|   |   |-- system.h / .cpp       #   SistemaSaveFood (folha do Composite)</div>
+<div class="line">|   |   |-- sistema_composto.h / .cpp  # SistemaComposto (composto do Composite)</div>
+<div class="line">|   |   |-- codigo_sessao.h       #   gerador interno de codigos de sessao unicos</div>
+<div class="line">|   |   `-- fabrica_sistema.cpp</div>
+<div class="line">|   `-- dominio/                  # Camada 1 - componente savefood_dominio</div>
+<div class="line">|       |-- handleBody.h          #   template Handle/Body do professor</div>
+<div class="line">|       |-- contadorHandleBody.h / .cpp  # contadores de depuracao do template</div>
+<div class="line">|       `-- model.h / model.cpp   #   handles do dominio (bodies so no .cpp)</div>
+<div class="line">|-- test/</div>
+<div class="line">|   |-- unit/</div>
+<div class="line">|   |   |-- main.cpp                                      # termina com o relatorio de handles/bodies</div>
+<div class="line">|   |   |-- apoio_handle_body.h                           # roteiro s3 = s4 / s3 = s3 reutilizavel</div>
+<div class="line">|   |   |-- unit_tests.h / unit_tests.cpp                 # funcoes globais</div>
+<div class="line">|   |   |-- unit_Handle.h / unit_Handle.cpp               # template Handle (exemplo tiago/antonio)</div>
+<div class="line">|   |   |-- unit_Body.h / unit_Body.cpp                   # template Body</div>
+<div class="line">|   |   |-- unit_ContadorHandleBody.h / unit_ContadorHandleBody.cpp</div>
+<div class="line">|   |   |-- unit_Restaurante.h / unit_Restaurante.cpp</div>
+<div class="line">|   |   |-- unit_Usuario.h / unit_Usuario.cpp</div>
+<div class="line">|   |   |-- unit_Sessao.h / unit_Sessao.cpp</div>
+<div class="line">|   |   |-- unit_Oferta.h / unit_Oferta.cpp</div>
+<div class="line">|   |   |-- unit_Reserva.h / unit_Reserva.cpp</div>
+<div class="line">|   |   |-- unit_ResumoIndicadores.h / unit_ResumoIndicadores.cpp</div>
+<div class="line">|   |   |-- unit_SistemaSaveFood.h / unit_SistemaSaveFood.cpp</div>
+<div class="line">|   |   |-- unit_SistemaComposto.h / unit_SistemaComposto.cpp</div>
+<div class="line">|   |   |-- unit_ServicoAutenticacao.h / unit_ServicoAutenticacao.cpp</div>
+<div class="line">|   |   |-- unit_ServicoAcesso.h / unit_ServicoAcesso.cpp</div>
+<div class="line">|   |   |-- unit_ServicoOfertas.h / unit_ServicoOfertas.cpp</div>
+<div class="line">|   |   |-- unit_ServicoReservas.h / unit_ServicoReservas.cpp</div>
+<div class="line">|   |   |-- unit_ServicoRetiradas.h / unit_ServicoRetiradas.cpp</div>
+<div class="line">|   |   |-- unit_ServicoIndicadores.h / unit_ServicoIndicadores.cpp</div>
+<div class="line">|   |   |-- unit_FabricaSistema.h / unit_FabricaSistema.cpp</div>
+<div class="line">|   |   `-- unit_FabricaServicos.h / unit_FabricaServicos.cpp</div>
+<div class="line">|   `-- funcional/</div>
+<div class="line">|       |-- main.cpp</div>
+<div class="line">|       |-- funcional_tests.h</div>
+<div class="line">|       `-- funcional_tests.cpp</div>
+<div class="line">|-- doc/</div>
+<div class="line">|   |-- graficos/                 # Diagramas SVG e fontes DOT</div>
+<div class="line">|   `-- html/                     # Gerado pelo Doxygen (make docs)</div>
+<div class="line">|-- Doxyfile</div>
+<div class="line">|-- Makefile</div>
+<div class="line">|-- compilar_windows.bat</div>
+<div class="line">|-- gerar_documentacao.bat</div>
+<div class="line">`-- README.md</div>
+</div><!-- fragment --><p>Os testes incluem o produto por caminho relativo, por exemplo <span class="tt">#include "../../src/nucleo/system.h"</span>, por isso a compilacao nao precisa de <span class="tt">-I</span>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Testes unitarios</h1>
+<p>Convencoes adotadas:</p>
+<ul>
+<li>Para cada classe do produto ha um par <span class="tt">unit_&lt;Classe&gt;.h</span> / <span class="tt">unit_&lt;Classe&gt;.cpp</span>.</li>
+<li>Cada metodo publico tem uma funcao de teste independente <span class="tt">void unit_&lt;Classe&gt;_&lt;metodo&gt;(void)</span>. As operacoes canonicas usam os nomes <span class="tt">constructor</span>, <span class="tt">copyConstructor</span>, <span class="tt">assignmentOperator</span> e <span class="tt">destructor</span>.</li>
+<li>Cada <span class="tt">unit_&lt;Classe&gt;.cpp</span> possui <span class="tt">void run_unit_test_&lt;Classe&gt;(void)</span>, que invoca todos os testes da classe.</li>
+<li>Funcoes de escopo global sao testadas por <span class="tt">void unit_&lt;funcao&gt;(void)</span> em <span class="tt"><a class="el" href="unit__tests_8h.html" title="Assinaturas dos testes unitarios das funcoes de escopo global.">unit_tests.h</a></span> / <span class="tt"><a class="el" href="unit__tests_8cpp.html" title="Testes unitarios das funcoes de escopo global.">unit_tests.cpp</a></span>, com <span class="tt">void <a class="el" href="unit__tests_8cpp.html#a5cbd9a74b7ac13b1d8d9c2e262a52939" title="Executa todos os testes unitarios das funcoes globais.">run_unit_test_globals(void)</a></span>.</li>
+<li><span class="tt"><a class="el" href="test_2unit_2main_8cpp.html" title="Ponto de entrada dos testes unitarios.">test/unit/main.cpp</a></span> inclui todos os cabecalhos e chama cada <span class="tt">run_unit_test_...()</span>.</li>
+<li>As verificacoes usam <span class="tt">assert</span>. Uma falha interrompe o programa e mostra o arquivo, a linha e a condicao. O Makefile compila os testes com <span class="tt">-UNDEBUG</span> para que os <span class="tt">assert</span> nunca sejam desligados.</li>
+</ul>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Arquivo  </th><th class="markdownTableHeadNone">Testes  </th><th class="markdownTableHeadNone">Destaques  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_tests</span>  </td><td class="markdownTableBodyNone">3  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="flow_8cpp.html#acb5bcf882c605f5795964d9086aeb0a7" title="Executa o fluxo comercial com contas ficticias; lanca std::runtime_error se uma etapa for recusada.">executarDemonstracao</a></span>, <span class="tt"><a class="el" href="flow_8cpp.html#a9031fdf5c910345d23d7c15e3aecf6ec" title="Escreve a arvore de sistemas, recursivamente, um nivel por recuo.">descreverArvore</a></span> e <span class="tt"><a class="el" href="flow_8cpp.html#a54aa2d26b36bf78e845ea3c54513281a" title="Demonstra o padrao Composite: monta a arvore rede -&gt; cidades -&gt; sistemas locais e executa o fluxo com...">executarDemonstracaoRede</a></span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_Handle</span>  </td><td class="markdownTableBodyNone">4  </td><td class="markdownTableBodyNone">template: o exemplo <span class="tt">s3("tiago")</span>, <span class="tt">s4("antonio")</span>, <span class="tt">s3 = s4</span>, <span class="tt">s3 = s3</span> do professor  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_Body</span>  </td><td class="markdownTableBodyNone">5  </td><td class="markdownTableBodyNone">template: contagem de referencias e <span class="tt">delete this</span> em zero  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_ContadorHandleBody</span>  </td><td class="markdownTableBodyNone">9  </td><td class="markdownTableBodyNone">contadores de depuracao  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_Restaurante</span>  </td><td class="markdownTableBodyNone">6  </td><td class="markdownTableBodyNone">forma canonica e acessores  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_Usuario</span>  </td><td class="markdownTableBodyNone">9  </td><td class="markdownTableBodyNone">conferencia de senha  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_Sessao</span>  </td><td class="markdownTableBodyNone">6  </td><td class="markdownTableBodyNone">sessao encerrada e copia invalidada no sistema  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_Oferta</span>  </td><td class="markdownTableBodyNone">18  </td><td class="markdownTableBodyNone">validacao de campos, reserva e restauracao do saldo, <span class="tt">clonar()</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_Reserva</span>  </td><td class="markdownTableBodyNone">16  </td><td class="markdownTableBodyNone">estados Pendente, Cancelada e Retirada, <span class="tt">clonar()</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_ResumoIndicadores</span>  </td><td class="markdownTableBodyNone">4  </td><td class="markdownTableBodyNone">forma canonica  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_SistemaSaveFood</span>  </td><td class="markdownTableBodyNone">18  </td><td class="markdownTableBodyNone">SB01 a SB06, reserva concorrente (secao 3.3) e <span class="tt">nome()</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_SistemaComposto</span>  </td><td class="markdownTableBodyNone">22  </td><td class="markdownTableBodyNone">arvore de 3 niveis e cadeia de 6, ciclos, pai unico, agregacao, encaminhamento, traducao de IDs e concorrencia pela raiz  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_ServicoAutenticacao</span>  </td><td class="markdownTableBodyNone">6  </td><td class="markdownTableBodyNone">entrar e sair  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_ServicoAcesso</span>  </td><td class="markdownTableBodyNone">5  </td><td class="markdownTableBodyNone">perfil e restaurante de vinculo  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_ServicoOfertas</span>  </td><td class="markdownTableBodyNone">7  </td><td class="markdownTableBodyNone">SB01 e SB02  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_ServicoReservas</span>  </td><td class="markdownTableBodyNone">7  </td><td class="markdownTableBodyNone">SB03 e SB04  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_ServicoRetiradas</span>  </td><td class="markdownTableBodyNone">6  </td><td class="markdownTableBodyNone">SB05  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_ServicoIndicadores</span>  </td><td class="markdownTableBodyNone">5  </td><td class="markdownTableBodyNone">SB06  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit_FabricaSistema</span>  </td><td class="markdownTableBodyNone">3  </td><td class="markdownTableBodyNone">fabrica nao instanciavel; sistemas novos e independentes; <span class="tt">criarSistemaComposto</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit_FabricaServicos</span>  </td><td class="markdownTableBodyNone">7  </td><td class="markdownTableBodyNone">cada fabrica entrega a implementacao certa ligada ao sistema e a sessao  </td></tr>
+</table>
+<p><b>Verificacao do uso do template.</b> Em toda classe handle, os testes <span class="tt">unit_&lt;Classe&gt;_copyConstructor</span>, <span class="tt">unit_&lt;Classe&gt;_assignmentOperator</span> e <span class="tt">unit_&lt;Classe&gt;_destructor</span> usam <span class="tt"><a class="el" href="apoio__handle__body_8h.html" title="Verificacoes reutilizaveis do uso do template Handle/Body.">apoio_handle_body.h</a></span>, que repete o roteiro do <span class="tt"><a class="el" href="src_2main_8cpp.html" title="Ponto de entrada do SaveFood (camada de apresentacao).">main.cpp</a></span> do professor e confere os contadores: a copia cria 1 handle e nenhum body e compartilha o body; <span class="tt">s3 = s4</span> libera exatamente os bodies de <span class="tt">s3</span> e faz <span class="tt">s3</span> usar o body de <span class="tt">s4</span>; <span class="tt">s3 = s3</span> nao muda nada; o body so e destruido com o ultimo handle; e ao sair do escopo nada sobra. No final, <span class="tt"><a class="el" href="src_2main_8cpp.html" title="Ponto de entrada do SaveFood (camada de apresentacao).">main.cpp</a></span> exige <span class="tt">Created handles == Deleted handles</span> e <span class="tt">Created bodies == Deleted bodies</span> para a execucao inteira.</p>
+<p>O teste <span class="tt"><a class="el" href="unit___sistema_save_food_8cpp.html#a14ae9b29073a1bec9d391b7ea14191a9" title="Testa SistemaSaveFood::reservar() (SB03), inclusive a disputa concorrente da secao 3....">unit_SistemaSaveFood_reservar</a></span> reproduz a secao 3.3 do Projeto da API: uma oferta com 4 unidades e dois consumidores pedindo 3 unidades ao mesmo tempo, em duas threads, repetido 200 vezes. Exatamente uma reserva e aceita, o saldo nunca fica negativo e o cancelamento do vencedor devolve as 3 unidades uma unica vez.</p>
+<p>Os metodos privados de <span class="tt"><a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a></span> (<span class="tt">prepararContasDemo</span> e <span class="tt">usuarioDaSessaoSemLock</span>) e o construtor privado de <span class="tt"><a class="el" href="class_sessao.html" title="Identificacao temporaria de um usuario autenticado (handle).">Sessao</a></span> sao testados indiretamente, pelo construtor do sistema e por <span class="tt">entrar</span>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Testes funcionais</h1>
+<p>Sao testes de caixa-preta: criam o sistema com <span class="tt"><a class="el" href="class_fabrica_sistema.html" title="Fabrica da camada de nucleo: unico ponto de criacao do sistema.">FabricaSistema</a></span> e os servicos com <span class="tt"><a class="el" href="class_fabrica_servicos.html" title="Fabrica da camada de servicos: unico ponto de criacao dos servicos.">FabricaServicos</a></span>, usando so as interfaces publicas. Cada fluxo e implementado em uma funcao separada, declarada em <span class="tt"><a class="el" href="funcional__tests_8h.html" title="Declaracoes dos testes funcionais (SB03, SB04, SB05 e Composite).">test/funcional/funcional_tests.h</a></span> e definida em <span class="tt"><a class="el" href="funcional__tests_8cpp.html" title="Cenarios de aceitacao de SB03, SB04, SB05 e do Composite.">test/funcional/funcional_tests.cpp</a></span>:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Funcao  </th><th class="markdownTableHeadNone">Caso de uso  </th><th class="markdownTableHeadNone">CT-01  </th><th class="markdownTableHeadNone">CT-02  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#ad56102af09b794994db9b78067142d95" title="SB03: reserva valida e recusa por saldo insuficiente (CT-01 e CT-02).">testeReservarQuantidade</a></span>  </td><td class="markdownTableBodyNone">SB03  </td><td class="markdownTableBodyNone"><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a> 2 de 5; saldo 3 e situacao Pendente.  </td><td class="markdownTableBodyNone">Com saldo 1, reserva de 2 recusada sem novo registro.  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a4f5c6150f466ee0c5e588d8d0267d9f8" title="SB04: cancelamento com reposicao do saldo e recusa de repeticao (CT-01 e CT-02).">testeCancelarReserva</a></span>  </td><td class="markdownTableBodyNone">SB04  </td><td class="markdownTableBodyNone"><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a> propria de 2 cancelada; saldo 3 volta a 5.  </td><td class="markdownTableBodyNone">Novo cancelamento recusado; saldo continua 5.  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a8860b7dcbe46847d791ab7759e619dbd" title="SB05: retirada valida e acesso de gerente de outro restaurante negado (CT-01 e CT-02).">testeConfirmarRetirada</a></span>  </td><td class="markdownTableBodyNone">SB05  </td><td class="markdownTableBodyNone">Gerente A confirma 2 unidades, 1 kg e R$ 24; situacao Retirada.  </td><td class="markdownTableBodyNone">Gerente A nao confirma reserva do restaurante B; dados intactos.  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#af35ac013b8d6902d5385b9ec5e308a71" title="Composite: rede -&gt; cidades -&gt; sistemas locais usada como um unico sistema (CT-01 e CT-02).">testeRedeDeSistemas</a></span>  </td><td class="markdownTableBodyNone">Composite  </td><td class="markdownTableBodyNone">A rede (3 niveis) e usada como um unico sistema: catalogo unido, reserva e retirada encaminhadas, indicadores na raiz.  </td><td class="markdownTableBodyNone">Ciclo e segundo pai recusados; a cidade so enxerga a propria subarvore.  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Compilacao</h1>
+<p>No Linux, com <span class="tt">g++</span>, abra o terminal dentro da pasta <span class="tt">SaveFood</span>:</p>
+<div class="fragment"><div class="line">make            # gera as 3 bibliotecas .so e os 3 executaveis em bin/</div>
+<div class="line">make test       # executa os testes unitarios e funcionais</div>
+<div class="line">make simbolos   # quantidade de simbolos exportados por componente</div>
+<div class="line">./bin/savefood</div>
+</div><!-- fragment --><p>Os executaveis procuram as bibliotecas na propria pasta <span class="tt">bin/</span> (rpath <span class="tt">$ORIGIN</span>).</p>
+<p>No Windows, com MinGW-w64 (C++17 e threads POSIX), execute <span class="tt">compilar_windows.bat</span>. O script gera as tres DLLs (com as bibliotecas de importacao <span class="tt">.dll.a</span>) e os tres <span class="tt">.exe</span> em <span class="tt">bin/</span>, e executa os testes. As DLLs precisam ficar na mesma pasta dos <span class="tt">.exe</span>. O projeto nao depende de bibliotecas externas, somente de C++17 e threads.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Documentacao (Doxygen e Graphviz)</h1>
+<p>Com Doxygen e Graphviz instalados e no PATH:</p>
+<ul>
+<li>Linux: <span class="tt">make docs</span></li>
+<li>Windows: <span class="tt">gerar_documentacao.bat</span> (gera e abre <span class="tt">doc/html/index.html</span>)</li>
+</ul>
+<p>O <span class="tt">Doxyfile</span> le <span class="tt">src</span>, <span class="tt">test</span> e este README e grava em <span class="tt">doc/html</span>. Os graficos <span class="tt">doc/graficos/composite.svg</span> (padrao Composite), <span class="tt">doc/graficos/handle_body.svg</span> (idioma Handle/Body), <span class="tt">doc/graficos/camadas.svg</span> (arquitetura em camadas), <span class="tt">doc/graficos/dependencias.svg</span> (includes entre os arquivos) e <span class="tt">doc/graficos/classes.svg</span> (classes, interfaces e fabricas) foram gerados pelo Graphviz a partir dos arquivos <span class="tt">.dot</span> da mesma pasta.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+Forma canonica</h1>
+<p>Com Handle/Body, a forma canonica dos handles delega ao template: o construtor cria o body, a copia e a atribuicao compartilham o body e o destrutor libera uma referencia. Os bodies nao sao copiaveis (regra do <span class="tt"><a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a></span> do professor); para copiar dados existe <span class="tt">clonar()</span>.</p>
+<p>As classes concretas <span class="tt"><a class="el" href="class_restaurante.html" title="Estabelecimento responsavel pelas ofertas comerciais (handle).">Restaurante</a></span>, <span class="tt"><a class="el" href="class_usuario.html" title="Conta de gerente ou consumidor, com credenciais de demonstracao (handle).">Usuario</a></span>, <span class="tt"><a class="el" href="class_sessao.html" title="Identificacao temporaria de um usuario autenticado (handle).">Sessao</a></span>, <span class="tt"><a class="el" href="class_oferta.html" title="Lote comercial com quantidade, peso, preco e janela de retirada (handle).">Oferta</a></span>, <span class="tt"><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a></span>, <span class="tt"><a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a></span> e os seis servicos possuem construtor padrao, construtor de copia, operador de atribuicao e destrutor, todos definidos no <span class="tt">.cpp</span> (onde o body e um tipo completo). O <span class="tt">std::mutex</span> do sistema fica no body, entao copiar um <span class="tt"><a class="el" href="class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood.">SistemaSaveFood</a></span> apenas compartilha o mesmo sistema. As interfaces declaram construtores e atribuicao como <span class="tt">protected</span>, para que so as implementacoes possam usa-los. Copias de servicos compartilham o sistema de origem, sem possuir sua memoria; o sistema deve permanecer vivo enquanto os servicos o utilizam.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+API alinhada ao Projeto da API (Sprint 2)</h1>
+<ul>
+<li><span class="tt"><a class="el" href="class_servico_autenticacao.html" title="Handle do servico IServicoAutenticacao: delega ao body.">ServicoAutenticacao</a></span>: <span class="tt">entrar</span>, <span class="tt">sair</span>.</li>
+<li><span class="tt"><a class="el" href="class_servico_acesso.html" title="Handle do servico IServicoAcesso: delega ao body.">ServicoAcesso</a></span>: <span class="tt">permitir</span> (verificacao auxiliar; cada operacao tambem valida a sessao).</li>
+<li><span class="tt"><a class="el" href="class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body.">ServicoOfertas</a></span>: <span class="tt">publicar</span>, <span class="tt">consultar</span>, <span class="tt">detalhes</span>.</li>
+<li><span class="tt"><a class="el" href="class_servico_reservas.html" title="Handle do servico IServicoReservas: delega ao body.">ServicoReservas</a></span>: <span class="tt">reservar</span>, <span class="tt">minhasReservas</span>, <span class="tt">cancelar</span>.</li>
+<li><span class="tt"><a class="el" href="class_servico_retiradas.html" title="Handle do servico IServicoRetiradas: delega ao body.">ServicoRetiradas</a></span>: <span class="tt">listar</span>, <span class="tt">confirmar</span>.</li>
+<li><span class="tt"><a class="el" href="class_servico_indicadores.html" title="Handle do servico IServicoIndicadores: delega ao body.">ServicoIndicadores</a></span>: <span class="tt">obterResumo</span>.</li>
+</ul>
+<p>As operacoes preservam seus retornos: <span class="tt">false</span> para recusas, <span class="tt">0</span> para publicacao recusada, sessao inativa para login recusado, <span class="tt">-1</span> para saldo inacessivel e colecoes vazias ou resumo zerado para consultas sem acesso.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+Contas ficticias de demonstracao</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone"><a class="el" href="model_8h.html#ad753c9760ea01294f409018f837341b4">Papel</a>  </th><th class="markdownTableHeadNone">E-mail  </th><th class="markdownTableHeadNone">Senha  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Gerente (restaurante 1)  </td><td class="markdownTableBodyNone"><span class="tt">gerente@savefood.demo</span>  </td><td class="markdownTableBodyNone"><span class="tt">gerente123</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Consumidor 1  </td><td class="markdownTableBodyNone"><span class="tt">consumidor@savefood.demo</span>  </td><td class="markdownTableBodyNone"><span class="tt">consumidor123</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Consumidor 2  </td><td class="markdownTableBodyNone"><span class="tt">consumidor2@savefood.demo</span>  </td><td class="markdownTableBodyNone"><span class="tt">consumidor123</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Gerente (restaurante 2)  </td><td class="markdownTableBodyNone"><span class="tt">gerente2@savefood.demo</span>  </td><td class="markdownTableBodyNone"><span class="tt">gerente123</span>  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+Limites desta versao</h1>
+<ul>
+<li>Dados em memoria: o programa e uma demonstracao funcional, sem banco de dados.</li>
+<li>O hash simples de senha serve apenas para contas ficticias do exercicio; em producao deve ser substituido por Argon2id, scrypt ou PBKDF2.</li>
+<li>Pagamento e informado pelo gerente na retirada, sem integracao financeira.</li>
+<li>Retiradas parciais sao recusadas enquanto a regra nao for definida.</li>
+<li>Doacoes, expiracao e cadastro aberto estao fora do MVP implementado.</li>
+<li>Os dados de retirada ficam na propria <span class="tt"><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a></span>; o modelo ER preve uma entidade <span class="tt">Retirada</span> separada, que ainda nao foi implementada.</li>
+<li>Composite: os IDs de restaurante e de consumidor continuam sendo os do sistema local (so os IDs de ofertas e reservas sao traduzidos pela rede); a montagem da arvore (<span class="tt">adicionar</span>/<span class="tt">remover</span>) deve ser feita antes do uso concorrente.</li>
+</ul>
+<p>Os testes usam exclusivamente dados de demonstracao. </p>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

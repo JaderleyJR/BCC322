@@ -1,0 +1,11 @@
+<map id="Reserva" name="Reserva">
+<area shape="rect" id="Node000001" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle)." alt="" coords="40,833,198,1244"/>
+<area shape="rect" id="Node000002" href="$class_handle.html" title=" " alt="" coords="42,672,197,784"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,796,122,834,117,833,119,802"/>
+<area shape="rect" id="Node000003" href="$class_reserva_body.html" title="Body de Reserva: estado e regras de cancelamento e retirada." alt="" coords="40,296,198,600"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="120,597,122,655,117,655,119,602"/>
+<area shape="rect" id="Node000004" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="5,16,92,213"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="73,225,90,296,85,296,73,231"/>
+<area shape="rect" id="Node000005" href="$struct_reserva_body_1_1_estado.html" title="Estado copiavel (o Body em si nao permite copia)." alt="" coords="116,5,266,224"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="168,226,158,280,153,279,169,221"/>
+</map>

@@ -22,7 +22,7 @@ LINK_LIBS    = -Lbin -lsavefood_servicos -lsavefood_nucleo -lsavefood_dominio $(
 
 EXPORTACAO       = src/exportacao.h
 FONTES_DOMINIO   = src/dominio/model.cpp src/dominio/contadorHandleBody.cpp
-FONTES_NUCLEO    = src/nucleo/system.cpp src/nucleo/fabrica_sistema.cpp
+FONTES_NUCLEO    = src/nucleo/system.cpp src/nucleo/sistema_composto.cpp src/nucleo/fabrica_sistema.cpp
 FONTES_SERVICOS  = src/servicos/services.cpp src/servicos/fabrica_servicos.cpp
 FONTES_APRESENT  = src/apresentacao/flow.cpp
 CAB_DOMINIO      = $(EXPORTACAO) $(wildcard src/dominio/*.h)

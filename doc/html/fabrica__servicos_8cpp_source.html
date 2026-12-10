@@ -1,0 +1,193 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Código-Fonte de src/servicos/fabrica_servicos.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('fabrica__servicos_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">fabrica_servicos.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="fabrica__servicos_8cpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="services_8h.html">services.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">// Definidos aqui (e nao inline) para que as tabelas virtuais e as</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment">// informacoes de tipo das interfaces fiquem dentro do componente savefood_servicos.</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><a class="code hl_function" href="class_i_servico_autenticacao.html#a40ab3181a47f57883e8353c24e978e7d">IServicoAutenticacao::~IServicoAutenticacao</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><a class="code hl_function" href="class_i_servico_acesso.html#af8256a0c159d8662639d3a5fd2ef9209">IServicoAcesso::~IServicoAcesso</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><a class="code hl_function" href="class_i_servico_ofertas.html#a5b2cd8d8cfcab5715d2e76261b322405">IServicoOfertas::~IServicoOfertas</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><a class="code hl_function" href="class_i_servico_reservas.html#a54eb952624a1931edab23a51b349895d">IServicoReservas::~IServicoReservas</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><a class="code hl_function" href="class_i_servico_retiradas.html#afcd8b2a8a9151990ae9a454c515dfe56">IServicoRetiradas::~IServicoRetiradas</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><a class="code hl_function" href="class_i_servico_indicadores.html#a513c67de850e92e9f36a793523e957ca">IServicoIndicadores::~IServicoIndicadores</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_fabrica_servicos.html#aa35572d48b2b68231cbdc2826e1e13ff">   15</a></span>std::unique_ptr&lt;IServicoAutenticacao&gt; <a class="code hl_function" href="class_fabrica_servicos.html#aa35572d48b2b68231cbdc2826e1e13ff">FabricaServicos::criarAutenticacao</a>(<a class="code hl_class" href="class_i_sistema_save_food.html">ISistemaSaveFood</a>&amp; sistema) {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordflow">return</span> std::make_unique&lt;ServicoAutenticacao&gt;(sistema);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>}</div>
+</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="}">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_fabrica_servicos.html#aac5a615e072c21a49850af8846d53db7">   19</a></span>std::unique_ptr&lt;IServicoAcesso&gt; <a class="code hl_function" href="class_fabrica_servicos.html#aac5a615e072c21a49850af8846d53db7">FabricaServicos::criarAcesso</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_i_sistema_save_food.html">ISistemaSaveFood</a>&amp; sistema) {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordflow">return</span> std::make_unique&lt;ServicoAcesso&gt;(sistema);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
+</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="}">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_fabrica_servicos.html#aca435218380cce55c01b946f3c13ada6">   23</a></span>std::unique_ptr&lt;IServicoOfertas&gt; <a class="code hl_function" href="class_fabrica_servicos.html#aca435218380cce55c01b946f3c13ada6">FabricaServicos::criarOfertas</a>(<a class="code hl_class" href="class_i_sistema_save_food.html">ISistemaSaveFood</a>&amp; sistema,</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>                                                               <span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; sessao) {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordflow">return</span> std::make_unique&lt;ServicoOfertas&gt;(sistema, sessao);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>}</div>
+</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="foldopen" id="foldopen00028" data-start="{" data-end="}">
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_fabrica_servicos.html#ab2cb65c736ae1aecf207b14671b2d81e">   28</a></span>std::unique_ptr&lt;IServicoReservas&gt; <a class="code hl_function" href="class_fabrica_servicos.html#ab2cb65c736ae1aecf207b14671b2d81e">FabricaServicos::criarReservas</a>(<a class="code hl_class" href="class_i_sistema_save_food.html">ISistemaSaveFood</a>&amp; sistema,</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>                                                                 <span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; sessao) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordflow">return</span> std::make_unique&lt;ServicoReservas&gt;(sistema, sessao);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="class_fabrica_servicos.html#a33e90a17ba9ccef01d6d447ef38213aa">   33</a></span>std::unique_ptr&lt;IServicoRetiradas&gt; <a class="code hl_function" href="class_fabrica_servicos.html#a33e90a17ba9ccef01d6d447ef38213aa">FabricaServicos::criarRetiradas</a>(<a class="code hl_class" href="class_i_sistema_save_food.html">ISistemaSaveFood</a>&amp; sistema,</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>                                                                   <span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; sessao) {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordflow">return</span> std::make_unique&lt;ServicoRetiradas&gt;(sistema, sessao);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="foldopen" id="foldopen00038" data-start="{" data-end="}">
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="class_fabrica_servicos.html#a680e3fddd68a98b17950a6675fdd9d8e">   38</a></span>std::unique_ptr&lt;IServicoIndicadores&gt; <a class="code hl_function" href="class_fabrica_servicos.html#a680e3fddd68a98b17950a6675fdd9d8e">FabricaServicos::criarIndicadores</a>(<a class="code hl_class" href="class_i_sistema_save_food.html">ISistemaSaveFood</a>&amp; sistema,</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>                                                                       <span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; sessao) {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordflow">return</span> std::make_unique&lt;ServicoIndicadores&gt;(sistema, sessao);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>}</div>
+</div>
+<div class="ttc" id="aclass_fabrica_servicos_html_a33e90a17ba9ccef01d6d447ef38213aa"><div class="ttname"><a href="class_fabrica_servicos.html#a33e90a17ba9ccef01d6d447ef38213aa">FabricaServicos::criarRetiradas</a></div><div class="ttdeci">static std::unique_ptr&lt; IServicoRetiradas &gt; criarRetiradas(ISistemaSaveFood &amp;sistema, const Sessao &amp;sessao)</div><div class="ttdoc">Cria o servico de retiradas que atua com a sessao informada.</div><div class="ttdef"><b>Definição</b> <a href="#l00033">fabrica_servicos.cpp:33</a></div></div>
+<div class="ttc" id="aclass_fabrica_servicos_html_a680e3fddd68a98b17950a6675fdd9d8e"><div class="ttname"><a href="class_fabrica_servicos.html#a680e3fddd68a98b17950a6675fdd9d8e">FabricaServicos::criarIndicadores</a></div><div class="ttdeci">static std::unique_ptr&lt; IServicoIndicadores &gt; criarIndicadores(ISistemaSaveFood &amp;sistema, const Sessao &amp;sessao)</div><div class="ttdoc">Cria o servico de indicadores que atua com a sessao informada.</div><div class="ttdef"><b>Definição</b> <a href="#l00038">fabrica_servicos.cpp:38</a></div></div>
+<div class="ttc" id="aclass_fabrica_servicos_html_aa35572d48b2b68231cbdc2826e1e13ff"><div class="ttname"><a href="class_fabrica_servicos.html#aa35572d48b2b68231cbdc2826e1e13ff">FabricaServicos::criarAutenticacao</a></div><div class="ttdeci">static std::unique_ptr&lt; IServicoAutenticacao &gt; criarAutenticacao(ISistemaSaveFood &amp;sistema)</div><div class="ttdoc">Cria o servico de autenticacao ligado ao sistema informado.</div><div class="ttdef"><b>Definição</b> <a href="#l00015">fabrica_servicos.cpp:15</a></div></div>
+<div class="ttc" id="aclass_fabrica_servicos_html_aac5a615e072c21a49850af8846d53db7"><div class="ttname"><a href="class_fabrica_servicos.html#aac5a615e072c21a49850af8846d53db7">FabricaServicos::criarAcesso</a></div><div class="ttdeci">static std::unique_ptr&lt; IServicoAcesso &gt; criarAcesso(const ISistemaSaveFood &amp;sistema)</div><div class="ttdoc">Cria o servico de verificacao de acesso ligado ao sistema informado.</div><div class="ttdef"><b>Definição</b> <a href="#l00019">fabrica_servicos.cpp:19</a></div></div>
+<div class="ttc" id="aclass_fabrica_servicos_html_ab2cb65c736ae1aecf207b14671b2d81e"><div class="ttname"><a href="class_fabrica_servicos.html#ab2cb65c736ae1aecf207b14671b2d81e">FabricaServicos::criarReservas</a></div><div class="ttdeci">static std::unique_ptr&lt; IServicoReservas &gt; criarReservas(ISistemaSaveFood &amp;sistema, const Sessao &amp;sessao)</div><div class="ttdoc">Cria o servico de reservas que atua com a sessao informada.</div><div class="ttdef"><b>Definição</b> <a href="#l00028">fabrica_servicos.cpp:28</a></div></div>
+<div class="ttc" id="aclass_fabrica_servicos_html_aca435218380cce55c01b946f3c13ada6"><div class="ttname"><a href="class_fabrica_servicos.html#aca435218380cce55c01b946f3c13ada6">FabricaServicos::criarOfertas</a></div><div class="ttdeci">static std::unique_ptr&lt; IServicoOfertas &gt; criarOfertas(ISistemaSaveFood &amp;sistema, const Sessao &amp;sessao)</div><div class="ttdoc">Cria o servico de ofertas que atua com a sessao informada.</div><div class="ttdef"><b>Definição</b> <a href="#l00023">fabrica_servicos.cpp:23</a></div></div>
+<div class="ttc" id="aclass_i_servico_acesso_html_af8256a0c159d8662639d3a5fd2ef9209"><div class="ttname"><a href="class_i_servico_acesso.html#af8256a0c159d8662639d3a5fd2ef9209">IServicoAcesso::~IServicoAcesso</a></div><div class="ttdeci">virtual ~IServicoAcesso()</div><div class="ttdoc">Destrutor virtual.</div></div>
+<div class="ttc" id="aclass_i_servico_autenticacao_html_a40ab3181a47f57883e8353c24e978e7d"><div class="ttname"><a href="class_i_servico_autenticacao.html#a40ab3181a47f57883e8353c24e978e7d">IServicoAutenticacao::~IServicoAutenticacao</a></div><div class="ttdeci">virtual ~IServicoAutenticacao()</div><div class="ttdoc">Destrutor virtual.</div></div>
+<div class="ttc" id="aclass_i_servico_indicadores_html_a513c67de850e92e9f36a793523e957ca"><div class="ttname"><a href="class_i_servico_indicadores.html#a513c67de850e92e9f36a793523e957ca">IServicoIndicadores::~IServicoIndicadores</a></div><div class="ttdeci">virtual ~IServicoIndicadores()</div><div class="ttdoc">Destrutor virtual.</div></div>
+<div class="ttc" id="aclass_i_servico_ofertas_html_a5b2cd8d8cfcab5715d2e76261b322405"><div class="ttname"><a href="class_i_servico_ofertas.html#a5b2cd8d8cfcab5715d2e76261b322405">IServicoOfertas::~IServicoOfertas</a></div><div class="ttdeci">virtual ~IServicoOfertas()</div><div class="ttdoc">Destrutor virtual.</div></div>
+<div class="ttc" id="aclass_i_servico_reservas_html_a54eb952624a1931edab23a51b349895d"><div class="ttname"><a href="class_i_servico_reservas.html#a54eb952624a1931edab23a51b349895d">IServicoReservas::~IServicoReservas</a></div><div class="ttdeci">virtual ~IServicoReservas()</div><div class="ttdoc">Destrutor virtual.</div></div>
+<div class="ttc" id="aclass_i_servico_retiradas_html_afcd8b2a8a9151990ae9a454c515dfe56"><div class="ttname"><a href="class_i_servico_retiradas.html#afcd8b2a8a9151990ae9a454c515dfe56">IServicoRetiradas::~IServicoRetiradas</a></div><div class="ttdeci">virtual ~IServicoRetiradas()</div><div class="ttdoc">Destrutor virtual.</div></div>
+<div class="ttc" id="aclass_i_sistema_save_food_html"><div class="ttname"><a href="class_i_sistema_save_food.html">ISistemaSaveFood</a></div><div class="ttdoc">Contrato das operacoes centrais do SaveFood (camada de nucleo).</div><div class="ttdef"><b>Definição</b> <a href="sistema__api_8h_source.html#l00020">sistema_api.h:20</a></div></div>
+<div class="ttc" id="aclass_sessao_html"><div class="ttname"><a href="class_sessao.html">Sessao</a></div><div class="ttdoc">Identificacao temporaria de um usuario autenticado (handle).</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00089">model.h:89</a></div></div>
+<div class="ttc" id="aservices_8h_html"><div class="ttname"><a href="services_8h.html">services.h</a></div><div class="ttdoc">Implementacoes concretas dos servicos da API no idioma Handle/Body.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_4daaa68401ba710d3cea2ea94efbecdd.html">servicos</a></li><li class="navelem"><a href="fabrica__servicos_8cpp.html">fabrica_servicos.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

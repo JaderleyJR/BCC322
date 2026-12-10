@@ -1,0 +1,11 @@
+<map id="SistemaSaveFood" name="SistemaSaveFood">
+<area shape="rect" id="Node000001" title="Handle da implementacao em memoria de ISistemaSaveFood." alt="" coords="66,1515,213,2053"/>
+<area shape="rect" id="Node000002" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="5,1033,156,1465"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,1478,113,1515,107,1515,106,1483"/>
+<area shape="rect" id="Node000003" href="$class_handle.html" title=" " alt="" coords="180,1193,392,1305"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="268,1317,215,1517,210,1516,266,1322"/>
+<area shape="rect" id="Node000004" href="$class_sistema_save_food_body.html" title="Body do SistemaSaveFood: dados em memoria, mutex e regras de negocio." alt="" coords="191,252,381,961"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="287,959,289,1177,284,1176,286,964"/>
+<area shape="rect" id="Node000005" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="243,5,330,203"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="286,215,289,252,284,252,286,220"/>
+</map>

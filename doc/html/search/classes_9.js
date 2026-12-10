@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['servicoacesso_0',['ServicoAcesso',['../class_servico_acesso.html',1,'']]],
+  ['servicoacessobody_1',['ServicoAcessoBody',['../class_servico_acesso_body.html',1,'']]],
+  ['servicoautenticacao_2',['ServicoAutenticacao',['../class_servico_autenticacao.html',1,'']]],
+  ['servicoautenticacaobody_3',['ServicoAutenticacaoBody',['../class_servico_autenticacao_body.html',1,'']]],
+  ['servicoindicadores_4',['ServicoIndicadores',['../class_servico_indicadores.html',1,'']]],
+  ['servicoindicadoresbody_5',['ServicoIndicadoresBody',['../class_servico_indicadores_body.html',1,'']]],
+  ['servicoofertas_6',['ServicoOfertas',['../class_servico_ofertas.html',1,'']]],
+  ['servicoofertasbody_7',['ServicoOfertasBody',['../class_servico_ofertas_body.html',1,'']]],
+  ['servicoreservas_8',['ServicoReservas',['../class_servico_reservas.html',1,'']]],
+  ['servicoreservasbody_9',['ServicoReservasBody',['../class_servico_reservas_body.html',1,'']]],
+  ['servicoretiradas_10',['ServicoRetiradas',['../class_servico_retiradas.html',1,'']]],
+  ['servicoretiradasbody_11',['ServicoRetiradasBody',['../class_servico_retiradas_body.html',1,'']]],
+  ['sessao_12',['Sessao',['../class_sessao.html',1,'']]],
+  ['sessaobody_13',['SessaoBody',['../class_sessao_body.html',1,'']]],
+  ['sistemacomposto_14',['SistemaComposto',['../class_sistema_composto.html',1,'']]],
+  ['sistemacompostobody_15',['SistemaCompostoBody',['../class_sistema_composto_body.html',1,'']]],
+  ['sistemasavefood_16',['SistemaSaveFood',['../class_sistema_save_food.html',1,'']]],
+  ['sistemasavefoodbody_17',['SistemaSaveFoodBody',['../class_sistema_save_food_body.html',1,'']]]
+];

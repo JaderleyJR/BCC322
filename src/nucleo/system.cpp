@@ -2,6 +2,9 @@
  * @brief Implementacao central das operacoes e validacoes (Handle/Body).
  */
 #include "system.h"
+#include "codigo_sessao.h"
+
+#include <atomic>
 
 #include <algorithm>
 #include <cctype>
@@ -18,6 +21,17 @@ std::string paraMinusculas(std::string texto) {
 }
 }
 
+int novoCodigoSessao() {
+    static std::atomic<int> proximo(1);
+    int atual = proximo.load();
+    do {
+        if (atual == std::numeric_limits<int>::max()) {
+            return 0;
+        }
+    } while (!proximo.compare_exchange_weak(atual, atual + 1));
+    return atual;
+}
+
 // ============================ Body ============================
 
 /** @brief Body do SistemaSaveFood: dados em memoria, mutex e regras de negocio.
@@ -32,6 +46,23 @@ class SistemaSaveFoodBody : public Body {
 public:
     /** @brief Cria o sistema com as contas de demonstracao. */
     SistemaSaveFoodBody() { prepararContasDemo(); }
+
+    /** @brief Define nome e prefixo dos gerentes e recria as contas de demonstracao. */
+    void configurar(const std::string& nome, const std::string& prefixoGerentes) {
+        nome_ = nome;
+        prefixoGerentes_ = prefixoGerentes;
+        restaurantes_.clear();
+        usuarios_.clear();
+        prepararContasDemo();
+    }
+    /** @brief Nome do sistema. */
+    std::string nome() const { return nome_; }
+    /** @brief Se ja pertence a um composto. */
+    bool temPai() const { return temPai_.load(); }
+    /** @brief Marca a pertinencia a um composto; false se ja tinha pai. */
+    bool vincularPai() { bool esperado = false; return temPai_.compare_exchange_strong(esperado, true); }
+    /** @brief Desfaz a pertinencia a um composto. */
+    void desvincularPai() { temPai_ = false; }
 
     Sessao entrar(const std::string& email, const std::string& senha);
     bool sair(Sessao& sessao);
@@ -57,6 +88,9 @@ private:
     /** @brief Retorna o usuario de uma sessao valida; chamar com o mutex travado. */
     const Usuario* usuarioDaSessaoSemLock(const Sessao& sessao) const;
 
+    std::string nome_ = "SaveFood";
+    std::string prefixoGerentes_;
+    std::atomic<bool> temPai_{false};
     /** @brief Protege todas as estruturas abaixo. */
     mutable std::mutex mutex_;
     std::map<int, Restaurante> restaurantes_;
@@ -65,7 +99,6 @@ private:
     std::map<int, Reserva> reservas_;
     /** @brief Codigo da sessao -> usuario. */
     std::map<int, int> sessoesAtivas_;
-    int proximoIdSessao_ = 1;
     int proximoIdOferta_ = 1;
     int proximoIdReserva_ = 1;
 };
@@ -74,10 +107,10 @@ void SistemaSaveFoodBody::prepararContasDemo() {
     // Nao ha cadastro aberto na primeira sprint.
     restaurantes_.emplace(1, Restaurante(1, "Restaurante A"));
     restaurantes_.emplace(2, Restaurante(2, "Restaurante B"));
-    usuarios_.emplace(1, Usuario(1, "gerente@savefood.demo", "gerente123", Perfil::Gerente, 1));
+    usuarios_.emplace(1, Usuario(1, prefixoGerentes_ + "gerente@savefood.demo", "gerente123", Perfil::Gerente, 1));
     usuarios_.emplace(2, Usuario(2, "consumidor@savefood.demo", "consumidor123", Perfil::Consumidor, 0));
     usuarios_.emplace(3, Usuario(3, "consumidor2@savefood.demo", "consumidor123", Perfil::Consumidor, 0));
-    usuarios_.emplace(4, Usuario(4, "gerente2@savefood.demo", "gerente123", Perfil::Gerente, 2));
+    usuarios_.emplace(4, Usuario(4, prefixoGerentes_ + "gerente2@savefood.demo", "gerente123", Perfil::Gerente, 2));
 }
 
 const Usuario* SistemaSaveFoodBody::usuarioDaSessaoSemLock(const Sessao& sessao) const {
@@ -94,17 +127,15 @@ const Usuario* SistemaSaveFoodBody::usuarioDaSessaoSemLock(const Sessao& sessao)
 
 Sessao SistemaSaveFoodBody::entrar(const std::string& email, const std::string& senha) {
     std::lock_guard<std::mutex> trava(mutex_);
-    if (email.empty() || senha.empty() ||
-        proximoIdSessao_ == std::numeric_limits<int>::max()) {
+    if (email.empty() || senha.empty()) {
         return Sessao();
     }
     for (const auto& item : usuarios_) {
         if (item.second.email() == email && item.second.conferirSenha(senha)) {
-            const int codigo = proximoIdSessao_;
-            if (!sessoesAtivas_.emplace(codigo, item.first).second) {
+            const int codigo = novoCodigoSessao();
+            if (codigo == 0 || !sessoesAtivas_.emplace(codigo, item.first).second) {
                 return Sessao();
             }
-            ++proximoIdSessao_;
             return Sessao(codigo, item.first);
         }
     }
@@ -360,6 +391,9 @@ int SistemaSaveFoodBody::saldoOferta(const Sessao& sessao, int idOferta) const {
 // Definidos aqui porque so neste arquivo o body e um tipo completo.
 
 SistemaSaveFood::SistemaSaveFood() = default;
+SistemaSaveFood::SistemaSaveFood(const std::string& nome, const std::string& prefixoGerentes) {
+    pImpl_->configurar(nome, prefixoGerentes);
+}
 SistemaSaveFood::SistemaSaveFood(const SistemaSaveFood& outro)
     : ISistemaSaveFood(outro), Handle<SistemaSaveFoodBody>(outro) {}
 SistemaSaveFood& SistemaSaveFood::operator=(const SistemaSaveFood& outro) {
@@ -414,3 +448,8 @@ ResumoIndicadores SistemaSaveFood::obterResumo(const Sessao& gerente) const {
 int SistemaSaveFood::saldoOferta(const Sessao& sessao, int idOferta) const {
     return pImpl_->saldoOferta(sessao, idOferta);
 }
+std::string SistemaSaveFood::nome() const { return pImpl_->nome(); }
+const void* SistemaSaveFood::corpo() const { return pImpl_; }
+bool SistemaSaveFood::temPai() const { return pImpl_->temPai(); }
+bool SistemaSaveFood::vincularPai() { return pImpl_->vincularPai(); }
+void SistemaSaveFood::desvincularPai() { pImpl_->desvincularPai(); }

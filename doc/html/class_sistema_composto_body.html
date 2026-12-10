@@ -1,0 +1,1787 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Referência da Classe SistemaCompostoBody</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_sistema_composto_body.html','','class_sistema_composto_body-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Classe SistemaCompostoBody</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a> do <a class="el" href="class_sistema_composto.html" title="Handle do sistema composto (papel &quot;Composite&quot; do padrao).">SistemaComposto</a>: filhos, sessoes e tabelas de traducao de IDs.  
+ <a href="#details">Mais...</a></p>
+<div class="dynheader">
+Diagrama de hierarquia da classe SistemaCompostoBody:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_sistema_composto_body__inherit__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Diagrama de colaboração para SistemaCompostoBody:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_sistema_composto_body__coll__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:Filho" id="r_Filho"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_sistema_composto_body_1_1_filho.html">Filho</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Um filho e o seu tipo concreto (para identidade e vinculo com o pai).  <a href="struct_sistema_composto_body_1_1_filho.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:Destino" id="r_Destino"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_sistema_composto_body_1_1_destino.html">Destino</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Para onde encaminhar uma operacao.  <a href="struct_sistema_composto_body_1_1_destino.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a6524c3da4684a7f354dff8b99244e206" id="r_a6524c3da4684a7f354dff8b99244e206"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6524c3da4684a7f354dff8b99244e206">~SistemaCompostoBody</a> () override</td></tr>
+<tr class="memdesc:a6524c3da4684a7f354dff8b99244e206"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encerra nos filhos as sessoes abertas pelo composto e libera os filhos.  <br /></td></tr>
+<tr class="memitem:ae1d0369b52f4c8b63cd374e7d6307c27" id="r_ae1d0369b52f4c8b63cd374e7d6307c27"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae1d0369b52f4c8b63cd374e7d6307c27">configurar</a> (const std::string &amp;nome)</td></tr>
+<tr class="memdesc:ae1d0369b52f4c8b63cd374e7d6307c27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define o nome.  <br /></td></tr>
+<tr class="memitem:aa60202de263ee55a2a5128cae80afd8f" id="r_aa60202de263ee55a2a5128cae80afd8f"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aa60202de263ee55a2a5128cae80afd8f">nome</a> () const</td></tr>
+<tr class="memdesc:aa60202de263ee55a2a5128cae80afd8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome do composto.  <br /></td></tr>
+<tr class="memitem:a4198b00c1a0e8dcfef356550b728cc98" id="r_a4198b00c1a0e8dcfef356550b728cc98"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4198b00c1a0e8dcfef356550b728cc98">vincularPai</a> ()</td></tr>
+<tr class="memdesc:a4198b00c1a0e8dcfef356550b728cc98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marca a pertinencia a um composto pai; false se ja tinha pai.  <br /></td></tr>
+<tr class="memitem:a56c6be930c49a5664dacc314837021a8" id="r_a56c6be930c49a5664dacc314837021a8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a56c6be930c49a5664dacc314837021a8">desvincularPai</a> ()</td></tr>
+<tr class="memdesc:a56c6be930c49a5664dacc314837021a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Desfaz a pertinencia a um composto pai.  <br /></td></tr>
+<tr class="memitem:a078a1282ff1199e0d5ad9ba9e9926061" id="r_a078a1282ff1199e0d5ad9ba9e9926061"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a078a1282ff1199e0d5ad9ba9e9926061">contemCorpo</a> (const void *corpo) const</td></tr>
+<tr class="memdesc:a078a1282ff1199e0d5ad9ba9e9926061"><td class="mdescLeft">&#160;</td><td class="mdescRight">Busca recursiva: o body indicado esta nesta subarvore?  <br /></td></tr>
+<tr class="memitem:a99a1976822de55ac91a42faa8dbde751" id="r_a99a1976822de55ac91a42faa8dbde751"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a99a1976822de55ac91a42faa8dbde751">adicionar</a> (const <a class="el" href="class_i_sistema_save_food.html">ISistemaSaveFood</a> &amp;filho, const void *meuCorpo)</td></tr>
+<tr class="memdesc:a99a1976822de55ac91a42faa8dbde751"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inclui um filho, recusando ciclos e sistemas que ja tem pai.  <br /></td></tr>
+<tr class="memitem:ac73037fab0f5a22c39e672853aed3711" id="r_ac73037fab0f5a22c39e672853aed3711"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac73037fab0f5a22c39e672853aed3711">remover</a> (const <a class="el" href="class_i_sistema_save_food.html">ISistemaSaveFood</a> &amp;filho)</td></tr>
+<tr class="memdesc:ac73037fab0f5a22c39e672853aed3711"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retira um filho direto e descarta tudo o que se referia a ele.  <br /></td></tr>
+<tr class="memitem:a92ccedfd806fa2ca32617271f8bd9878" id="r_a92ccedfd806fa2ca32617271f8bd9878"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a92ccedfd806fa2ca32617271f8bd9878">numeroDeFilhos</a> () const</td></tr>
+<tr class="memdesc:a92ccedfd806fa2ca32617271f8bd9878"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantidade de filhos diretos.  <br /></td></tr>
+<tr class="memitem:a8b0b36b889950ebffb2771eeef96f32c" id="r_a8b0b36b889950ebffb2771eeef96f32c"><td class="memItemLeft">const <a class="el" href="class_i_sistema_save_food.html">ISistemaSaveFood</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a8b0b36b889950ebffb2771eeef96f32c">filho</a> (std::size_t posicao) const</td></tr>
+<tr class="memdesc:a8b0b36b889950ebffb2771eeef96f32c"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_sistema_composto_body_1_1_filho.html" title="Um filho e o seu tipo concreto (para identidade e vinculo com o pai).">Filho</a> direto na posicao informada.  <br /></td></tr>
+<tr class="memitem:a52e71b7871f6f91e7f587f58848b77b8" id="r_a52e71b7871f6f91e7f587f58848b77b8"><td class="memItemLeft"><a class="el" href="class_sessao.html">Sessao</a>&#160;</td><td class="memItemRight"><a class="el" href="#a52e71b7871f6f91e7f587f58848b77b8">entrar</a> (const std::string &amp;email, const std::string &amp;senha)</td></tr>
+<tr class="memdesc:a52e71b7871f6f91e7f587f58848b77b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Autentica nos filhos que reconhecem o usuario e abre uma sessao propria.  <br /></td></tr>
+<tr class="memitem:a112b587988faa24716799b8ac5c52ff9" id="r_a112b587988faa24716799b8ac5c52ff9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a112b587988faa24716799b8ac5c52ff9">sair</a> (<a class="el" href="class_sessao.html">Sessao</a> &amp;sessao)</td></tr>
+<tr class="memdesc:a112b587988faa24716799b8ac5c52ff9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encerra a sessao no composto e nos filhos.  <br /></td></tr>
+<tr class="memitem:a05dde56dce8abc70318804acddb8f6b5" id="r_a05dde56dce8abc70318804acddb8f6b5"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a05dde56dce8abc70318804acddb8f6b5">publicarOferta</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;gerente, const std::string &amp;descricao, int quantidade, double pesoTotalKg, double precoUnitario, const std::string &amp;janelaRetirada, <a class="el" href="class_oferta.html">Oferta</a> *ofertaPublicada)</td></tr>
+<tr class="memdesc:a05dde56dce8abc70318804acddb8f6b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Publica no unico filho em que a sessao e de gerente.  <br /></td></tr>
+<tr class="memitem:a8e6af6f060d6a1b3f006e26a9e227e09" id="r_a8e6af6f060d6a1b3f006e26a9e227e09"><td class="memItemLeft">std::vector&lt; <a class="el" href="class_oferta.html">Oferta</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8e6af6f060d6a1b3f006e26a9e227e09">consultarOfertas</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;consumidor, const std::string &amp;pesquisa) const</td></tr>
+<tr class="memdesc:a8e6af6f060d6a1b3f006e26a9e227e09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Une os catalogos dos filhos.  <br /></td></tr>
+<tr class="memitem:ae98879a8feb1f5a9217d0f265c958364" id="r_ae98879a8feb1f5a9217d0f265c958364"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae98879a8feb1f5a9217d0f265c958364">detalhesOferta</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;usuario, int idOferta, <a class="el" href="class_oferta.html">Oferta</a> &amp;oferta) const</td></tr>
+<tr class="memdesc:ae98879a8feb1f5a9217d0f265c958364"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encaminha ao filho dono da oferta.  <br /></td></tr>
+<tr class="memitem:ae18054b0c3f274f350206eae01f50356" id="r_ae18054b0c3f274f350206eae01f50356"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae18054b0c3f274f350206eae01f50356">reservar</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;consumidor, int idOferta, int quantidade, int &amp;idReservaCriada, <a class="el" href="class_reserva.html">Reserva</a> *reservaCriada)</td></tr>
+<tr class="memdesc:ae18054b0c3f274f350206eae01f50356"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encaminha a reserva ao filho dono da oferta.  <br /></td></tr>
+<tr class="memitem:adcb6ed63330a3cf9dfb6cb12f01a14ed" id="r_adcb6ed63330a3cf9dfb6cb12f01a14ed"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adcb6ed63330a3cf9dfb6cb12f01a14ed">cancelarReserva</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;consumidor, int idReserva)</td></tr>
+<tr class="memdesc:adcb6ed63330a3cf9dfb6cb12f01a14ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encaminha o cancelamento ao filho dono da reserva.  <br /></td></tr>
+<tr class="memitem:a236ef608ede4f05e8363634d3da7f888" id="r_a236ef608ede4f05e8363634d3da7f888"><td class="memItemLeft">std::vector&lt; <a class="el" href="class_reserva.html">Reserva</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a236ef608ede4f05e8363634d3da7f888">minhasReservas</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;consumidor) const</td></tr>
+<tr class="memdesc:a236ef608ede4f05e8363634d3da7f888"><td class="mdescLeft">&#160;</td><td class="mdescRight">Une as reservas do consumidor.  <br /></td></tr>
+<tr class="memitem:af9d1bd1fe71578536627961dee2d8891" id="r_af9d1bd1fe71578536627961dee2d8891"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af9d1bd1fe71578536627961dee2d8891">permitir</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;sessao, <a class="el" href="model_8h.html#a5188c5470eead5e5e6c197cdb69cea3d">Perfil</a> perfil, int idRestaurante) const</td></tr>
+<tr class="memdesc:af9d1bd1fe71578536627961dee2d8891"><td class="mdescLeft">&#160;</td><td class="mdescRight">Algum filho autoriza a sessao?  <br /></td></tr>
+<tr class="memitem:ab3da2f39e8c17178dfe945bc715d3e77" id="r_ab3da2f39e8c17178dfe945bc715d3e77"><td class="memItemLeft">std::vector&lt; <a class="el" href="class_reserva.html">Reserva</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab3da2f39e8c17178dfe945bc715d3e77">listarReservas</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;gerente) const</td></tr>
+<tr class="memdesc:ab3da2f39e8c17178dfe945bc715d3e77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Une as reservas visiveis ao gerente.  <br /></td></tr>
+<tr class="memitem:a25ce33d3279536852661e788392f74ec" id="r_a25ce33d3279536852661e788392f74ec"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a25ce33d3279536852661e788392f74ec">confirmarRetirada</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;gerente, int idReserva, int quantidadeRetirada, double pesoAproveitadoKg, double valorRecebido)</td></tr>
+<tr class="memdesc:a25ce33d3279536852661e788392f74ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encaminha a confirmacao ao filho dono da reserva.  <br /></td></tr>
+<tr class="memitem:ab20eb552d704da8f0cad5c5f6c9c0eba" id="r_ab20eb552d704da8f0cad5c5f6c9c0eba"><td class="memItemLeft"><a class="el" href="struct_resumo_indicadores.html">ResumoIndicadores</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab20eb552d704da8f0cad5c5f6c9c0eba">obterResumo</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;gerente) const</td></tr>
+<tr class="memdesc:ab20eb552d704da8f0cad5c5f6c9c0eba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Soma os indicadores dos filhos.  <br /></td></tr>
+<tr class="memitem:a8a418cda4f9d243287a01e7b413bc437" id="r_a8a418cda4f9d243287a01e7b413bc437"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8a418cda4f9d243287a01e7b413bc437">saldoOferta</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;usuario, int idOferta) const</td></tr>
+<tr class="memdesc:a8a418cda4f9d243287a01e7b413bc437"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encaminha a consulta de saldo ao filho dono da oferta.  <br /></td></tr>
+<tr class="inherit_header pub_methods_class_body"><td colspan="2">Membros Públicos herdados de <a class="el" href="class_body.html">Body</a></td></tr>
+<tr class="memitem:a7727b0d8c998bbc2942e4c802e31e2eb pub_methods_class_body" id="r_a7727b0d8c998bbc2942e4c802e31e2eb"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_body.html#a7727b0d8c998bbc2942e4c802e31e2eb">Body</a> ()</td></tr>
+<tr class="memdesc:a7727b0d8c998bbc2942e4c802e31e2eb pub_methods_class_body"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor: zero references when the object is being built.  <br /></td></tr>
+<tr class="memitem:a5d53322c76a6952d096cb7564ac86db1 pub_methods_class_body" id="r_a5d53322c76a6952d096cb7564ac86db1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_body.html#a5d53322c76a6952d096cb7564ac86db1">attach</a> ()</td></tr>
+<tr class="memdesc:a5d53322c76a6952d096cb7564ac86db1 pub_methods_class_body"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increases the number of references to this object.  <br /></td></tr>
+<tr class="memitem:ad481d0c8368db318795c9a0a8fdd3717 pub_methods_class_body" id="r_ad481d0c8368db318795c9a0a8fdd3717"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_body.html#ad481d0c8368db318795c9a0a8fdd3717">detach</a> ()</td></tr>
+<tr class="memitem:a59ae961812625b8636071ba61b1a75fc pub_methods_class_body" id="r_a59ae961812625b8636071ba61b1a75fc"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="class_body.html#a59ae961812625b8636071ba61b1a75fc">refCount</a> ()</td></tr>
+<tr class="memdesc:a59ae961812625b8636071ba61b1a75fc pub_methods_class_body"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of references to this object.  <br /></td></tr>
+<tr class="memitem:a9b15e54cf881ac0ca64790ca1d50110e pub_methods_class_body" id="r_a9b15e54cf881ac0ca64790ca1d50110e"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="class_body.html#a9b15e54cf881ac0ca64790ca1d50110e">~Body</a> ()</td></tr>
+<tr class="memdesc:a9b15e54cf881ac0ca64790ca1d50110e pub_methods_class_body"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
+Tipos Privados</h2></td></tr>
+<tr class="memitem:ace8c1e1d3b82646313ede76653a35725" id="r_ace8c1e1d3b82646313ede76653a35725"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> = std::pair&lt;int, int&gt;</td></tr>
+<tr class="memdesc:ace8c1e1d3b82646313ede76653a35725"><td class="mdescLeft">&#160;</td><td class="mdescRight">(ID do filho, ID dentro do filho).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Membros privados</h2></td></tr>
+<tr class="memitem:a58caf10a8974fb7291c5a05aeffa2160" id="r_a58caf10a8974fb7291c5a05aeffa2160"><td class="memItemLeft">const std::map&lt; int, <a class="el" href="class_sessao.html">Sessao</a> &gt; *&#160;</td><td class="memItemRight"><a class="el" href="#a58caf10a8974fb7291c5a05aeffa2160">sessoesDe</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;sessao) const</td></tr>
+<tr class="memdesc:a58caf10a8974fb7291c5a05aeffa2160"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sessoes nos filhos que correspondem a uma sessao do composto (trava ja obtida).  <br /></td></tr>
+<tr class="memitem:a7351f1bc2185dea4975e304b2f979c32" id="r_a7351f1bc2185dea4975e304b2f979c32"><td class="memItemLeft"><a class="el" href="struct_sistema_composto_body_1_1_destino.html">Destino</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7351f1bc2185dea4975e304b2f979c32">localizar</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;sessao, int idGlobal, const std::map&lt; int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> &gt; &amp;paraLocal) const</td></tr>
+<tr class="memdesc:a7351f1bc2185dea4975e304b2f979c32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acha o filho dono de um ID e a sessao do usuario nesse filho (trava ja obtida).  <br /></td></tr>
+<tr class="memitem:a3f39a868b500220c93fb3e9d873b95c5" id="r_a3f39a868b500220c93fb3e9d873b95c5"><td class="memItemLeft"><a class="el" href="class_reserva.html">Reserva</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3f39a868b500220c93fb3e9d873b95c5">comIdGlobal</a> (const <a class="el" href="class_reserva.html">Reserva</a> &amp;local, int idGlobal, int idFilho) const</td></tr>
+<tr class="memdesc:a3f39a868b500220c93fb3e9d873b95c5"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a> igual a do filho, com IDs (da reserva e da oferta) deste composto.  <br /></td></tr>
+<tr class="memitem:ad0c940da10e05a2ec6fe75ce0962cca8" id="r_ad0c940da10e05a2ec6fe75ce0962cca8"><td class="memItemLeft">std::vector&lt; <a class="el" href="class_reserva.html">Reserva</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad0c940da10e05a2ec6fe75ce0962cca8">unirReservas</a> (const <a class="el" href="class_sessao.html">Sessao</a> &amp;sessao, bool comoGerente) const</td></tr>
+<tr class="memdesc:ad0c940da10e05a2ec6fe75ce0962cca8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Une reservas de todos os filhos (do consumidor ou do gerente).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Membros privados estáticos</h2></td></tr>
+<tr class="memitem:a83d0dffe2802cd84663303cda83e652d" id="r_a83d0dffe2802cd84663303cda83e652d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a83d0dffe2802cd84663303cda83e652d">desvincular</a> (<a class="el" href="struct_sistema_composto_body_1_1_filho.html">Filho</a> &amp;f)</td></tr>
+<tr class="memitem:a91fecfd3c12e5a8fda95e268762ce3fd" id="r_a91fecfd3c12e5a8fda95e268762ce3fd"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a91fecfd3c12e5a8fda95e268762ce3fd">traduzirParaGlobal</a> (int idFilho, int idLocal, std::map&lt; int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> &gt; &amp;paraLocal, std::map&lt; <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>, int &gt; &amp;paraGlobal, int &amp;proximo)</td></tr>
+<tr class="memdesc:a91fecfd3c12e5a8fda95e268762ce3fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Devolve o ID deste composto para (filho, ID local), criando-o na primeira vez.  <br /></td></tr>
+<tr class="memitem:abc43b14f44a61f857c8b0fd530cb4fbb" id="r_abc43b14f44a61f857c8b0fd530cb4fbb"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#abc43b14f44a61f857c8b0fd530cb4fbb">esquecerTraducoes</a> (int idFilho, std::map&lt; int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> &gt; &amp;paraLocal, std::map&lt; <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>, int &gt; &amp;paraGlobal)</td></tr>
+<tr class="memdesc:abc43b14f44a61f857c8b0fd530cb4fbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove as traducoes que apontam para um filho retirado.  <br /></td></tr>
+<tr class="memitem:a6681b80744f1ac0dcaaaeaf2a44dc827" id="r_a6681b80744f1ac0dcaaaeaf2a44dc827"><td class="memItemLeft">static <a class="el" href="class_oferta.html">Oferta</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6681b80744f1ac0dcaaaeaf2a44dc827">comIdGlobal</a> (const <a class="el" href="class_oferta.html">Oferta</a> &amp;local, int idGlobal)</td></tr>
+<tr class="memdesc:a6681b80744f1ac0dcaaaeaf2a44dc827"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_oferta.html" title="Lote comercial com quantidade, peso, preco e janela de retirada (handle).">Oferta</a> igual a do filho, mas com o ID deste composto.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos Privados</h2></td></tr>
+<tr class="memitem:aa4f1e1ba80d32d9288c40f31c9fa4ae6" id="r_aa4f1e1ba80d32d9288c40f31c9fa4ae6"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aa4f1e1ba80d32d9288c40f31c9fa4ae6">nome_</a> = &quot;Sistema composto&quot;</td></tr>
+<tr class="memitem:a414a06ed42f569d5645bb7ade0eba567" id="r_a414a06ed42f569d5645bb7ade0eba567"><td class="memItemLeft">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a414a06ed42f569d5645bb7ade0eba567">temPai_</a> {false}</td></tr>
+<tr class="memitem:a49f5ecc47f821edcb81d72dff9892219" id="r_a49f5ecc47f821edcb81d72dff9892219"><td class="memItemLeft">std::mutex&#160;</td><td class="memItemRight"><a class="el" href="#a49f5ecc47f821edcb81d72dff9892219">mutex_</a></td></tr>
+<tr class="memdesc:a49f5ecc47f821edcb81d72dff9892219"><td class="mdescLeft">&#160;</td><td class="mdescRight">Protege todas as estruturas abaixo.  <br /></td></tr>
+<tr class="memitem:a48eb0e296e5c2c0c69f09ae07ea26f67" id="r_a48eb0e296e5c2c0c69f09ae07ea26f67"><td class="memItemLeft">std::map&lt; int, <a class="el" href="struct_sistema_composto_body_1_1_filho.html">Filho</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a48eb0e296e5c2c0c69f09ae07ea26f67">filhos_</a></td></tr>
+<tr class="memdesc:a48eb0e296e5c2c0c69f09ae07ea26f67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filhos diretos, na ordem de inclusao.  <br /></td></tr>
+<tr class="memitem:a8a7c4ebb7b18a99cc54cd99bd99fd47f" id="r_a8a7c4ebb7b18a99cc54cd99bd99fd47f"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8a7c4ebb7b18a99cc54cd99bd99fd47f">proximoIdFilho_</a> = 1</td></tr>
+<tr class="memitem:a21222e3f83881d260cb3df88ebe73fa1" id="r_a21222e3f83881d260cb3df88ebe73fa1"><td class="memItemLeft">std::map&lt; int, std::map&lt; int, <a class="el" href="class_sessao.html">Sessao</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a21222e3f83881d260cb3df88ebe73fa1">sessoes_</a></td></tr>
+<tr class="memdesc:a21222e3f83881d260cb3df88ebe73fa1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Codigo da sessao do composto -&gt; (ID do filho -&gt; sessao no filho).  <br /></td></tr>
+<tr class="memitem:a7d17b6a57c84342d54fdde973c1715f5" id="r_a7d17b6a57c84342d54fdde973c1715f5"><td class="memItemLeft">std::map&lt; int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7d17b6a57c84342d54fdde973c1715f5">ofertaLocal_</a></td></tr>
+<tr class="memitem:a468e960fe9b7e4c667717c5594f65779" id="r_a468e960fe9b7e4c667717c5594f65779"><td class="memItemLeft">std::map&lt; <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>, int &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a468e960fe9b7e4c667717c5594f65779">ofertaGlobal_</a></td></tr>
+<tr class="memitem:a4d5328fe4aaaef64380cd33b7402ad37" id="r_a4d5328fe4aaaef64380cd33b7402ad37"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4d5328fe4aaaef64380cd33b7402ad37">proximoIdOferta_</a> = 1</td></tr>
+<tr class="memitem:add4e2724041170db944207e09abd9710" id="r_add4e2724041170db944207e09abd9710"><td class="memItemLeft">std::map&lt; int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#add4e2724041170db944207e09abd9710">reservaLocal_</a></td></tr>
+<tr class="memitem:ad9d8df09253e4bbdfb07137ee669731f" id="r_ad9d8df09253e4bbdfb07137ee669731f"><td class="memItemLeft">std::map&lt; <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>, int &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad9d8df09253e4bbdfb07137ee669731f">reservaGlobal_</a></td></tr>
+<tr class="memitem:a3245b44f45b42446b4baf3c83e045631" id="r_a3245b44f45b42446b4baf3c83e045631"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3245b44f45b42446b4baf3c83e045631">proximoIdReserva_</a> = 1</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p><a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a> do <a class="el" href="class_sistema_composto.html" title="Handle do sistema composto (papel &quot;Composite&quot; do padrao).">SistemaComposto</a>: filhos, sessoes e tabelas de traducao de IDs. </p>
+<p>Existe somente neste arquivo. Cada filho e guardado como um handle (copia que compartilha o body do sistema adicionado), entao a contagem de referencias do template mantem o filho vivo enquanto pertencer a arvore. Como a arvore nao tem ciclos, destruir a raiz libera tudo.</p>
+<p>Trava: cada composto tem o seu mutex e, com ele travado, chama os filhos (que travam os proprios). As travas sao sempre obtidas de cima para baixo e a arvore e aciclica, entao nao ha espera circular. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00029">29</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Documentação das definições de tipos</h2>
+<a id="ace8c1e1d3b82646313ede76653a35725" name="ace8c1e1d3b82646313ede76653a35725"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace8c1e1d3b82646313ede76653a35725">&#9670;&#160;</a></span>Chave</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">SistemaCompostoBody::Chave</a> = std::pair&lt;int, int&gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>(ID do filho, ID dentro do filho). </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00374">374</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a6524c3da4684a7f354dff8b99244e206" name="a6524c3da4684a7f354dff8b99244e206"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6524c3da4684a7f354dff8b99244e206">&#9670;&#160;</a></span>~SistemaCompostoBody()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">SistemaCompostoBody::~SistemaCompostoBody </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Encerra nos filhos as sessoes abertas pelo composto e libera os filhos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00032">32</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00384">desvincular()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00506">sessoes_</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a99a1976822de55ac91a42faa8dbde751" name="a99a1976822de55ac91a42faa8dbde751"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99a1976822de55ac91a42faa8dbde751">&#9670;&#160;</a></span>adicionar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::adicionar </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_i_sistema_save_food.html">ISistemaSaveFood</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filho</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>meuCorpo</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Inclui um filho, recusando ciclos e sistemas que ja tem pai. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00068">68</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00369">SistemaCompostoBody::Filho::composto</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00371">SistemaCompostoBody::Filho::corpo</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00142">filho()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00367">SistemaCompostoBody::Filho::folha</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00504">proximoIdFilho_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00365">SistemaCompostoBody::Filho::sistema</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00583">SistemaComposto::vincularPai()</a> e <a class="el" href="system_8cpp_source.html#l00454">SistemaSaveFood::vincularPai()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00530">SistemaComposto::adicionar()</a>.</p>
+
+</div>
+</div>
+<a id="adcb6ed63330a3cf9dfb6cb12f01a14ed" name="adcb6ed63330a3cf9dfb6cb12f01a14ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcb6ed63330a3cf9dfb6cb12f01a14ed">&#9670;&#160;</a></span>cancelarReserva()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::cancelarReserva </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>consumidor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idReserva</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Encaminha o cancelamento ao filho dono da reserva. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00292">292</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="class_i_sistema_save_food.html#aee694a7b8757ebd4c029cbd5ec3541ad">ISistemaSaveFood::cancelarReserva()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00381">SistemaCompostoBody::Destino::idLocal</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00429">localizar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00511">reservaLocal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00379">SistemaCompostoBody::Destino::sessao</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00378">SistemaCompostoBody::Destino::sistema</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00556">SistemaComposto::cancelarReserva()</a>.</p>
+
+</div>
+</div>
+<a id="a6681b80744f1ac0dcaaaeaf2a44dc827" name="a6681b80744f1ac0dcaaaeaf2a44dc827"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6681b80744f1ac0dcaaaeaf2a44dc827">&#9670;&#160;</a></span>comIdGlobal() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_oferta.html">Oferta</a> SistemaCompostoBody::comIdGlobal </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_oferta.html">Oferta</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>local</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idGlobal</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="class_oferta.html" title="Lote comercial com quantidade, peso, preco e janela de retirada (handle).">Oferta</a> igual a do filho, mas com o ID deste composto. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00449">449</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00312">Oferta::descricao()</a>, <a class="el" href="model_8cpp_source.html#l00311">Oferta::idRestaurante()</a>, <a class="el" href="model_8cpp_source.html#l00317">Oferta::janelaRetirada()</a>, <a class="el" href="model_8cpp_source.html#l00315">Oferta::pesoPorUnidadeKg()</a>, <a class="el" href="model_8cpp_source.html#l00316">Oferta::precoUnitario()</a>, <a class="el" href="model_8cpp_source.html#l00314">Oferta::quantidadeDisponivel()</a>, <a class="el" href="model_8cpp_source.html#l00313">Oferta::quantidadeTotal()</a> e <a class="el" href="model_8cpp_source.html#l00306">Oferta::reservar()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00236">consultarOfertas()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00258">detalhesOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00199">publicarOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00270">reservar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+</div>
+</div>
+<a id="a3f39a868b500220c93fb3e9d873b95c5" name="a3f39a868b500220c93fb3e9d873b95c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f39a868b500220c93fb3e9d873b95c5">&#9670;&#160;</a></span>comIdGlobal() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_reserva.html">Reserva</a> SistemaCompostoBody::comIdGlobal </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_reserva.html">Reserva</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>local</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idGlobal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idFilho</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="class_reserva.html" title="Reserva de unidades de uma oferta e registro da eventual retirada (handle).">Reserva</a> igual a do filho, com IDs (da reserva e da oferta) deste composto. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00461">461</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8h_source.html#l00026">Cancelada</a>, <a class="el" href="model_8cpp_source.html#l00336">Reserva::cancelar()</a>, <a class="el" href="model_8cpp_source.html#l00337">Reserva::confirmarRetirada()</a>, <a class="el" href="model_8cpp_source.html#l00343">Reserva::idConsumidor()</a>, <a class="el" href="model_8cpp_source.html#l00342">Reserva::idOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00509">ofertaGlobal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00508">ofertaLocal_</a>, <a class="el" href="model_8cpp_source.html#l00347">Reserva::pesoAproveitadoKg()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00510">proximoIdOferta_</a>, <a class="el" href="model_8cpp_source.html#l00344">Reserva::quantidadeReservada()</a>, <a class="el" href="model_8cpp_source.html#l00345">Reserva::quantidadeRetirada()</a>, <a class="el" href="model_8h_source.html#l00026">Retirada</a>, <a class="el" href="model_8cpp_source.html#l00349">Reserva::situacao()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00402">traduzirParaGlobal()</a> e <a class="el" href="model_8cpp_source.html#l00346">Reserva::valorRecebido()</a>.</p>
+
+</div>
+</div>
+<a id="ae1d0369b52f4c8b63cd374e7d6307c27" name="ae1d0369b52f4c8b63cd374e7d6307c27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1d0369b52f4c8b63cd374e7d6307c27">&#9670;&#160;</a></span>configurar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SistemaCompostoBody::configurar </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>nome</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Define o nome. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00047">47</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00049">nome()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00498">nome_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00520">SistemaComposto::SistemaComposto()</a>.</p>
+
+</div>
+</div>
+<a id="a25ce33d3279536852661e788392f74ec" name="a25ce33d3279536852661e788392f74ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25ce33d3279536852661e788392f74ec">&#9670;&#160;</a></span>confirmarRetirada()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::confirmarRetirada </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>gerente</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idReserva</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>quantidadeRetirada</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>pesoAproveitadoKg</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>valorRecebido</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Encaminha a confirmacao ao filho dono da reserva. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00326">326</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="class_i_sistema_save_food.html#a9581a90de75a8219beae8db1414a3a24">ISistemaSaveFood::confirmarRetirada()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00381">SistemaCompostoBody::Destino::idLocal</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00429">localizar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00511">reservaLocal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00379">SistemaCompostoBody::Destino::sessao</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00378">SistemaCompostoBody::Destino::sistema</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00568">SistemaComposto::confirmarRetirada()</a>.</p>
+
+</div>
+</div>
+<a id="a8e6af6f060d6a1b3f006e26a9e227e09" name="a8e6af6f060d6a1b3f006e26a9e227e09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e6af6f060d6a1b3f006e26a9e227e09">&#9670;&#160;</a></span>consultarOfertas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="class_oferta.html">Oferta</a> &gt; SistemaCompostoBody::consultarOfertas </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>consumidor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>pesquisa</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Une os catalogos dos filhos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00236">236</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00449">comIdGlobal()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00509">ofertaGlobal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00508">ofertaLocal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00510">proximoIdOferta_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00393">sessoesDe()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00402">traduzirParaGlobal()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00545">SistemaComposto::consultarOfertas()</a>.</p>
+
+</div>
+</div>
+<a id="a078a1282ff1199e0d5ad9ba9e9926061" name="a078a1282ff1199e0d5ad9ba9e9926061"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a078a1282ff1199e0d5ad9ba9e9926061">&#9670;&#160;</a></span>contemCorpo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::contemCorpo </td>
+          <td>(</td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>corpo</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Busca recursiva: o body indicado esta nesta subarvore? </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00056">56</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00369">SistemaCompostoBody::Filho::composto</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00585">SistemaComposto::contem()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00371">SistemaCompostoBody::Filho::corpo</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00585">SistemaComposto::contem()</a>.</p>
+
+</div>
+</div>
+<a id="a83d0dffe2802cd84663303cda83e652d" name="a83d0dffe2802cd84663303cda83e652d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83d0dffe2802cd84663303cda83e652d">&#9670;&#160;</a></span>desvincular()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SistemaCompostoBody::desvincular </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_sistema_composto_body_1_1_filho.html">Filho</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>f</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00384">384</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00369">SistemaCompostoBody::Filho::composto</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00584">SistemaComposto::desvincularPai()</a>, <a class="el" href="system_8cpp_source.html#l00455">SistemaSaveFood::desvincularPai()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00367">SistemaCompostoBody::Filho::folha</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00032">~SistemaCompostoBody()</a>.</p>
+
+</div>
+</div>
+<a id="a56c6be930c49a5664dacc314837021a8" name="a56c6be930c49a5664dacc314837021a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56c6be930c49a5664dacc314837021a8">&#9670;&#160;</a></span>desvincularPai()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SistemaCompostoBody::desvincularPai </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Desfaz a pertinencia a um composto pai. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00053">53</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00499">temPai_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00584">SistemaComposto::desvincularPai()</a>.</p>
+
+</div>
+</div>
+<a id="ae98879a8feb1f5a9217d0f265c958364" name="ae98879a8feb1f5a9217d0f265c958364"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae98879a8feb1f5a9217d0f265c958364">&#9670;&#160;</a></span>detalhesOferta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::detalhesOferta </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>usuario</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idOferta</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_oferta.html">Oferta</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>oferta</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Encaminha ao filho dono da oferta. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00258">258</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00449">comIdGlobal()</a>, <a class="el" href="class_i_sistema_save_food.html#a3493e98c1958f76d55ed6e45ca3d0583">ISistemaSaveFood::detalhesOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00381">SistemaCompostoBody::Destino::idLocal</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00429">localizar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00508">ofertaLocal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00379">SistemaCompostoBody::Destino::sessao</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00378">SistemaCompostoBody::Destino::sistema</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00549">SistemaComposto::detalhesOferta()</a>.</p>
+
+</div>
+</div>
+<a id="a52e71b7871f6f91e7f587f58848b77b8" name="a52e71b7871f6f91e7f587f58848b77b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52e71b7871f6f91e7f587f58848b77b8">&#9670;&#160;</a></span>entrar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_sessao.html">Sessao</a> SistemaCompostoBody::entrar </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>email</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>senha</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Autentica nos filhos que reconhecem o usuario e abre uma sessao propria. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00151">151</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00284">Sessao::ativa()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="system_8cpp_source.html#l00024">novoCodigoSessao()</a>, <a class="el" href="class_sessao.html#a591c5608a87ac7b9dad587e5a8a0b697">Sessao::Sessao()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00506">sessoes_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00535">SistemaComposto::entrar()</a>.</p>
+
+</div>
+</div>
+<a id="abc43b14f44a61f857c8b0fd530cb4fbb" name="abc43b14f44a61f857c8b0fd530cb4fbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc43b14f44a61f857c8b0fd530cb4fbb">&#9670;&#160;</a></span>esquecerTraducoes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SistemaCompostoBody::esquecerTraducoes </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idFilho</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::map&lt; int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>paraLocal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::map&lt; <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>, int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>paraGlobal</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove as traducoes que apontam para um filho retirado. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00416">416</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>.</p>
+
+</div>
+</div>
+<a id="a8b0b36b889950ebffb2771eeef96f32c" name="a8b0b36b889950ebffb2771eeef96f32c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b0b36b889950ebffb2771eeef96f32c">&#9670;&#160;</a></span>filho()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_i_sistema_save_food.html">ISistemaSaveFood</a> &amp; SistemaCompostoBody::filho </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>posicao</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="struct_sistema_composto_body_1_1_filho.html" title="Um filho e o seu tipo concreto (para identidade e vinculo com o pai).">Filho</a> direto na posicao informada. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00142">142</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00068">adicionar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00533">SistemaComposto::filho()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>.</p>
+
+</div>
+</div>
+<a id="ab3da2f39e8c17178dfe945bc715d3e77" name="ab3da2f39e8c17178dfe945bc715d3e77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3da2f39e8c17178dfe945bc715d3e77">&#9670;&#160;</a></span>listarReservas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="class_reserva.html">Reserva</a> &gt; SistemaCompostoBody::listarReservas </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>gerente</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Une as reservas visiveis ao gerente. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00321">321</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00565">SistemaComposto::listarReservas()</a>.</p>
+
+</div>
+</div>
+<a id="a7351f1bc2185dea4975e304b2f979c32" name="a7351f1bc2185dea4975e304b2f979c32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7351f1bc2185dea4975e304b2f979c32">&#9670;&#160;</a></span>localizar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_sistema_composto_body_1_1_destino.html">Destino</a> SistemaCompostoBody::localizar </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sessao</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idGlobal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::map&lt; int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>paraLocal</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Acha o filho dono de um ID e a sessao do usuario nesse filho (trava ja obtida). </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00429">429</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00380">SistemaCompostoBody::Destino::idFilho</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00381">SistemaCompostoBody::Destino::idLocal</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00379">SistemaCompostoBody::Destino::sessao</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00393">sessoesDe()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00378">SistemaCompostoBody::Destino::sistema</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00292">cancelarReserva()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00326">confirmarRetirada()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00258">detalhesOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00270">reservar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00355">saldoOferta()</a>.</p>
+
+</div>
+</div>
+<a id="a236ef608ede4f05e8363634d3da7f888" name="a236ef608ede4f05e8363634d3da7f888"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a236ef608ede4f05e8363634d3da7f888">&#9670;&#160;</a></span>minhasReservas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="class_reserva.html">Reserva</a> &gt; SistemaCompostoBody::minhasReservas </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>consumidor</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Une as reservas do consumidor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00299">299</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00559">SistemaComposto::minhasReservas()</a>.</p>
+
+</div>
+</div>
+<a id="aa60202de263ee55a2a5128cae80afd8f" name="aa60202de263ee55a2a5128cae80afd8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa60202de263ee55a2a5128cae80afd8f">&#9670;&#160;</a></span>nome()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string SistemaCompostoBody::nome </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Nome do composto. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00049">49</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00498">nome_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00047">configurar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00580">SistemaComposto::nome()</a>.</p>
+
+</div>
+</div>
+<a id="a92ccedfd806fa2ca32617271f8bd9878" name="a92ccedfd806fa2ca32617271f8bd9878"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92ccedfd806fa2ca32617271f8bd9878">&#9670;&#160;</a></span>numeroDeFilhos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t SistemaCompostoBody::numeroDeFilhos </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Quantidade de filhos diretos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00136">136</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00532">SistemaComposto::numeroDeFilhos()</a>.</p>
+
+</div>
+</div>
+<a id="ab20eb552d704da8f0cad5c5f6c9c0eba" name="ab20eb552d704da8f0cad5c5f6c9c0eba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab20eb552d704da8f0cad5c5f6c9c0eba">&#9670;&#160;</a></span>obterResumo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_resumo_indicadores.html">ResumoIndicadores</a> SistemaCompostoBody::obterResumo </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>gerente</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Soma os indicadores dos filhos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00335">335</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="model_8h_source.html#l00218">ResumoIndicadores::pesoAproveitadoKg</a>, <a class="el" href="model_8h_source.html#l00220">ResumoIndicadores::receitaBrutaReais</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00393">sessoesDe()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00574">SistemaComposto::obterResumo()</a>.</p>
+
+</div>
+</div>
+<a id="af9d1bd1fe71578536627961dee2d8891" name="af9d1bd1fe71578536627961dee2d8891"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9d1bd1fe71578536627961dee2d8891">&#9670;&#160;</a></span>permitir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::permitir </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sessao</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="model_8h.html#a5188c5470eead5e5e6c197cdb69cea3d">Perfil</a></td>          <td class="paramname"><span class="paramname"><em>perfil</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idRestaurante</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Algum filho autoriza a sessao? </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00304">304</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00393">sessoesDe()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00562">SistemaComposto::permitir()</a>.</p>
+
+</div>
+</div>
+<a id="a05dde56dce8abc70318804acddb8f6b5" name="a05dde56dce8abc70318804acddb8f6b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05dde56dce8abc70318804acddb8f6b5">&#9670;&#160;</a></span>publicarOferta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int SistemaCompostoBody::publicarOferta </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>gerente</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>descricao</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>quantidade</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>pesoTotalKg</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>precoUnitario</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>janelaRetirada</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_oferta.html">Oferta</a> *</td>          <td class="paramname"><span class="paramname"><em>ofertaPublicada</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Publica no unico filho em que a sessao e de gerente. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00199">199</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00449">comIdGlobal()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="model_8h_source.html#l00022">Gerente</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00509">ofertaGlobal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00508">ofertaLocal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00510">proximoIdOferta_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00393">sessoesDe()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00402">traduzirParaGlobal()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00539">SistemaComposto::publicarOferta()</a>.</p>
+
+</div>
+</div>
+<a id="ac73037fab0f5a22c39e672853aed3711" name="ac73037fab0f5a22c39e672853aed3711"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac73037fab0f5a22c39e672853aed3711">&#9670;&#160;</a></span>remover()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::remover </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_i_sistema_save_food.html">ISistemaSaveFood</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filho</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retira um filho direto e descarta tudo o que se referia a ele. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00104">104</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00384">desvincular()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00416">esquecerTraducoes()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00142">filho()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00509">ofertaGlobal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00508">ofertaLocal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00512">reservaGlobal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00511">reservaLocal_</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00506">sessoes_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00531">SistemaComposto::remover()</a>.</p>
+
+</div>
+</div>
+<a id="ae18054b0c3f274f350206eae01f50356" name="ae18054b0c3f274f350206eae01f50356"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae18054b0c3f274f350206eae01f50356">&#9670;&#160;</a></span>reservar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::reservar </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>consumidor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idOferta</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>quantidade</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>idReservaCriada</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_reserva.html">Reserva</a> *</td>          <td class="paramname"><span class="paramname"><em>reservaCriada</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Encaminha a reserva ao filho dono da oferta. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00270">270</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00449">comIdGlobal()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00380">SistemaCompostoBody::Destino::idFilho</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00381">SistemaCompostoBody::Destino::idLocal</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00429">localizar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00508">ofertaLocal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00513">proximoIdReserva_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00512">reservaGlobal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00511">reservaLocal_</a>, <a class="el" href="class_i_sistema_save_food.html#ade7bdcd4b90ac48892bac769698d9705">ISistemaSaveFood::reservar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00379">SistemaCompostoBody::Destino::sessao</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00378">SistemaCompostoBody::Destino::sistema</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00402">traduzirParaGlobal()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00552">SistemaComposto::reservar()</a>.</p>
+
+</div>
+</div>
+<a id="a112b587988faa24716799b8ac5c52ff9" name="a112b587988faa24716799b8ac5c52ff9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a112b587988faa24716799b8ac5c52ff9">&#9670;&#160;</a></span>sair()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::sair </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sessao</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Encerra a sessao no composto e nos filhos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00178">178</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00284">Sessao::ativa()</a>, <a class="el" href="model_8cpp_source.html#l00281">Sessao::codigo()</a>, <a class="el" href="model_8cpp_source.html#l00283">Sessao::encerrar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00506">sessoes_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00538">SistemaComposto::sair()</a>.</p>
+
+</div>
+</div>
+<a id="a8a418cda4f9d243287a01e7b413bc437" name="a8a418cda4f9d243287a01e7b413bc437"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a418cda4f9d243287a01e7b413bc437">&#9670;&#160;</a></span>saldoOferta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int SistemaCompostoBody::saldoOferta </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>usuario</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idOferta</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Encaminha a consulta de saldo ao filho dono da oferta. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00355">355</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00381">SistemaCompostoBody::Destino::idLocal</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00429">localizar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00508">ofertaLocal_</a>, <a class="el" href="class_i_sistema_save_food.html#a04976ffebdca341e15920dc8ad1595c1">ISistemaSaveFood::saldoOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00379">SistemaCompostoBody::Destino::sessao</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00378">SistemaCompostoBody::Destino::sistema</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00577">SistemaComposto::saldoOferta()</a>.</p>
+
+</div>
+</div>
+<a id="a58caf10a8974fb7291c5a05aeffa2160" name="a58caf10a8974fb7291c5a05aeffa2160"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58caf10a8974fb7291c5a05aeffa2160">&#9670;&#160;</a></span>sessoesDe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::map&lt; int, <a class="el" href="class_sessao.html">Sessao</a> &gt; * SistemaCompostoBody::sessoesDe </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sessao</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sessoes nos filhos que correspondem a uma sessao do composto (trava ja obtida). </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00393">393</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="model_8cpp_source.html#l00284">Sessao::ativa()</a>, <a class="el" href="model_8cpp_source.html#l00281">Sessao::codigo()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00506">sessoes_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00236">consultarOfertas()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00429">localizar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00335">obterResumo()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00304">permitir()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00199">publicarOferta()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+</div>
+</div>
+<a id="a91fecfd3c12e5a8fda95e268762ce3fd" name="a91fecfd3c12e5a8fda95e268762ce3fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91fecfd3c12e5a8fda95e268762ce3fd">&#9670;&#160;</a></span>traduzirParaGlobal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int SistemaCompostoBody::traduzirParaGlobal </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idFilho</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idLocal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::map&lt; int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>paraLocal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::map&lt; <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>, int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>paraGlobal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>proximo</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Devolve o ID deste composto para (filho, ID local), criando-o na primeira vez. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00402">402</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00461">comIdGlobal()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00236">consultarOfertas()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00199">publicarOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00270">reservar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+</div>
+</div>
+<a id="ad0c940da10e05a2ec6fe75ce0962cca8" name="ad0c940da10e05a2ec6fe75ce0962cca8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0c940da10e05a2ec6fe75ce0962cca8">&#9670;&#160;</a></span>unirReservas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="class_reserva.html">Reserva</a> &gt; SistemaCompostoBody::unirReservas </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_sessao.html">Sessao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sessao</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>comoGerente</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Une reservas de todos os filhos (do consumidor ou do gerente). </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00475">475</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00449">comIdGlobal()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00503">filhos_</a>, <a class="el" href="class_i_sistema_save_food.html#a5f44347d7357b6d715aed96bb5e018a7">ISistemaSaveFood::listarReservas()</a>, <a class="el" href="class_i_sistema_save_food.html#aa299407b3ad88422a306c829a2c1679e">ISistemaSaveFood::minhasReservas()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00501">mutex_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00513">proximoIdReserva_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00512">reservaGlobal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00511">reservaLocal_</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00393">sessoesDe()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00402">traduzirParaGlobal()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00321">listarReservas()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00299">minhasReservas()</a>.</p>
+
+</div>
+</div>
+<a id="a4198b00c1a0e8dcfef356550b728cc98" name="a4198b00c1a0e8dcfef356550b728cc98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4198b00c1a0e8dcfef356550b728cc98">&#9670;&#160;</a></span>vincularPai()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SistemaCompostoBody::vincularPai </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marca a pertinencia a um composto pai; false se ja tinha pai. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00051">51</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="sistema__composto_8cpp_source.html#l00499">temPai_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00583">SistemaComposto::vincularPai()</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="a48eb0e296e5c2c0c69f09ae07ea26f67" name="a48eb0e296e5c2c0c69f09ae07ea26f67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48eb0e296e5c2c0c69f09ae07ea26f67">&#9670;&#160;</a></span>filhos_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;int, <a class="el" href="struct_sistema_composto_body_1_1_filho.html">Filho</a>&gt; SistemaCompostoBody::filhos_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Filhos diretos, na ordem de inclusao. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00503">503</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00068">adicionar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00236">consultarOfertas()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00056">contemCorpo()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00151">entrar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00142">filho()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00429">localizar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00136">numeroDeFilhos()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00335">obterResumo()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00304">permitir()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00199">publicarOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00178">sair()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00032">~SistemaCompostoBody()</a>.</p>
+
+</div>
+</div>
+<a id="a49f5ecc47f821edcb81d72dff9892219" name="a49f5ecc47f821edcb81d72dff9892219"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49f5ecc47f821edcb81d72dff9892219">&#9670;&#160;</a></span>mutex_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::mutex SistemaCompostoBody::mutex_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Protege todas as estruturas abaixo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00501">501</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00068">adicionar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00292">cancelarReserva()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00326">confirmarRetirada()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00236">consultarOfertas()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00056">contemCorpo()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00258">detalhesOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00151">entrar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00142">filho()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00136">numeroDeFilhos()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00335">obterResumo()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00304">permitir()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00199">publicarOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00270">reservar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00178">sair()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00355">saldoOferta()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+</div>
+</div>
+<a id="aa4f1e1ba80d32d9288c40f31c9fa4ae6" name="aa4f1e1ba80d32d9288c40f31c9fa4ae6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4f1e1ba80d32d9288c40f31c9fa4ae6">&#9670;&#160;</a></span>nome_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string SistemaCompostoBody::nome_ = &quot;Sistema composto&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00498">498</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00047">configurar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00049">nome()</a>.</p>
+
+</div>
+</div>
+<a id="a468e960fe9b7e4c667717c5594f65779" name="a468e960fe9b7e4c667717c5594f65779"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a468e960fe9b7e4c667717c5594f65779">&#9670;&#160;</a></span>ofertaGlobal_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;<a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>, int&gt; SistemaCompostoBody::ofertaGlobal_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00509">509</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00461">comIdGlobal()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00236">consultarOfertas()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00199">publicarOferta()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>.</p>
+
+</div>
+</div>
+<a id="a7d17b6a57c84342d54fdde973c1715f5" name="a7d17b6a57c84342d54fdde973c1715f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d17b6a57c84342d54fdde973c1715f5">&#9670;&#160;</a></span>ofertaLocal_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>&gt; SistemaCompostoBody::ofertaLocal_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00508">508</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00461">comIdGlobal()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00236">consultarOfertas()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00258">detalhesOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00199">publicarOferta()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00270">reservar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00355">saldoOferta()</a>.</p>
+
+</div>
+</div>
+<a id="a8a7c4ebb7b18a99cc54cd99bd99fd47f" name="a8a7c4ebb7b18a99cc54cd99bd99fd47f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a7c4ebb7b18a99cc54cd99bd99fd47f">&#9670;&#160;</a></span>proximoIdFilho_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int SistemaCompostoBody::proximoIdFilho_ = 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00504">504</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00068">adicionar()</a>.</p>
+
+</div>
+</div>
+<a id="a4d5328fe4aaaef64380cd33b7402ad37" name="a4d5328fe4aaaef64380cd33b7402ad37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d5328fe4aaaef64380cd33b7402ad37">&#9670;&#160;</a></span>proximoIdOferta_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int SistemaCompostoBody::proximoIdOferta_ = 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00510">510</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00461">comIdGlobal()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00236">consultarOfertas()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00199">publicarOferta()</a>.</p>
+
+</div>
+</div>
+<a id="a3245b44f45b42446b4baf3c83e045631" name="a3245b44f45b42446b4baf3c83e045631"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3245b44f45b42446b4baf3c83e045631">&#9670;&#160;</a></span>proximoIdReserva_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int SistemaCompostoBody::proximoIdReserva_ = 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00513">513</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00270">reservar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+</div>
+</div>
+<a id="ad9d8df09253e4bbdfb07137ee669731f" name="ad9d8df09253e4bbdfb07137ee669731f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9d8df09253e4bbdfb07137ee669731f">&#9670;&#160;</a></span>reservaGlobal_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;<a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>, int&gt; SistemaCompostoBody::reservaGlobal_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00512">512</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00270">reservar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+</div>
+</div>
+<a id="add4e2724041170db944207e09abd9710" name="add4e2724041170db944207e09abd9710"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add4e2724041170db944207e09abd9710">&#9670;&#160;</a></span>reservaLocal_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;int, <a class="el" href="#ace8c1e1d3b82646313ede76653a35725">Chave</a>&gt; SistemaCompostoBody::reservaLocal_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00511">511</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00292">cancelarReserva()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00326">confirmarRetirada()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00270">reservar()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00475">unirReservas()</a>.</p>
+
+</div>
+</div>
+<a id="a21222e3f83881d260cb3df88ebe73fa1" name="a21222e3f83881d260cb3df88ebe73fa1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21222e3f83881d260cb3df88ebe73fa1">&#9670;&#160;</a></span>sessoes_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;int, std::map&lt;int, <a class="el" href="class_sessao.html">Sessao</a>&gt; &gt; SistemaCompostoBody::sessoes_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Codigo da sessao do composto -&gt; (ID do filho -&gt; sessao no filho). </p>
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00506">506</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00151">entrar()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00104">remover()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00178">sair()</a>, <a class="el" href="sistema__composto_8cpp_source.html#l00393">sessoesDe()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00032">~SistemaCompostoBody()</a>.</p>
+
+</div>
+</div>
+<a id="a414a06ed42f569d5645bb7ade0eba567" name="a414a06ed42f569d5645bb7ade0eba567"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a414a06ed42f569d5645bb7ade0eba567">&#9670;&#160;</a></span>temPai_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt;bool&gt; SistemaCompostoBody::temPai_ {false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definição na linha <a class="el" href="sistema__composto_8cpp_source.html#l00499">499</a> do arquivo <a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="sistema__composto_8cpp_source.html#l00053">desvincularPai()</a> e <a class="el" href="sistema__composto_8cpp_source.html#l00051">vincularPai()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa classe foi gerada a partir do seguinte arquivo:<ul>
+<li>src/nucleo/<a class="el" href="sistema__composto_8cpp_source.html">sistema_composto.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_sistema_composto_body.html">SistemaCompostoBody</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

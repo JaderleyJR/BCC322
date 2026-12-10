@@ -1,0 +1,320 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Referência do Arquivo test/unit/unit_Body.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___body_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo unit_Body.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Testes unitarios da classe <a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a> do template Handle/Body.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;assert.h&gt;</code><br />
+<code>#include &lt;type_traits&gt;</code><br />
+<code>#include &quot;<a class="el" href="unit___body_8h_source.html">unit_Body.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="apoio__handle__body_8h_source.html">apoio_handle_body.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="handle_body_8h_source.html">../../src/dominio/handleBody.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para unit_Body.cpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___body_8cpp__incl.svg" width="571" height="294"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="unit___body_8cpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:abb8b68ae3a65b62c0980d9ec8f55d073" id="r_abb8b68ae3a65b62c0980d9ec8f55d073"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abb8b68ae3a65b62c0980d9ec8f55d073">unit_Body_constructor</a> (void)</td></tr>
+<tr class="memdesc:abb8b68ae3a65b62c0980d9ec8f55d073"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body()</a>: comeca sem referencias e nao pode ser copiado.  <br /></td></tr>
+<tr class="memitem:a4682a78cbf9d89eb1f42372bee7429ba" id="r_a4682a78cbf9d89eb1f42372bee7429ba"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4682a78cbf9d89eb1f42372bee7429ba">unit_Body_attach</a> (void)</td></tr>
+<tr class="memdesc:a4682a78cbf9d89eb1f42372bee7429ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_body.html#a5d53322c76a6952d096cb7564ac86db1" title="Increases the number of references to this object.">Body::attach()</a>.  <br /></td></tr>
+<tr class="memitem:a89a14c5f16564cca41622b6a9bdc8794" id="r_a89a14c5f16564cca41622b6a9bdc8794"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a89a14c5f16564cca41622b6a9bdc8794">unit_Body_detach</a> (void)</td></tr>
+<tr class="memdesc:a89a14c5f16564cca41622b6a9bdc8794"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_body.html#ad481d0c8368db318795c9a0a8fdd3717">Body::detach()</a>: destroi o body ao chegar a zero referencias.  <br /></td></tr>
+<tr class="memitem:a22c42b917c4b16949d11027e5abe2a45" id="r_a22c42b917c4b16949d11027e5abe2a45"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a22c42b917c4b16949d11027e5abe2a45">unit_Body_refCount</a> (void)</td></tr>
+<tr class="memdesc:a22c42b917c4b16949d11027e5abe2a45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa <a class="el" href="class_body.html#a59ae961812625b8636071ba61b1a75fc" title="Returns the number of references to this object.">Body::refCount()</a>.  <br /></td></tr>
+<tr class="memitem:aa0157b3d9f376d0a0ef61354db9f3261" id="r_aa0157b3d9f376d0a0ef61354db9f3261"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa0157b3d9f376d0a0ef61354db9f3261">unit_Body_destructor</a> (void)</td></tr>
+<tr class="memdesc:aa0157b3d9f376d0a0ef61354db9f3261"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testa ~Body(): destrutor virtual chama o destrutor da classe derivada.  <br /></td></tr>
+<tr class="memitem:adcf107cfe582c45a2a500b3485e7608c" id="r_adcf107cfe582c45a2a500b3485e7608c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adcf107cfe582c45a2a500b3485e7608c">run_unit_test_Body</a> (void)</td></tr>
+<tr class="memdesc:adcf107cfe582c45a2a500b3485e7608c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa todos os testes unitarios de <a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a>.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Testes unitarios da classe <a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a> do template Handle/Body. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="unit___body_8cpp_source.html">unit_Body.cpp</a>.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Funções</h2>
+<a id="adcf107cfe582c45a2a500b3485e7608c" name="adcf107cfe582c45a2a500b3485e7608c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcf107cfe582c45a2a500b3485e7608c">&#9670;&#160;</a></span>run_unit_test_Body()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void run_unit_test_Body </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Executa todos os testes unitarios de <a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___body_8cpp_source.html#l00067">67</a> do arquivo <a class="el" href="unit___body_8cpp_source.html">unit_Body.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="unit___body_8cpp_source.html#l00067">run_unit_test_Body()</a>, <a class="el" href="unit___body_8cpp_source.html#l00030">unit_Body_attach()</a>, <a class="el" href="unit___body_8cpp_source.html#l00020">unit_Body_constructor()</a>, <a class="el" href="unit___body_8cpp_source.html#l00059">unit_Body_destructor()</a>, <a class="el" href="unit___body_8cpp_source.html#l00039">unit_Body_detach()</a> e <a class="el" href="unit___body_8cpp_source.html#l00051">unit_Body_refCount()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="test_2unit_2main_8cpp_source.html#l00039">main()</a> e <a class="el" href="unit___body_8cpp_source.html#l00067">run_unit_test_Body()</a>.</p>
+
+</div>
+</div>
+<a id="a4682a78cbf9d89eb1f42372bee7429ba" name="a4682a78cbf9d89eb1f42372bee7429ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4682a78cbf9d89eb1f42372bee7429ba">&#9670;&#160;</a></span>unit_Body_attach()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Body_attach </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_body.html#a5d53322c76a6952d096cb7564ac86db1" title="Increases the number of references to this object.">Body::attach()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___body_8cpp_source.html#l00030">30</a> do arquivo <a class="el" href="unit___body_8cpp_source.html">unit_Body.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="unit___body_8cpp_source.html#l00030">unit_Body_attach()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___body_8cpp_source.html#l00067">run_unit_test_Body()</a> e <a class="el" href="unit___body_8cpp_source.html#l00030">unit_Body_attach()</a>.</p>
+
+</div>
+</div>
+<a id="abb8b68ae3a65b62c0980d9ec8f55d073" name="abb8b68ae3a65b62c0980d9ec8f55d073"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb8b68ae3a65b62c0980d9ec8f55d073">&#9670;&#160;</a></span>unit_Body_constructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Body_constructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body()</a>: comeca sem referencias e nao pode ser copiado. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___body_8cpp_source.html#l00020">20</a> do arquivo <a class="el" href="unit___body_8cpp_source.html">unit_Body.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="apoio__handle__body_8h_source.html#l00027">Contagem::agora()</a>, <a class="el" href="apoio__handle__body_8h_source.html#l00023">Contagem::bodiesCriados</a> e <a class="el" href="unit___body_8cpp_source.html#l00020">unit_Body_constructor()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___body_8cpp_source.html#l00067">run_unit_test_Body()</a> e <a class="el" href="unit___body_8cpp_source.html#l00020">unit_Body_constructor()</a>.</p>
+
+</div>
+</div>
+<a id="aa0157b3d9f376d0a0ef61354db9f3261" name="aa0157b3d9f376d0a0ef61354db9f3261"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0157b3d9f376d0a0ef61354db9f3261">&#9670;&#160;</a></span>unit_Body_destructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Body_destructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa ~Body(): destrutor virtual chama o destrutor da classe derivada. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___body_8cpp_source.html#l00059">59</a> do arquivo <a class="el" href="unit___body_8cpp_source.html">unit_Body.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="unit___body_8cpp_source.html#l00059">unit_Body_destructor()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___body_8cpp_source.html#l00067">run_unit_test_Body()</a> e <a class="el" href="unit___body_8cpp_source.html#l00059">unit_Body_destructor()</a>.</p>
+
+</div>
+</div>
+<a id="a89a14c5f16564cca41622b6a9bdc8794" name="a89a14c5f16564cca41622b6a9bdc8794"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89a14c5f16564cca41622b6a9bdc8794">&#9670;&#160;</a></span>unit_Body_detach()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Body_detach </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_body.html#ad481d0c8368db318795c9a0a8fdd3717">Body::detach()</a>: destroi o body ao chegar a zero referencias. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___body_8cpp_source.html#l00039">39</a> do arquivo <a class="el" href="unit___body_8cpp_source.html">unit_Body.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="apoio__handle__body_8h_source.html#l00027">Contagem::agora()</a>, <a class="el" href="apoio__handle__body_8h_source.html#l00024">Contagem::bodiesDestruidos</a> e <a class="el" href="unit___body_8cpp_source.html#l00039">unit_Body_detach()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___body_8cpp_source.html#l00067">run_unit_test_Body()</a> e <a class="el" href="unit___body_8cpp_source.html#l00039">unit_Body_detach()</a>.</p>
+
+</div>
+</div>
+<a id="a22c42b917c4b16949d11027e5abe2a45" name="a22c42b917c4b16949d11027e5abe2a45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22c42b917c4b16949d11027e5abe2a45">&#9670;&#160;</a></span>unit_Body_refCount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Body_refCount </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Testa <a class="el" href="class_body.html#a59ae961812625b8636071ba61b1a75fc" title="Returns the number of references to this object.">Body::refCount()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="unit___body_8cpp_source.html#l00051">51</a> do arquivo <a class="el" href="unit___body_8cpp_source.html">unit_Body.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="unit___body_8cpp_source.html#l00051">unit_Body_refCount()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="unit___body_8cpp_source.html#l00067">run_unit_test_Body()</a> e <a class="el" href="unit___body_8cpp_source.html#l00051">unit_Body_refCount()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___body_8cpp.html">unit_Body.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

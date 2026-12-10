@@ -1,0 +1,28 @@
+<map id="src/servicos/servicos_api.h" name="src/servicos/servicos_api.h">
+<area shape="rect" id="Node000001" title="Interface publica da camada de servicos: tipos de entrada, interfaces IServico* e FabricaServicos." alt="" coords="367,5,513,48"/>
+<area shape="rect" id="Node000002" href="$exportacao_8h.html" title="Macros de exportacao dos componentes (bibliotecas compartilhadas)." alt="" coords="58,395,166,421"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="365,40,259,62,140,92,88,111,46,133,18,157,11,170,8,183,8,260,15,297,34,331,59,360,85,384,80,385,55,364,30,334,10,299,3,260,3,182,6,168,14,154,43,129,86,107,139,87,257,56,369,37"/>
+<area shape="rect" id="Node000003" href="$sistema__api_8h.html" title="Interface publica da camada de nucleo: ISistemaSaveFood e FabricaSistema." alt="" coords="246,96,402,123"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="408,50,356,89,353,85,412,47"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="320,245,373,272"/>
+<area shape="poly" id="edge15_Node000001_Node000007" title=" " alt="" coords="473,46,514,76,550,114,564,134,571,156,571,178,561,199,549,209,532,218,488,234,389,254,388,249,486,229,530,214,546,205,557,196,566,177,566,157,559,137,546,117,510,80,473,51"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="396,171,465,197"/>
+<area shape="poly" id="edge14_Node000001_Node000009" title=" " alt="" coords="440,46,435,156,430,154,437,50"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="489,171,546,197"/>
+<area shape="poly" id="edge16_Node000001_Node000010" title=" " alt="" coords="451,46,507,157,502,156,449,51"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="243,123,155,143,118,157,95,173,80,194,70,214,65,233,64,252,71,295,84,346,98,381,93,381,79,348,66,296,59,253,60,232,65,212,75,191,91,169,116,152,154,138,247,119"/>
+<area shape="rect" id="Node000004" href="$model_8h.html" title="Classes do dominio, perfis e estados." alt="" coords="105,171,234,197"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="295,125,211,166,209,161,299,121"/>
+<area shape="poly" id="edge12_Node000003_Node000007" title=" " alt="" coords="316,121,300,158,296,177,299,197,309,216,323,234,318,234,304,219,293,198,291,177,295,156,313,125"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="308,171,372,197"/>
+<area shape="poly" id="edge10_Node000003_Node000008" title=" " alt="" coords="328,121,337,156,331,155,326,126"/>
+<area shape="poly" id="edge11_Node000003_Node000009" title=" " alt="" coords="343,121,402,161,397,162,342,126"/>
+<area shape="poly" id="edge13_Node000003_Node000010" title=" " alt="" coords="358,121,477,166,472,167,358,126"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="186,195,218,224,250,261,262,283,268,305,268,327,260,348,244,366,225,380,182,398,181,393,222,375,240,362,255,345,263,326,263,305,257,285,245,264,214,227,186,201"/>
+<area shape="rect" id="Node000005" href="$handle_body_8h.html" title="The classes Handle and Body implements &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;)...." alt="" coords="120,245,219,272"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="170,195,172,230,167,229,168,200"/>
+<area shape="poly" id="edge9_Node000004_Node000007" title=" " alt="" coords="200,195,308,240,303,242,200,201"/>
+<area shape="rect" id="Node000006" href="$contador_handle_body_8h.html" title="Contadores de depuracao do template Handle/Body." alt="" coords="93,320,246,347"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="171,270,172,305,167,303,168,275"/>
+<area shape="poly" id="edge8_Node000006_Node000002" title=" " alt="" coords="162,346,133,384,130,380,157,348"/>
+</map>

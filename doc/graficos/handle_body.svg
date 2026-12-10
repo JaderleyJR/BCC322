@@ -9,7 +9,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 454.2)">
 <title>HandleBody</title>
 <polygon fill="white" stroke="transparent" points="-25.2,25.2 -25.2,-454.2 1172.2,-454.2 1172.2,25.2 -25.2,25.2"/>
-<text text-anchor="middle" x="573.5" y="-410.6" font-family="Arial" font-size="18.00">SaveFood &#45; Handle/Body (Bridge) com o template do professor</text>
+<text text-anchor="middle" x="573.5" y="-410.6" font-family="Arial" font-size="18.00">SaveFood &#45; Handle/Body (Bridge)</text>
 <g id="clust1" class="cluster">
 <title>cluster_tpl</title>
 <path fill="#f8fafc" stroke="#94a3b8" d="M571,-8C571,-8 912,-8 912,-8 918,-8 924,-14 924,-20 924,-20 924,-131 924,-131 924,-137 918,-143 912,-143 912,-143 571,-143 571,-143 565,-143 559,-137 559,-131 559,-131 559,-20 559,-20 559,-14 565,-8 571,-8"/>

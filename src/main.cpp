@@ -18,11 +18,13 @@
  */
 int main() {
     try {
-        std::cout << "=== SaveFood - demonstracao (camadas + Handle/Body) ===\n";
+        std::cout << "=== SaveFood - demonstracao (camadas + Handle/Body + Composite) ===\n";
         {
             std::unique_ptr<ISistemaSaveFood> sistema = FabricaSistema::criarSistema();
             executarDemonstracao(*sistema, std::cout);
-        }   // o sistema e destruido aqui: todos os bodies devem ser liberados
+        }
+        std::cout << "\n=== Composite: sistemas feitos de sistemas ===\n";
+        executarDemonstracaoRede(std::cout);   // o sistema e destruido aqui: todos os bodies devem ser liberados
         // Relatorio do idioma Handle/Body, como no main.cpp do professor.
         std::cout << "Created handles: " << ContadorHandleBody::numHandleCreated() << '\n'
                   << "Deleted handles: " << ContadorHandleBody::numHandleDeleted() << '\n'

@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Código-Fonte de src/apresentacao/flow.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('flow_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">flow.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="flow_8h.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#ifndef SAVEFOOD_FLOW_H</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#define SAVEFOOD_FLOW_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="servicos__api_8h.html">../servicos/servicos_api.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;iosfwd&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// Executa uma demonstracao completa do MVP com dados ficticios.</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keywordtype">void</span> <a class="code hl_function" href="flow_8cpp.html#acb5bcf882c605f5795964d9086aeb0a7">executarDemonstracao</a>(<a class="code hl_class" href="class_i_sistema_save_food.html">ISistemaSaveFood</a>&amp; sistema, std::ostream&amp; saida);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keywordtype">void</span> <a class="code hl_function" href="flow_8cpp.html#a9031fdf5c910345d23d7c15e3aecf6ec">descreverArvore</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_i_sistema_save_food.html">ISistemaSaveFood</a>&amp; sistema, std::ostream&amp; saida, <span class="keywordtype">int</span> nivel = 0);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keywordtype">void</span> <a class="code hl_function" href="flow_8cpp.html#a54aa2d26b36bf78e845ea3c54513281a">executarDemonstracaoRede</a>(std::ostream&amp; saida);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclass_i_sistema_save_food_html"><div class="ttname"><a href="class_i_sistema_save_food.html">ISistemaSaveFood</a></div><div class="ttdoc">Contrato das operacoes centrais do SaveFood (camada de nucleo).</div><div class="ttdef"><b>Definição</b> <a href="sistema__api_8h_source.html#l00020">sistema_api.h:20</a></div></div>
+<div class="ttc" id="aflow_8cpp_html_a54aa2d26b36bf78e845ea3c54513281a"><div class="ttname"><a href="flow_8cpp.html#a54aa2d26b36bf78e845ea3c54513281a">executarDemonstracaoRede</a></div><div class="ttdeci">void executarDemonstracaoRede(std::ostream &amp;saida)</div><div class="ttdoc">Demonstra o padrao Composite: monta a arvore rede -&gt; cidades -&gt; sistemas locais e executa o fluxo com...</div><div class="ttdef"><b>Definição</b> <a href="flow_8cpp_source.html#l00089">flow.cpp:89</a></div></div>
+<div class="ttc" id="aflow_8cpp_html_a9031fdf5c910345d23d7c15e3aecf6ec"><div class="ttname"><a href="flow_8cpp.html#a9031fdf5c910345d23d7c15e3aecf6ec">descreverArvore</a></div><div class="ttdeci">void descreverArvore(const ISistemaSaveFood &amp;sistema, std::ostream &amp;saida, int nivel)</div><div class="ttdoc">Escreve a arvore de sistemas, recursivamente, um nivel por recuo.</div><div class="ttdef"><b>Definição</b> <a href="flow_8cpp_source.html#l00073">flow.cpp:73</a></div></div>
+<div class="ttc" id="aflow_8cpp_html_acb5bcf882c605f5795964d9086aeb0a7"><div class="ttname"><a href="flow_8cpp.html#acb5bcf882c605f5795964d9086aeb0a7">executarDemonstracao</a></div><div class="ttdeci">void executarDemonstracao(ISistemaSaveFood &amp;sistema, std::ostream &amp;saida)</div><div class="ttdoc">Executa o fluxo comercial com contas ficticias; lanca std::runtime_error se uma etapa for recusada.</div><div class="ttdef"><b>Definição</b> <a href="flow_8cpp_source.html#l00012">flow.cpp:12</a></div></div>
+<div class="ttc" id="aservicos__api_8h_html"><div class="ttname"><a href="servicos__api_8h.html">servicos_api.h</a></div><div class="ttdoc">Interface publica da camada de servicos: tipos de entrada, interfaces IServico* e FabricaServicos.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_1fe9316e71fcd031c1e63ac5860f9f18.html">apresentacao</a></li><li class="navelem"><a href="flow_8h.html">flow.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

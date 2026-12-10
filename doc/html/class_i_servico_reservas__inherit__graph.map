@@ -1,0 +1,5 @@
+<map id="IServicoReservas" name="IServicoReservas">
+<area shape="rect" id="Node000001" title="Contrato de reserva e cancelamento de unidades (SB03 e SB04)." alt="" coords="5,5,149,203"/>
+<area shape="rect" id="Node000002" href="$class_servico_reservas.html" title="Handle do servico IServicoReservas: delega ao body." alt="" coords="7,251,147,469"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,215,80,251,75,250,77,220"/>
+</map>

@@ -11,6 +11,7 @@
 #include "../exportacao.h"
 #include "../dominio/model.h"
 
+#include <cstddef>
 #include <memory>
 #include <string>
 #include <vector>
@@ -55,6 +56,8 @@ public:
     virtual ResumoIndicadores obterResumo(const Sessao& gerente) const = 0;
     /** @brief Retorna o saldo da oferta ou -1 se inexistente ou inacessivel. */
     virtual int saldoOferta(const Sessao& usuario, int idOferta) const = 0;
+    /** @brief Nome do sistema (por exemplo, "Rede Minas", "Ouro Preto"). */
+    virtual std::string nome() const = 0;
 
 protected:
     /** @brief Construtor padrao, acessivel somente as implementacoes. */
@@ -63,6 +66,45 @@ protected:
     ISistemaSaveFood(const ISistemaSaveFood& outro) = default;
     /** @brief Atribuicao por copia, acessivel somente as implementacoes. */
     ISistemaSaveFood& operator=(const ISistemaSaveFood& outro) = default;
+};
+
+/** @brief Sistema composto por outros sistemas (padrao Composite, variante segura).
+ *
+ * E um ISistemaSaveFood como qualquer outro, entao pode ser filho de outro
+ * composto, formando arvores de qualquer profundidade (rede -> cidade ->
+ * restaurantes). As operacoes de arvore existem somente aqui, e nao em
+ * ISistemaSaveFood: um sistema folha nao precisa ter metodos de filhos.
+ *
+ * As consultas agregam o resultado de todos os filhos; as operacoes sobre
+ * uma oferta ou reserva sao encaminhadas ao filho que a possui. Cada
+ * composto traduz IDs e sessoes dos filhos para IDs e sessoes proprios.
+ */
+class SAVEFOOD_NUCLEO_API ISistemaComposto : public ISistemaSaveFood {
+public:
+    /** @brief Destrutor virtual. */
+    ~ISistemaComposto() override;
+    /** @brief Inclui um filho (folha ou composto).
+     * @return false se o filho ja pertence a outro composto, se e o proprio
+     * composto, se ja contem este composto (ciclo) ou se nao e uma
+     * implementacao conhecida do nucleo.
+     */
+    virtual bool adicionar(const ISistemaSaveFood& filho) = 0;
+    /** @brief Retira um filho direto; suas sessoes e IDs traduzidos deixam de valer. */
+    virtual bool remover(const ISistemaSaveFood& filho) = 0;
+    /** @brief Quantidade de filhos diretos. */
+    virtual std::size_t numeroDeFilhos() const = 0;
+    /** @brief Filho direto na posicao informada (ordem de inclusao).
+     * @throws std::out_of_range se a posicao nao existir.
+     */
+    virtual const ISistemaSaveFood& filho(std::size_t posicao) const = 0;
+
+protected:
+    /** @brief Construtor padrao, acessivel somente as implementacoes. */
+    ISistemaComposto() = default;
+    /** @brief Construtor de copia, acessivel somente as implementacoes. */
+    ISistemaComposto(const ISistemaComposto& outro) = default;
+    /** @brief Atribuicao por copia, acessivel somente as implementacoes. */
+    ISistemaComposto& operator=(const ISistemaComposto& outro) = default;
 };
 
 /** @brief Fabrica da camada de nucleo: unico ponto de criacao do sistema.
@@ -80,6 +122,18 @@ public:
      * @return Ponteiro proprietario para a nova instancia.
      */
     static std::unique_ptr<ISistemaSaveFood> criarSistema();
+
+    /** @brief Cria um sistema folha com nome proprio (por exemplo, um bairro).
+     * @param nome Nome exibido na arvore de sistemas.
+     * @param prefixoGerentes Prefixo dos e-mails dos gerentes de demonstracao
+     * (ex.: "centro." gera "centro.gerente@savefood.demo"); os consumidores
+     * de demonstracao sao os mesmos em todos os sistemas.
+     */
+    static std::unique_ptr<ISistemaSaveFood> criarSistema(const std::string& nome,
+                                                          const std::string& prefixoGerentes = "");
+
+    /** @brief Cria um sistema composto vazio (rede, cidade...). */
+    static std::unique_ptr<ISistemaComposto> criarSistemaComposto(const std::string& nome);
 };
 
 #endif

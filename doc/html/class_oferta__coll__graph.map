@@ -1,0 +1,11 @@
+<map id="Oferta" name="Oferta">
+<area shape="rect" id="Node000001" title="Lote comercial com quantidade, peso, preco e janela de retirada (handle)." alt="" coords="34,919,205,1372"/>
+<area shape="rect" id="Node000002" href="$class_handle.html" title=" " alt="" coords="49,757,190,869"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,882,122,919,117,919,119,887"/>
+<area shape="rect" id="Node000003" href="$class_oferta_body.html" title="Body de Oferta: estado e regras de estoque." alt="" coords="34,317,205,685"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="120,683,122,741,117,741,119,688"/>
+<area shape="rect" id="Node000004" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="5,27,92,224"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="70,236,88,317,82,318,70,241"/>
+<area shape="rect" id="Node000005" href="$struct_oferta_body_1_1_estado.html" title="Estado copiavel (o Body em si nao permite copia)." alt="" coords="116,5,264,245"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="167,248,160,301,155,300,168,243"/>
+</map>

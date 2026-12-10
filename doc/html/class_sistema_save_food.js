@@ -1,0 +1,27 @@
+var class_sistema_save_food =
+[
+    [ "SistemaSaveFood", "class_sistema_save_food.html#a26bce92faed1b7ac20d8eef8bd703e51", null ],
+    [ "SistemaSaveFood", "class_sistema_save_food.html#a325a5eca4d56ec31ef20c642434e9612", null ],
+    [ "SistemaSaveFood", "class_sistema_save_food.html#ace615fccda04602dd60b9b7912f574d5", null ],
+    [ "~SistemaSaveFood", "class_sistema_save_food.html#ac1f1d8c77554d1751af500f140223aea", null ],
+    [ "cancelarReserva", "class_sistema_save_food.html#aee504a900fbf1ea296f0d523926f84a5", null ],
+    [ "confirmarRetirada", "class_sistema_save_food.html#a8b926bbff3fcf7a35ee19dc4dbe1fb52", null ],
+    [ "consultarOfertas", "class_sistema_save_food.html#ae588b9a91bf9141f632973734abf7b18", null ],
+    [ "corpo", "class_sistema_save_food.html#aac73355067cedc58ea66c929f39a1b0f", null ],
+    [ "desvincularPai", "class_sistema_save_food.html#a917c232c32c82d3ae1c7144504ae3b39", null ],
+    [ "detalhesOferta", "class_sistema_save_food.html#a6cd830f2ce128c8b2cd122ec7daeca38", null ],
+    [ "entrar", "class_sistema_save_food.html#a764e0ef4890402c39e795adaeb1bb052", null ],
+    [ "listarReservas", "class_sistema_save_food.html#a81620bdfa5cad325c900e62764dde8c1", null ],
+    [ "minhasReservas", "class_sistema_save_food.html#a48365c371ed4a91d04570784614c3c0b", null ],
+    [ "nome", "class_sistema_save_food.html#a17d1bac9a5fdecfcfae96e4c9adc93e3", null ],
+    [ "obterResumo", "class_sistema_save_food.html#ab48293e15906be60f6168ba23d48e5b4", null ],
+    [ "operator=", "class_sistema_save_food.html#a62fbbfba13430eaef12aba1d97d8d111", null ],
+    [ "permitir", "class_sistema_save_food.html#ac355ea163b63969d72b92b384bc32a8d", null ],
+    [ "publicarOferta", "class_sistema_save_food.html#a6a87d4a75f0e2c55280f644e30a2368f", null ],
+    [ "reservar", "class_sistema_save_food.html#a9d037641d97ae34993cee98da2758740", null ],
+    [ "sair", "class_sistema_save_food.html#a863c26ef5d86679fad5b93e1475bc659", null ],
+    [ "saldoOferta", "class_sistema_save_food.html#aa4ae865be31f18c9830eaf4b47173e41", null ],
+    [ "temPai", "class_sistema_save_food.html#a744fa35a55885fab04051babf721e1a4", null ],
+    [ "vincularPai", "class_sistema_save_food.html#a34b07ba7346f97ed6725c09d40c3651a", null ],
+    [ "SistemaCompostoBody", "class_sistema_save_food.html#a9141de6e6bf1f50eed5054cb6347d387", null ]
+];

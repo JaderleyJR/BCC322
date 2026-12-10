@@ -78,15 +78,17 @@ public:
 };
 
 class SistemaSaveFoodBody;
+class SistemaCompostoBody;
 
 /** @brief Identificacao temporaria de um usuario autenticado (handle).
  *
- * Somente o nucleo cria sessoes validas. Como todas as copias de uma
+ * Somente o nucleo (sistemas folha e compostos) cria sessoes validas. Como todas as copias de uma
  * sessao compartilham o mesmo body, encerrar a sessao a desativa em
  * todas as copias.
  */
 class SAVEFOOD_DOMINIO_API Sessao : public Handle<SessaoBody> {
     friend class SistemaSaveFoodBody;
+    friend class SistemaCompostoBody;
     /** @brief Cria uma sessao ativa (uso exclusivo do nucleo). */
     Sessao(int codigo, int idUsuario);
     /** @brief Codigo da sessao (uso exclusivo do nucleo). */

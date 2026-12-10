@@ -1,0 +1,13 @@
+<map id="Gráfico de Hierarquia de Classes" name="Gráfico de Hierarquia de Classes">
+<area shape="rect" id="Node000000" href="$class_handle.html" title=" " alt="" coords="277,5,501,32"/>
+<area shape="rect" id="Node000001" href="$class_sistema_composto.html" title="Handle do sistema composto (papel &quot;Composite&quot; do padrao)." alt="" coords="549,56,678,83"/>
+<area shape="poly" id="edge30_Node000000_Node000001" title=" " alt="" coords="466,33,554,55,549,56,466,39"/>
+<area shape="rect" id="Node000005" href="$class_handle.html" title=" " alt="" coords="5,56,229,83"/>
+<area shape="rect" id="Node000004" href="$class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood." alt="" coords="325,56,453,83"/>
+<area shape="poly" id="edge31_Node000005_Node000004" title=" " alt="" coords="244,67,327,69,322,70,245,72"/>
+<area shape="rect" id="Node000003" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="51,107,183,133"/>
+<area shape="poly" id="edge34_Node000003_Node000004" title=" " alt="" coords="198,102,322,82,327,81,199,108"/>
+<area shape="rect" id="Node000002" href="$class_i_sistema_composto.html" title="Sistema composto por outros sistemas (padrao Composite, variante segura)." alt="" coords="322,107,456,133"/>
+<area shape="poly" id="edge32_Node000003_Node000002" title=" " alt="" coords="199,117,324,120,319,120,199,123"/>
+<area shape="poly" id="edge33_Node000002_Node000001" title=" " alt="" coords="466,100,549,84,554,83,467,105"/>
+</map>

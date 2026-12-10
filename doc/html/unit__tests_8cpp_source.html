@@ -1,0 +1,218 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Código-Fonte de test/unit/unit_tests.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit__tests_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_tests.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit__tests_8cpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;assert.h&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;sstream&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="unit__tests_8h.html">unit_tests.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="flow_8h.html">../../src/apresentacao/flow.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;<a class="code" href="system_8h.html">../../src/nucleo/system.h</a>&quot;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="sistema__composto_8h.html">../../src/nucleo/sistema_composto.h</a>&quot;</span>  <span class="comment">// teste de caixa-branca: usa a classe concreta</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keywordtype">bool</span> contem(<span class="keyword">const</span> std::string&amp; texto, <span class="keyword">const</span> std::string&amp; trecho) {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordflow">return</span> texto.find(trecho) != std::string::npos;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>}</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="}">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="unit__tests_8cpp.html#ac3c79ffe4f74ed24495bc7e13a76baba">   24</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#ac3c79ffe4f74ed24495bc7e13a76baba">unit_executarDemonstracao</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> sistema;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    std::ostringstream saida;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <a class="code hl_function" href="flow_8cpp.html#acb5bcf882c605f5795964d9086aeb0a7">executarDemonstracao</a>(sistema, saida);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keyword">const</span> std::string texto = saida.str();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    assert(contem(texto, <span class="stringliteral">&quot;Oferta publicada: codigo 1&quot;</span>));</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    assert(contem(texto, <span class="stringliteral">&quot;Catalogo: Marmita do dia - 5 unidades&quot;</span>));</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    assert(contem(texto, <span class="stringliteral">&quot;Reserva criada: codigo 1&quot;</span>));</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    assert(contem(texto, <span class="stringliteral">&quot;Alimentos aproveitados: 1.00 kg&quot;</span>));</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    assert(contem(texto, <span class="stringliteral">&quot;Receita bruta recuperada: R$ 24.00&quot;</span>));</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="comment">// A demonstracao encerra as sessoes; uma segunda execucao no mesmo</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="comment">// sistema funciona e os indicadores acumulam as duas retiradas.</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    std::ostringstream segunda;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_function" href="flow_8cpp.html#acb5bcf882c605f5795964d9086aeb0a7">executarDemonstracao</a>(sistema, segunda);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    assert(contem(segunda.str(), <span class="stringliteral">&quot;Oferta publicada: codigo 2&quot;</span>));</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    assert(contem(segunda.str(), <span class="stringliteral">&quot;Alimentos aproveitados: 2.00 kg&quot;</span>));</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    assert(contem(segunda.str(), <span class="stringliteral">&quot;Receita bruta recuperada: R$ 48.00&quot;</span>));</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>}</div>
+</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="foldopen" id="foldopen00044" data-start="{" data-end="}">
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="unit__tests_8cpp.html#a0fcc033b4533b62e30f2206572b3e5f1">   44</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a0fcc033b4533b62e30f2206572b3e5f1">unit_descreverArvore</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_class" href="class_sistema_composto.html">SistemaComposto</a> rede(<span class="stringliteral">&quot;Rede Minas&quot;</span>), ouroPreto(<span class="stringliteral">&quot;Ouro Preto&quot;</span>);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <a class="code hl_class" href="class_sistema_save_food.html">SistemaSaveFood</a> centro(<span class="stringliteral">&quot;Ouro Preto - Centro&quot;</span>), mariana(<span class="stringliteral">&quot;Mariana - Centro&quot;</span>);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    assert(ouroPreto.<a class="code hl_function" href="class_sistema_composto.html#aaab894b55048d1268cfb24da8a05c050">adicionar</a>(centro));</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    assert(rede.adicionar(ouroPreto) &amp;&amp; rede.adicionar(mariana));</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    std::ostringstream saida;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <a class="code hl_function" href="flow_8cpp.html#a9031fdf5c910345d23d7c15e3aecf6ec">descreverArvore</a>(rede, saida);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    assert(saida.str() ==</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>           <span class="stringliteral">&quot;Rede Minas [composto, 2 filhos]\n&quot;</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>           <span class="stringliteral">&quot;  Ouro Preto [composto, 1 filho]\n&quot;</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>           <span class="stringliteral">&quot;    Ouro Preto - Centro [sistema local]\n&quot;</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>           <span class="stringliteral">&quot;  Mariana - Centro [sistema local]\n&quot;</span>);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    std::ostringstream folha;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_function" href="flow_8cpp.html#a9031fdf5c910345d23d7c15e3aecf6ec">descreverArvore</a>(centro, folha, 2);              <span class="comment">// recuo a partir do nivel informado</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    assert(folha.str() == <span class="stringliteral">&quot;    Ouro Preto - Centro [sistema local]\n&quot;</span>);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>}</div>
+</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="foldopen" id="foldopen00061" data-start="{" data-end="}">
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="unit__tests_8cpp.html#adaa8c914f1354d33f01bcb535e5740cf">   61</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#adaa8c914f1354d33f01bcb535e5740cf">unit_executarDemonstracaoRede</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    std::ostringstream saida;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <a class="code hl_function" href="flow_8cpp.html#a54aa2d26b36bf78e845ea3c54513281a">executarDemonstracaoRede</a>(saida);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keyword">const</span> std::string texto = saida.str();</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    assert(contem(texto, <span class="stringliteral">&quot;Rede Minas [composto, 2 filhos]&quot;</span>));</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    assert(contem(texto, <span class="stringliteral">&quot;      Mariana - Centro [sistema local]&quot;</span>));</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    assert(contem(texto, <span class="stringliteral">&quot;Marmita do Centro - 5 unidades&quot;</span>));</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    assert(contem(texto, <span class="stringliteral">&quot;Pao de queijo de Mariana - 10 unidades&quot;</span>));</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    assert(contem(texto, <span class="stringliteral">&quot;encaminhada a Mariana&quot;</span>));</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    assert(contem(texto, <span class="stringliteral">&quot;Indicadores de Mariana vistos pela rede: 0.40 kg, R$ 12.00&quot;</span>));</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>}</div>
+</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="foldopen" id="foldopen00073" data-start="{" data-end="}">
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="unit__tests_8cpp.html#a5cbd9a74b7ac13b1d8d9c2e262a52939">   73</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a5cbd9a74b7ac13b1d8d9c2e262a52939">run_unit_test_globals</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <a class="code hl_function" href="unit__tests_8cpp.html#ac3c79ffe4f74ed24495bc7e13a76baba">unit_executarDemonstracao</a>();</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <a class="code hl_function" href="unit__tests_8cpp.html#a0fcc033b4533b62e30f2206572b3e5f1">unit_descreverArvore</a>();</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <a class="code hl_function" href="unit__tests_8cpp.html#adaa8c914f1354d33f01bcb535e5740cf">unit_executarDemonstracaoRede</a>();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>}</div>
+</div>
+<div class="ttc" id="aclass_sistema_composto_html"><div class="ttname"><a href="class_sistema_composto.html">SistemaComposto</a></div><div class="ttdoc">Handle do sistema composto (papel &quot;Composite&quot; do padrao).</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8h_source.html#l00032">sistema_composto.h:33</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_aaab894b55048d1268cfb24da8a05c050"><div class="ttname"><a href="class_sistema_composto.html#aaab894b55048d1268cfb24da8a05c050">SistemaComposto::adicionar</a></div><div class="ttdeci">bool adicionar(const ISistemaSaveFood &amp;filho) override</div><div class="ttdoc">Inclui um filho; recusa ciclos, o proprio composto e sistemas que ja tem pai.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00530">sistema_composto.cpp:530</a></div></div>
+<div class="ttc" id="aclass_sistema_save_food_html"><div class="ttname"><a href="class_sistema_save_food.html">SistemaSaveFood</a></div><div class="ttdoc">Handle da implementacao em memoria de ISistemaSaveFood.</div><div class="ttdef"><b>Definição</b> <a href="system_8h_source.html#l00022">system.h:23</a></div></div>
+<div class="ttc" id="aflow_8cpp_html_a54aa2d26b36bf78e845ea3c54513281a"><div class="ttname"><a href="flow_8cpp.html#a54aa2d26b36bf78e845ea3c54513281a">executarDemonstracaoRede</a></div><div class="ttdeci">void executarDemonstracaoRede(std::ostream &amp;saida)</div><div class="ttdoc">Demonstra o padrao Composite: monta a arvore rede -&gt; cidades -&gt; sistemas locais e executa o fluxo com...</div><div class="ttdef"><b>Definição</b> <a href="flow_8cpp_source.html#l00089">flow.cpp:89</a></div></div>
+<div class="ttc" id="aflow_8cpp_html_a9031fdf5c910345d23d7c15e3aecf6ec"><div class="ttname"><a href="flow_8cpp.html#a9031fdf5c910345d23d7c15e3aecf6ec">descreverArvore</a></div><div class="ttdeci">void descreverArvore(const ISistemaSaveFood &amp;sistema, std::ostream &amp;saida, int nivel)</div><div class="ttdoc">Escreve a arvore de sistemas, recursivamente, um nivel por recuo.</div><div class="ttdef"><b>Definição</b> <a href="flow_8cpp_source.html#l00073">flow.cpp:73</a></div></div>
+<div class="ttc" id="aflow_8cpp_html_acb5bcf882c605f5795964d9086aeb0a7"><div class="ttname"><a href="flow_8cpp.html#acb5bcf882c605f5795964d9086aeb0a7">executarDemonstracao</a></div><div class="ttdeci">void executarDemonstracao(ISistemaSaveFood &amp;sistema, std::ostream &amp;saida)</div><div class="ttdoc">Executa o fluxo comercial com contas ficticias; lanca std::runtime_error se uma etapa for recusada.</div><div class="ttdef"><b>Definição</b> <a href="flow_8cpp_source.html#l00012">flow.cpp:12</a></div></div>
+<div class="ttc" id="aflow_8h_html"><div class="ttname"><a href="flow_8h.html">flow.h</a></div><div class="ttdoc">Declaracao do fluxo demonstrativo (camada de apresentacao).</div></div>
+<div class="ttc" id="asistema__composto_8h_html"><div class="ttname"><a href="sistema__composto_8h.html">sistema_composto.h</a></div><div class="ttdoc">Sistema composto por outros sistemas (padrao Composite), no idioma Handle/Body.</div></div>
+<div class="ttc" id="asystem_8h_html"><div class="ttname"><a href="system_8h.html">system.h</a></div><div class="ttdoc">Implementacao concreta do nucleo no idioma Handle/Body.</div></div>
+<div class="ttc" id="aunit__tests_8cpp_html_a0fcc033b4533b62e30f2206572b3e5f1"><div class="ttname"><a href="unit__tests_8cpp.html#a0fcc033b4533b62e30f2206572b3e5f1">unit_descreverArvore</a></div><div class="ttdeci">void unit_descreverArvore(void)</div><div class="ttdoc">Testa a funcao global descreverArvore() (src/apresentacao/flow.h).</div><div class="ttdef"><b>Definição</b> <a href="#l00044">unit_tests.cpp:44</a></div></div>
+<div class="ttc" id="aunit__tests_8cpp_html_a5cbd9a74b7ac13b1d8d9c2e262a52939"><div class="ttname"><a href="unit__tests_8cpp.html#a5cbd9a74b7ac13b1d8d9c2e262a52939">run_unit_test_globals</a></div><div class="ttdeci">void run_unit_test_globals(void)</div><div class="ttdoc">Executa todos os testes unitarios das funcoes globais.</div><div class="ttdef"><b>Definição</b> <a href="#l00073">unit_tests.cpp:73</a></div></div>
+<div class="ttc" id="aunit__tests_8cpp_html_ac3c79ffe4f74ed24495bc7e13a76baba"><div class="ttname"><a href="unit__tests_8cpp.html#ac3c79ffe4f74ed24495bc7e13a76baba">unit_executarDemonstracao</a></div><div class="ttdeci">void unit_executarDemonstracao(void)</div><div class="ttdoc">Testa a funcao global executarDemonstracao() (src/flow.h).</div><div class="ttdef"><b>Definição</b> <a href="#l00024">unit_tests.cpp:24</a></div></div>
+<div class="ttc" id="aunit__tests_8cpp_html_adaa8c914f1354d33f01bcb535e5740cf"><div class="ttname"><a href="unit__tests_8cpp.html#adaa8c914f1354d33f01bcb535e5740cf">unit_executarDemonstracaoRede</a></div><div class="ttdeci">void unit_executarDemonstracaoRede(void)</div><div class="ttdoc">Testa a funcao global executarDemonstracaoRede() (src/apresentacao/flow.h).</div><div class="ttdef"><b>Definição</b> <a href="#l00061">unit_tests.cpp:61</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html"><div class="ttname"><a href="unit__tests_8h.html">unit_tests.h</a></div><div class="ttdoc">Assinaturas dos testes unitarios das funcoes de escopo global.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit__tests_8cpp.html">unit_tests.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,6 +1,6 @@
 digraph HandleBody {
   graph [rankdir=TB, bgcolor="white", pad=.35, nodesep=.45, ranksep=.6, fontname="Arial", fontsize=18,
-         label="SaveFood - Handle/Body (Bridge) com o template do professor", labelloc=t];
+         label="SaveFood - Handle/Body (Bridge)", labelloc=t];
   node [shape=record, style=filled, fontname="Arial", fontsize=10, color="#475569"];
   edge [color="#475569", arrowsize=.7, fontname="Arial", fontsize=9];
 

@@ -1,0 +1,18 @@
+<map id="src/dominio/model.cpp" name="src/dominio/model.cpp">
+<area shape="rect" id="Node000001" title="Implementacao das classes do dominio no idioma Handle/Body." alt="" coords="114,5,266,32"/>
+<area shape="rect" id="Node000002" href="$model_8h.html" title="Classes do dominio, perfis e estados." alt="" coords="70,80,137,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,35,132,72,128,68,177,30"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="162,80,219,107"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="191,30,193,65,188,64,189,35"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="244,80,321,107"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="206,30,257,70,252,71,206,35"/>
+<area shape="rect" id="Node000003" href="$exportacao_8h.html" title="Macros de exportacao dos componentes (bibliotecas compartilhadas)." alt="" coords="5,304,114,331"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="84,110,64,130,44,156,32,182,26,204,26,227,31,255,46,290,40,291,26,257,21,227,21,203,27,180,40,153,60,126,87,105"/>
+<area shape="rect" id="Node000004" href="$handle_body_8h.html" title="The classes Handle and Body implements &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;)...." alt="" coords="54,155,153,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="104,105,106,140,101,139,103,110"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="177,155,230,181"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="121,105,176,144,171,146,121,110"/>
+<area shape="rect" id="Node000005" href="$contador_handle_body_8h.html" title="Contadores de depuracao do template Handle/Body." alt="" coords="41,229,193,256"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="107,179,114,214,109,214,105,184"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="109,255,81,294,77,290,104,258"/>
+</map>

@@ -38,6 +38,8 @@ void unit_SistemaSaveFood_confirmarRetirada(void);
 void unit_SistemaSaveFood_obterResumo(void);
 /** @brief Testa SistemaSaveFood::saldoOferta(). */
 void unit_SistemaSaveFood_saldoOferta(void);
+/** @brief Testa SistemaSaveFood::nome(). */
+void unit_SistemaSaveFood_nome(void);
 /** @brief Executa todos os testes unitarios de SistemaSaveFood. */
 void run_unit_test_SistemaSaveFood(void);
 

@@ -1,0 +1,22 @@
+<map id="test/unit/unit_Restaurante.cpp" name="test/unit/unit_Restaurante.cpp">
+<area shape="rect" id="Node000001" title="Testes unitarios da classe Restaurante." alt="" coords="70,5,266,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="47,155,116,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,35,44,53,27,66,13,81,9,98,15,114,29,130,48,145,43,147,26,134,11,117,3,98,8,79,24,62,42,48,85,30"/>
+<area shape="rect" id="Node000003" href="$unit___restaurante_8h.html" title="Assinaturas dos testes unitarios da classe Restaurante." alt="" coords="22,80,154,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="153,35,115,71,111,68,156,30"/>
+<area shape="rect" id="Node000004" href="$apoio__handle__body_8h.html" title="Verificacoes reutilizaveis do uso do template Handle/Body." alt="" coords="178,80,321,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="182,30,227,69,222,70,182,35"/>
+<area shape="rect" id="Node000007" href="$model_8h.html" title="Classes do dominio, perfis e estados." alt="" coords="344,80,507,107"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="213,30,368,74,364,77,213,35"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="219,109,126,150,123,146,222,105"/>
+<area shape="rect" id="Node000005" href="$contador_handle_body_8h.html" title="Contadores de depuracao do template Handle/Body." alt="" coords="221,229,387,272"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="254,105,279,180,292,215,287,214,274,182,252,109"/>
+<area shape="rect" id="Node000006" href="$exportacao_8h.html" title="Macros de exportacao dos componentes (bibliotecas compartilhadas)." alt="" coords="310,320,418,347"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="321,270,348,308,343,307,318,275"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="427,105,422,179,414,226,401,273,383,309,380,305,396,271,409,225,417,178,423,109"/>
+<area shape="rect" id="Node000008" href="$handle_body_8h.html" title="The classes Handle and Body implements &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;)...." alt="" coords="288,155,387,181"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="412,106,366,147,363,143,408,109"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="461,155,515,181"/>
+<area shape="poly" id="edge11_Node000007_Node000009" title=" " alt="" coords="437,105,470,143,465,143,436,110"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="334,180,320,217,316,214,330,184"/>
+</map>

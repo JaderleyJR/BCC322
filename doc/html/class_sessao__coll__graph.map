@@ -1,0 +1,9 @@
+<map id="Sessao" name="Sessao">
+<area shape="rect" id="Node000001" title="Identificacao temporaria de um usuario autenticado (handle)." alt="" coords="31,683,130,944"/>
+<area shape="rect" id="Node000002" href="$class_handle.html" title=" " alt="" coords="5,521,155,633"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,645,83,683,78,683,80,651"/>
+<area shape="rect" id="Node000003" href="$class_sessao_body.html" title="Body de Sessao: estado e implementacao." alt="" coords="37,252,124,449"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,446,83,505,78,504,80,452"/>
+<area shape="rect" id="Node000004" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="37,5,124,203"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="80,215,83,252,78,252,80,220"/>
+</map>

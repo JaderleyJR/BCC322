@@ -1,0 +1,5 @@
+<map id="ISistemaComposto" name="ISistemaComposto">
+<area shape="rect" id="Node000001" title="Sistema composto por outros sistemas (padrao Composite, variante segura)." alt="" coords="5,485,157,704"/>
+<area shape="rect" id="Node000002" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="6,5,157,437"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,450,84,486,79,485,81,455"/>
+</map>

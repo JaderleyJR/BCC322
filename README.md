@@ -5,6 +5,9 @@ O codigo implementa o fluxo comercial minimo definido no backlog: acesso,
 publicacao, consulta, reserva, cancelamento, confirmacao presencial e
 indicadores basicos (SB01 a SB06 do Projeto da API).
 
+**Composite.** Sistemas podem ser feitos de sistemas (rede -> cidades ->
+sistemas locais); veja a secao "Padrao Composite".
+
 **Handle/Body (Bridge).** Todas as classes concretas aplicam o template
 Handle/Body do professor; veja a secao "Idioma Handle/Body".
 
@@ -51,6 +54,74 @@ Regras seguidas:
 - As classes concretas continuam exportadas apenas para os **testes unitarios
   de caixa-branca**. Os **testes funcionais sao de caixa-preta**: usam somente
   fabricas e interfaces, como a apresentacao.
+
+## Padrao Composite: sistemas feitos de sistemas
+
+![Composite](doc/graficos/composite.svg)
+
+Um sistema do SaveFood pode ser formado por outros sistemas, que por sua
+vez sao formados por outros, em qualquer profundidade. A arvore adotada e
+**rede -> cidades -> sistemas locais de restaurantes**:
+
+```text
+Rede Minas [composto, 2 filhos]
+  Ouro Preto [composto, 2 filhos]
+    Ouro Preto - Centro [sistema local]
+    Ouro Preto - Bauxita [sistema local]
+  Mariana [composto, 1 filho]
+    Mariana - Centro [sistema local]
+```
+
+| Papel no padrao | Classe |
+| --- | --- |
+| Componente | `ISistemaSaveFood` (interface comum a folhas e compostos) |
+| Folha | `SistemaSaveFood` (guarda restaurantes, ofertas e reservas de verdade) |
+| Composto | `SistemaComposto`, que implementa `ISistemaComposto` e guarda filhos `ISistemaSaveFood` |
+
+**Variante segura.** `adicionar`, `remover`, `numeroDeFilhos` e `filho`
+existem somente em `ISistemaComposto`, e nao em `ISistemaSaveFood`: uma
+folha nao precisa ter metodos de filhos que nao fariam sentido para ela. O
+custo e que, para percorrer a arvore, o cliente pergunta se o componente e
+composto (`dynamic_cast`), como faz `descreverArvore()`.
+
+Como o composto tambem e um `ISistemaSaveFood`, a raiz da arvore e usada
+exatamente como um sistema simples: a mesma `FabricaServicos`, os mesmos
+servicos e as mesmas telas funcionam sobre uma folha, uma cidade ou a rede.
+
+- **Consultas agregam** o resultado de todos os filhos: `consultarOfertas`
+  junta os catalogos, `minhasReservas` e `listarReservas` juntam as reservas
+  e `obterResumo` soma os indicadores, recursivamente.
+- **Operacoes sobre um objeto sao encaminhadas** ao filho que o possui:
+  `detalhesOferta`, `reservar`, `cancelarReserva`, `confirmarRetirada` e
+  `saldoOferta`. `publicarOferta` vai para o unico filho em que a sessao e
+  de gerente (se houver mais de um, o destino e ambiguo e a publicacao e
+  recusada: publique no sistema local).
+- **Traducao de IDs por nivel.** Cada sistema local numera as proprias
+  ofertas a partir de 1. O composto atribui IDs proprios e guarda a
+  correspondencia com o par (filho, ID no filho); como cada nivel traduz so
+  o seu pedaco, a traducao funciona em qualquer profundidade (os testes
+  usam uma cadeia de 6 niveis).
+- **Sessoes.** Ao entrar pelo composto, o usuario e autenticado em todos os
+  filhos que o reconhecem, e a sessao devolvida vale para todos eles.
+  Os codigos de sessao sao unicos no processo inteiro, entao uma sessao de
+  um sistema nunca e aceita por engano em outro.
+- **Contas de demonstracao.** Cada sistema local tem os proprios gerentes
+  (`FabricaSistema::criarSistema("Mariana - Centro", "mariana.")` cria
+  `mariana.gerente@savefood.demo`); os consumidores sao clientes da rede e
+  existem em todos os sistemas locais.
+- **Arvore valida.** `adicionar` recusa: o proprio composto, um ciclo (o
+  novo filho ja contem o composto em algum nivel), um sistema que ja tem pai
+  (um sistema contado duas vezes distorceria os totais) e implementacoes
+  desconhecidas. Com Handle/Body isso tambem evita vazamento: um ciclo
+  impediria a contagem de referencias de chegar a zero.
+- **Handle/Body.** `SistemaComposto` segue o mesmo idioma das demais classes
+  (body em `sistema_composto.cpp`). Os filhos sao guardados como handles que
+  compartilham o body do sistema adicionado; destruir a raiz libera a arvore
+  inteira, o que os contadores de handles e bodies confirmam.
+- **Concorrencia.** Cada composto tem seu mutex e chama os filhos com ele
+  travado; as travas sao sempre obtidas de cima para baixo numa arvore sem
+  ciclos, entao nao ha espera circular. A disputa da secao 3.3 e repetida
+  atraves da arvore nos testes.
 
 ## Idioma Handle/Body (Bridge)
 
@@ -137,8 +208,10 @@ SaveFood/
 |   |   |-- services.h / .cpp     #   implementacoes Servico*
 |   |   `-- fabrica_servicos.cpp
 |   |-- nucleo/                   # Camada 2 - componente savefood_nucleo
-|   |   |-- sistema_api.h         #   interface ISistemaSaveFood, FabricaSistema
-|   |   |-- system.h / .cpp       #   implementacao SistemaSaveFood
+|   |   |-- sistema_api.h         #   interfaces ISistemaSaveFood e ISistemaComposto, FabricaSistema
+|   |   |-- system.h / .cpp       #   SistemaSaveFood (folha do Composite)
+|   |   |-- sistema_composto.h / .cpp  # SistemaComposto (composto do Composite)
+|   |   |-- codigo_sessao.h       #   gerador interno de codigos de sessao unicos
 |   |   `-- fabrica_sistema.cpp
 |   `-- dominio/                  # Camada 1 - componente savefood_dominio
 |       |-- handleBody.h          #   template Handle/Body do professor
@@ -159,6 +232,7 @@ SaveFood/
 |   |   |-- unit_Reserva.h / unit_Reserva.cpp
 |   |   |-- unit_ResumoIndicadores.h / unit_ResumoIndicadores.cpp
 |   |   |-- unit_SistemaSaveFood.h / unit_SistemaSaveFood.cpp
+|   |   |-- unit_SistemaComposto.h / unit_SistemaComposto.cpp
 |   |   |-- unit_ServicoAutenticacao.h / unit_ServicoAutenticacao.cpp
 |   |   |-- unit_ServicoAcesso.h / unit_ServicoAcesso.cpp
 |   |   |-- unit_ServicoOfertas.h / unit_ServicoOfertas.cpp
@@ -204,7 +278,7 @@ Convencoes adotadas:
 
 | Arquivo | Testes | Destaques |
 | --- | --- | --- |
-| `unit_tests` | 1 | `executarDemonstracao` e acumulo dos indicadores em duas execucoes |
+| `unit_tests` | 3 | `executarDemonstracao`, `descreverArvore` e `executarDemonstracaoRede` |
 | `unit_Handle` | 4 | template: o exemplo `s3("tiago")`, `s4("antonio")`, `s3 = s4`, `s3 = s3` do professor |
 | `unit_Body` | 5 | template: contagem de referencias e `delete this` em zero |
 | `unit_ContadorHandleBody` | 9 | contadores de depuracao |
@@ -214,14 +288,15 @@ Convencoes adotadas:
 | `unit_Oferta` | 18 | validacao de campos, reserva e restauracao do saldo, `clonar()` |
 | `unit_Reserva` | 16 | estados Pendente, Cancelada e Retirada, `clonar()` |
 | `unit_ResumoIndicadores` | 4 | forma canonica |
-| `unit_SistemaSaveFood` | 17 | SB01 a SB06 e reserva concorrente (secao 3.3) |
+| `unit_SistemaSaveFood` | 18 | SB01 a SB06, reserva concorrente (secao 3.3) e `nome()` |
+| `unit_SistemaComposto` | 22 | arvore de 3 niveis e cadeia de 6, ciclos, pai unico, agregacao, encaminhamento, traducao de IDs e concorrencia pela raiz |
 | `unit_ServicoAutenticacao` | 6 | entrar e sair |
 | `unit_ServicoAcesso` | 5 | perfil e restaurante de vinculo |
 | `unit_ServicoOfertas` | 7 | SB01 e SB02 |
 | `unit_ServicoReservas` | 7 | SB03 e SB04 |
 | `unit_ServicoRetiradas` | 6 | SB05 |
 | `unit_ServicoIndicadores` | 5 | SB06 |
-| `unit_FabricaSistema` | 2 | fabrica nao instanciavel; instancias novas e independentes |
+| `unit_FabricaSistema` | 3 | fabrica nao instanciavel; sistemas novos e independentes; `criarSistemaComposto` |
 | `unit_FabricaServicos` | 7 | cada fabrica entrega a implementacao certa ligada ao sistema e a sessao |
 
 **Verificacao do uso do template.** Em toda classe handle, os testes
@@ -257,6 +332,7 @@ Cada fluxo e implementado em uma funcao separada, declarada em
 | `testeReservarQuantidade` | SB03 | Reserva 2 de 5; saldo 3 e situacao Pendente. | Com saldo 1, reserva de 2 recusada sem novo registro. |
 | `testeCancelarReserva` | SB04 | Reserva propria de 2 cancelada; saldo 3 volta a 5. | Novo cancelamento recusado; saldo continua 5. |
 | `testeConfirmarRetirada` | SB05 | Gerente A confirma 2 unidades, 1 kg e R$ 24; situacao Retirada. | Gerente A nao confirma reserva do restaurante B; dados intactos. |
+| `testeRedeDeSistemas` | Composite | A rede (3 niveis) e usada como um unico sistema: catalogo unido, reserva e retirada encaminhadas, indicadores na raiz. | Ciclo e segundo pai recusados; a cidade so enxerga a propria subarvore. |
 
 ## Compilacao
 
@@ -284,7 +360,8 @@ Com Doxygen e Graphviz instalados e no PATH:
 - Windows: `gerar_documentacao.bat` (gera e abre `doc/html/index.html`)
 
 O `Doxyfile` le `src`, `test` e este README e grava em `doc/html`.
-Os graficos `doc/graficos/handle_body.svg` (idioma Handle/Body),
+Os graficos `doc/graficos/composite.svg` (padrao Composite),
+`doc/graficos/handle_body.svg` (idioma Handle/Body),
 `doc/graficos/camadas.svg` (arquitetura em camadas),
 `doc/graficos/dependencias.svg` (includes entre os arquivos) e
 `doc/graficos/classes.svg` (classes, interfaces e fabricas) foram gerados pelo
@@ -339,5 +416,9 @@ inacessivel e colecoes vazias ou resumo zerado para consultas sem acesso.
 - Doacoes, expiracao e cadastro aberto estao fora do MVP implementado.
 - Os dados de retirada ficam na propria `Reserva`; o modelo ER preve uma
   entidade `Retirada` separada, que ainda nao foi implementada.
+- Composite: os IDs de restaurante e de consumidor continuam sendo os do
+  sistema local (so os IDs de ofertas e reservas sao traduzidos pela rede);
+  a montagem da arvore (`adicionar`/`remover`) deve ser feita antes do uso
+  concorrente.
 
 Os testes usam exclusivamente dados de demonstracao.

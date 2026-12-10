@@ -1,0 +1,20 @@
+<map id="ServicoOfertas" name="ServicoOfertas">
+<area shape="rect" id="Node000001" title="Handle do servico IServicoOfertas: delega ao body." alt="" coords="23,1639,150,1857"/>
+<area shape="rect" id="Node000002" href="$class_i_servico_ofertas.html" title="Contrato de publicacao, pesquisa e detalhamento de ofertas (SB01 e SB02)." alt="" coords="5,1392,136,1589"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,1601,83,1639,77,1639,77,1607"/>
+<area shape="rect" id="Node000003" href="$class_handle.html" title=" " alt="" coords="160,1435,352,1547"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,1557,152,1653,148,1650,210,1561"/>
+<area shape="rect" id="Node000004" href="$class_servico_ofertas_body.html" title="Body de ServicoOfertas: estado e implementacao das operacoes." alt="" coords="192,1187,320,1320"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="257,1317,259,1418,254,1417,255,1322"/>
+<area shape="rect" id="Node000005" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="130,5,217,203"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="163,215,160,349,160,900,162,961,168,1008,197,1114,226,1187,220,1187,192,1116,163,1009,157,962,155,900,155,349,163,220"/>
+<area shape="rect" id="Node000009" href="$class_sessao_body.html" title="Body de Sessao: estado e implementacao." alt="" coords="210,252,297,449"/>
+<area shape="poly" id="edge9_Node000009_Node000005" title=" " alt="" coords="210,214,224,252,219,252,210,219"/>
+<area shape="rect" id="Node000006" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="330,683,481,1115"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="346,1112,325,1164,320,1173,315,1171,320,1161,344,1117"/>
+<area shape="rect" id="Node000007" href="$class_sessao.html" title="Identificacao temporaria de um usuario autenticado (handle)." alt="" coords="207,768,306,1029"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="257,1026,259,1170,254,1170,256,1032"/>
+<area shape="rect" id="Node000008" href="$class_handle.html" title=" " alt="" coords="195,521,344,633"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="267,645,264,769,259,768,266,651"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="261,446,267,505,262,504,260,452"/>
+</map>

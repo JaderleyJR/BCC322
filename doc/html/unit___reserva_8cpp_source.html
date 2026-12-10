@@ -1,0 +1,361 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Código-Fonte de test/unit/unit_Reserva.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___reserva_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_Reserva.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit___reserva_8cpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;assert.h&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;limits&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="unit___reserva_8h.html">unit_Reserva.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="apoio__handle__body_8h.html">apoio_handle_body.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="model_8h.html">../../src/dominio/model.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keywordtype">bool</span> quase(<span class="keywordtype">double</span> a, <span class="keywordtype">double</span> b) { <span class="keywordflow">return</span> std::fabs(a - b) &lt; 1e-9; }</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>}</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#ae55daa771660413118c60d3a2f6485c8">   15</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#ae55daa771660413118c60d3a2f6485c8">unit_Reserva_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> padrao;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    assert(padrao.<a class="code hl_function" href="class_reserva.html#a8fd39d98c0166a9b69b5e30a3f1c6b01">id</a>() == 0);</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    assert(padrao.<a class="code hl_function" href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">situacao</a>() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510baec51ded1eadec8cf7f8521794fe22deb">EstadoReserva::Pendente</a>);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    assert(!padrao.<a class="code hl_function" href="class_reserva.html#a7e1187c2307f9c77a9c6bf332f754288">cancelar</a>()); <span class="comment">// reserva vazia nao muda de estado</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> r(1, 20, 3, 4);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    assert(r.<a class="code hl_function" href="class_reserva.html#a8fd39d98c0166a9b69b5e30a3f1c6b01">id</a>() == 1 &amp;&amp; r.<a class="code hl_function" href="class_reserva.html#a762fb61488912a3beedd4459e6e8f868">idOferta</a>() == 20 &amp;&amp; r.<a class="code hl_function" href="class_reserva.html#ac2b95daaa89df7e91a547ac46c70ef8e">idConsumidor</a>() == 3);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    assert(r.<a class="code hl_function" href="class_reserva.html#a0d0fbec59bf5ba7e915a3e2ca0e2007e">quantidadeReservada</a>() == 4 &amp;&amp; r.<a class="code hl_function" href="class_reserva.html#a52141347f33494f6f42c5055a8a4559f">quantidadeRetirada</a>() == 0);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    assert(r.<a class="code hl_function" href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">situacao</a>() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510baec51ded1eadec8cf7f8521794fe22deb">EstadoReserva::Pendente</a>);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
+</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="}">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#abd5d77f1811b35b685bce2816f31e282">   27</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#abd5d77f1811b35b685bce2816f31e282">unit_Reserva_copyConstructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_function" href="apoio__handle__body_8h.html#aa8ccf037bf8523829e1aef4dd9e19b6b">verificarCopiaCompartilhaBody&lt;Reserva&gt;</a>(</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        [] { <span class="keywordflow">return</span> <a class="code hl_function" href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva</a>(1, 20, 3, 4); },</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        [](<span class="keyword">const</span> <a class="code hl_class" href="class_reserva.html">Reserva</a>&amp; a, <span class="keyword">const</span> <a class="code hl_class" href="class_reserva.html">Reserva</a>&amp; b) { <span class="keywordflow">return</span> a.<a class="code hl_function" href="class_reserva.html#a8fd39d98c0166a9b69b5e30a3f1c6b01">id</a>() == b.id() &amp;&amp; a.<a class="code hl_function" href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">situacao</a>() == b.situacao(); });</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> original(1, 20, 3, 4);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> copia(original);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    assert(copia.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(4, 2.0, 30.0));</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    assert(original.situacao() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510ba0d44a3a347696c08327999edec203612">EstadoReserva::Retirada</a>); <span class="comment">// mesmo body</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>}</div>
+</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="foldopen" id="foldopen00037" data-start="{" data-end="}">
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#ae8c2c94736ceaa30ec0b1aa6051e3474">   37</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#ae8c2c94736ceaa30ec0b1aa6051e3474">unit_Reserva_assignmentOperator</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_function" href="apoio__handle__body_8h.html#afb06534c9385e0f34399e8b3c6d552ea">verificarAtribuicaoCompartilhaBody&lt;Reserva&gt;</a>(</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        [] { <span class="keywordflow">return</span> <a class="code hl_function" href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva</a>(1, 20, 3, 4); },</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        [] { <span class="keywordflow">return</span> <a class="code hl_function" href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva</a>(2, 21, 3, 1); },</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        [](<span class="keyword">const</span> <a class="code hl_class" href="class_reserva.html">Reserva</a>&amp; a, <span class="keyword">const</span> <a class="code hl_class" href="class_reserva.html">Reserva</a>&amp; b) { <span class="keywordflow">return</span> a.<a class="code hl_function" href="class_reserva.html#a8fd39d98c0166a9b69b5e30a3f1c6b01">id</a>() == 2 &amp;&amp; b.id() == 2; });</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> s3(1, 20, 3, 4), s4(2, 21, 3, 1);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    s3 = s4;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    assert(s3.cancelar());</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    assert(s4.situacao() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510baaee1bd2bf7955aa463ef39de428f0d2c">EstadoReserva::Cancelada</a>);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>}</div>
+</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="foldopen" id="foldopen00048" data-start="{" data-end="}">
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a23bf22cf91dba005aae3bd17ebb5ab94">   48</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a23bf22cf91dba005aae3bd17ebb5ab94">unit_Reserva_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <a class="code hl_function" href="apoio__handle__body_8h.html#a1fc89beeec4029ba0e1084ca19bbfc7e">verificarDestrutorLiberaBody&lt;Reserva&gt;</a>([] { <span class="keywordflow">return</span> <a class="code hl_function" href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva</a>(1, 20, 3, 4); });</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
+</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="foldopen" id="foldopen00052" data-start="{" data-end="}">
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#aba3332dc3f9fcd80fb48b153428b43bd">   52</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#aba3332dc3f9fcd80fb48b153428b43bd">unit_Reserva_cancelar</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> r(1, 20, 3, 4);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    assert(r.<a class="code hl_function" href="class_reserva.html#a7e1187c2307f9c77a9c6bf332f754288">cancelar</a>());</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    assert(r.<a class="code hl_function" href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">situacao</a>() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510baaee1bd2bf7955aa463ef39de428f0d2c">EstadoReserva::Cancelada</a>);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#a7e1187c2307f9c77a9c6bf332f754288">cancelar</a>());                        <span class="comment">// cancelamento repetido</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(4, 2.0, 30.0));   <span class="comment">// cancelada nao e retirada</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> retirada(2, 20, 3, 4);</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    assert(retirada.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(4, 2.0, 30.0));</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    assert(!retirada.<a class="code hl_function" href="class_reserva.html#a7e1187c2307f9c77a9c6bf332f754288">cancelar</a>());                 <span class="comment">// retirada nao e cancelada</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>}</div>
+</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
+<div class="foldopen" id="foldopen00064" data-start="{" data-end="}">
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a8744c95db7264164e538f9310959a4d5">   64</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a8744c95db7264164e538f9310959a4d5">unit_Reserva_confirmarRetirada</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> nan = std::numeric_limits&lt;double&gt;::quiet_NaN();</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> r(1, 20, 3, 4);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(2, 1.0, 20.0));   <span class="comment">// retirada parcial</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(5, 2.5, 50.0));   <span class="comment">// acima do reservado</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(4, 0.0, 30.0));   <span class="comment">// peso invalido</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(4, nan, 30.0));</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(4, 2.0, 0.0));    <span class="comment">// valor invalido</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    assert(r.<a class="code hl_function" href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">situacao</a>() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510baec51ded1eadec8cf7f8521794fe22deb">EstadoReserva::Pendente</a>);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    assert(r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(4, 2.0, 30.0));</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    assert(r.<a class="code hl_function" href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">situacao</a>() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510ba0d44a3a347696c08327999edec203612">EstadoReserva::Retirada</a>);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(4, 2.0, 30.0));   <span class="comment">// confirmacao duplicada</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>}</div>
+</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="foldopen" id="foldopen00079" data-start="{" data-end="}">
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a769110b8586c4c2db8b3f734bcf41ca5">   79</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a769110b8586c4c2db8b3f734bcf41ca5">unit_Reserva_id</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    assert(<a class="code hl_function" href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva</a>(9, 1, 1, 1).<span class="keywordtype">id</span>() == 9);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>}</div>
+</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="foldopen" id="foldopen00083" data-start="{" data-end="}">
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a1bd0f564900b6178b52a5ada4dba03ce">   83</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a1bd0f564900b6178b52a5ada4dba03ce">unit_Reserva_idOferta</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    assert(<a class="code hl_function" href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva</a>(1, 15, 1, 1).idOferta() == 15);</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
+</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="foldopen" id="foldopen00087" data-start="{" data-end="}">
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#af660d6251c5d054860348cf3287a5cf4">   87</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#af660d6251c5d054860348cf3287a5cf4">unit_Reserva_idConsumidor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    assert(<a class="code hl_function" href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva</a>(1, 1, 3, 1).idConsumidor() == 3);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>}</div>
+</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="foldopen" id="foldopen00091" data-start="{" data-end="}">
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#aab4d6c8f738c6bf7d7eec021cd665101">   91</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#aab4d6c8f738c6bf7d7eec021cd665101">unit_Reserva_quantidadeReservada</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    assert(<a class="code hl_function" href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva</a>(1, 1, 1, 2).quantidadeReservada() == 2);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>}</div>
+</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="foldopen" id="foldopen00095" data-start="{" data-end="}">
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a2d302e17817717ab36de4eefcbabbc6f">   95</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a2d302e17817717ab36de4eefcbabbc6f">unit_Reserva_quantidadeRetirada</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> r(1, 1, 1, 2);</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    assert(r.<a class="code hl_function" href="class_reserva.html#a52141347f33494f6f42c5055a8a4559f">quantidadeRetirada</a>() == 0);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(2, 1.0, 24.0);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    assert(r.<a class="code hl_function" href="class_reserva.html#a52141347f33494f6f42c5055a8a4559f">quantidadeRetirada</a>() == 2);</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>}</div>
+</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="foldopen" id="foldopen00102" data-start="{" data-end="}">
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a0650b515284e994689a3c3c62b46acdd">  102</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a0650b515284e994689a3c3c62b46acdd">unit_Reserva_valorRecebido</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> r(1, 1, 1, 2);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    assert(quase(r.<a class="code hl_function" href="class_reserva.html#adfb7801b722479d6a0cc870819d38537">valorRecebido</a>(), 0.0));</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(2, 1.0, 24.0);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    assert(quase(r.<a class="code hl_function" href="class_reserva.html#adfb7801b722479d6a0cc870819d38537">valorRecebido</a>(), 24.0));</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>}</div>
+</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
+<div class="foldopen" id="foldopen00109" data-start="{" data-end="}">
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#af533070e0e52bfffac3d5d2010254d23">  109</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#af533070e0e52bfffac3d5d2010254d23">unit_Reserva_pesoAproveitadoKg</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> r(1, 1, 1, 2);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    assert(quase(r.<a class="code hl_function" href="class_reserva.html#ad7a93c5c33465379231dda5f348e6064">pesoAproveitadoKg</a>(), 0.0));</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(2, 1.0, 24.0);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    assert(quase(r.<a class="code hl_function" href="class_reserva.html#ad7a93c5c33465379231dda5f348e6064">pesoAproveitadoKg</a>(), 1.0));</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>}</div>
+</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="foldopen" id="foldopen00116" data-start="{" data-end="}">
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a5fc727ca98356f4c444edb49a6511ecf">  116</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a5fc727ca98356f4c444edb49a6511ecf">unit_Reserva_retiradaConfirmada</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> r(1, 1, 1, 2);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    assert(!r.<a class="code hl_function" href="class_reserva.html#a7fe759527cf76c36e6b12ca044ab2fd9">retiradaConfirmada</a>());</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    r.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(2, 1.0, 24.0);</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    assert(r.<a class="code hl_function" href="class_reserva.html#a7fe759527cf76c36e6b12ca044ab2fd9">retiradaConfirmada</a>());</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>}</div>
+</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span> </div>
+<div class="foldopen" id="foldopen00123" data-start="{" data-end="}">
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a811ea6d8a485219649bcc9826e3afa22">  123</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a811ea6d8a485219649bcc9826e3afa22">unit_Reserva_situacao</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> pendente(1, 1, 1, 2), cancelada(2, 1, 1, 2), retirada(3, 1, 1, 2);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    cancelada.cancelar();</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    retirada.<a class="code hl_function" href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">confirmarRetirada</a>(2, 1.0, 24.0);</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    assert(pendente.situacao() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510baec51ded1eadec8cf7f8521794fe22deb">EstadoReserva::Pendente</a>);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    assert(cancelada.situacao() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510baaee1bd2bf7955aa463ef39de428f0d2c">EstadoReserva::Cancelada</a>);</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    assert(retirada.<a class="code hl_function" href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">situacao</a>() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510ba0d44a3a347696c08327999edec203612">EstadoReserva::Retirada</a>);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>}</div>
+</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
+<div class="foldopen" id="foldopen00132" data-start="{" data-end="}">
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#af819eabf1c8c09c7b00a4041a70f7201">  132</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#af819eabf1c8c09c7b00a4041a70f7201">unit_Reserva_clonar</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> original(1, 20, 3, 4);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <span class="keyword">const</span> <a class="code hl_struct" href="struct_contagem.html">Contagem</a> antes = <a class="code hl_function" href="struct_contagem.html#a8c4d059ab93946c3f57391bb5fe26f42">Contagem::agora</a>();</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <a class="code hl_class" href="class_reserva.html">Reserva</a> clone = original.<a class="code hl_function" href="class_reserva.html#a19f4e4124714ad1b2a819bddc4d6df45">clonar</a>();</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    assert(<a class="code hl_function" href="struct_contagem.html#a8c4d059ab93946c3f57391bb5fe26f42">Contagem::agora</a>().bodiesCriados - antes.<a class="code hl_variable" href="struct_contagem.html#a93912a60d056a0bbb4d1e1c5c2c1ab01">bodiesCriados</a> == 1);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    assert(clone.<a class="code hl_function" href="class_reserva.html#a8fd39d98c0166a9b69b5e30a3f1c6b01">id</a>() == 1 &amp;&amp; clone.<a class="code hl_function" href="class_reserva.html#a0d0fbec59bf5ba7e915a3e2ca0e2007e">quantidadeReservada</a>() == 4);</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    assert(clone.<a class="code hl_function" href="class_reserva.html#a7e1187c2307f9c77a9c6bf332f754288">cancelar</a>());                        <span class="comment">// altera so o clone</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    assert(original.<a class="code hl_function" href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">situacao</a>() == <a class="code hl_enumvalue" href="model_8h.html#a8c6b0209eff099f5665c6267e789510baec51ded1eadec8cf7f8521794fe22deb">EstadoReserva::Pendente</a>);</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>}</div>
+</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span> </div>
+<div class="foldopen" id="foldopen00142" data-start="{" data-end="}">
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno"><a class="line" href="unit___reserva_8cpp.html#a24633b012ef32349d9c2bd50ac1f0d2a">  142</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___reserva_8cpp.html#a24633b012ef32349d9c2bd50ac1f0d2a">run_unit_test_Reserva</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#ae55daa771660413118c60d3a2f6485c8">unit_Reserva_constructor</a>();</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#abd5d77f1811b35b685bce2816f31e282">unit_Reserva_copyConstructor</a>();</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#ae8c2c94736ceaa30ec0b1aa6051e3474">unit_Reserva_assignmentOperator</a>();</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#a23bf22cf91dba005aae3bd17ebb5ab94">unit_Reserva_destructor</a>();</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#af819eabf1c8c09c7b00a4041a70f7201">unit_Reserva_clonar</a>();</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#aba3332dc3f9fcd80fb48b153428b43bd">unit_Reserva_cancelar</a>();</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#a8744c95db7264164e538f9310959a4d5">unit_Reserva_confirmarRetirada</a>();</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#a769110b8586c4c2db8b3f734bcf41ca5">unit_Reserva_id</a>();</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#a1bd0f564900b6178b52a5ada4dba03ce">unit_Reserva_idOferta</a>();</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#af660d6251c5d054860348cf3287a5cf4">unit_Reserva_idConsumidor</a>();</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#aab4d6c8f738c6bf7d7eec021cd665101">unit_Reserva_quantidadeReservada</a>();</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#a2d302e17817717ab36de4eefcbabbc6f">unit_Reserva_quantidadeRetirada</a>();</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#a0650b515284e994689a3c3c62b46acdd">unit_Reserva_valorRecebido</a>();</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#af533070e0e52bfffac3d5d2010254d23">unit_Reserva_pesoAproveitadoKg</a>();</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#a5fc727ca98356f4c444edb49a6511ecf">unit_Reserva_retiradaConfirmada</a>();</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    <a class="code hl_function" href="unit___reserva_8cpp.html#a811ea6d8a485219649bcc9826e3afa22">unit_Reserva_situacao</a>();</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>}</div>
+</div>
+<div class="ttc" id="aapoio__handle__body_8h_html"><div class="ttname"><a href="apoio__handle__body_8h.html">apoio_handle_body.h</a></div><div class="ttdoc">Verificacoes reutilizaveis do uso do template Handle/Body.</div></div>
+<div class="ttc" id="aapoio__handle__body_8h_html_a1fc89beeec4029ba0e1084ca19bbfc7e"><div class="ttname"><a href="apoio__handle__body_8h.html#a1fc89beeec4029ba0e1084ca19bbfc7e">verificarDestrutorLiberaBody</a></div><div class="ttdeci">void verificarDestrutorLiberaBody(Criar criar)</div><div class="ttdoc">Destrutor: o body sobrevive enquanto houver handle e e liberado com o ultimo.</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00101">apoio_handle_body.h:101</a></div></div>
+<div class="ttc" id="aapoio__handle__body_8h_html_aa8ccf037bf8523829e1aef4dd9e19b6b"><div class="ttname"><a href="apoio__handle__body_8h.html#aa8ccf037bf8523829e1aef4dd9e19b6b">verificarCopiaCompartilhaBody</a></div><div class="ttdeci">void verificarCopiaCompartilhaBody(Criar criar, Compartilham compartilham)</div><div class="ttdoc">Construtor de copia: cria exatamente 1 handle, nenhum body, e compartilha o body.</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00047">apoio_handle_body.h:47</a></div></div>
+<div class="ttc" id="aapoio__handle__body_8h_html_afb06534c9385e0f34399e8b3c6d552ea"><div class="ttname"><a href="apoio__handle__body_8h.html#afb06534c9385e0f34399e8b3c6d552ea">verificarAtribuicaoCompartilhaBody</a></div><div class="ttdeci">void verificarAtribuicaoCompartilhaBody(CriarA criarA, CriarB criarB, Compartilham compartilham)</div><div class="ttdoc">Roteiro s3 = s4 / s3 = s3 do main.cpp do professor.</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00070">apoio_handle_body.h:70</a></div></div>
+<div class="ttc" id="aclass_reserva_html"><div class="ttname"><a href="class_reserva.html">Reserva</a></div><div class="ttdoc">Reserva de unidades de uma oferta e registro da eventual retirada (handle).</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00167">model.h:167</a></div></div>
+<div class="ttc" id="aclass_reserva_html_a0738e74ff413ed13f9a141c5dae3d0bb"><div class="ttname"><a href="class_reserva.html#a0738e74ff413ed13f9a141c5dae3d0bb">Reserva::Reserva</a></div><div class="ttdeci">Reserva()</div><div class="ttdoc">Construtor padrao: cria um body vazio.</div></div>
+<div class="ttc" id="aclass_reserva_html_a0d0fbec59bf5ba7e915a3e2ca0e2007e"><div class="ttname"><a href="class_reserva.html#a0d0fbec59bf5ba7e915a3e2ca0e2007e">Reserva::quantidadeReservada</a></div><div class="ttdeci">int quantidadeReservada() const</div><div class="ttdoc">Retorna a quantidade reservada.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00344">model.cpp:344</a></div></div>
+<div class="ttc" id="aclass_reserva_html_a19f4e4124714ad1b2a819bddc4d6df45"><div class="ttname"><a href="class_reserva.html#a19f4e4124714ad1b2a819bddc4d6df45">Reserva::clonar</a></div><div class="ttdeci">Reserva clonar() const</div><div class="ttdoc">Cria um novo handle com um body proprio e os mesmos dados (copia independente).</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00331">model.cpp:331</a></div></div>
+<div class="ttc" id="aclass_reserva_html_a52141347f33494f6f42c5055a8a4559f"><div class="ttname"><a href="class_reserva.html#a52141347f33494f6f42c5055a8a4559f">Reserva::quantidadeRetirada</a></div><div class="ttdeci">int quantidadeRetirada() const</div><div class="ttdoc">Retorna a quantidade entregue.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00345">model.cpp:345</a></div></div>
+<div class="ttc" id="aclass_reserva_html_a762fb61488912a3beedd4459e6e8f868"><div class="ttname"><a href="class_reserva.html#a762fb61488912a3beedd4459e6e8f868">Reserva::idOferta</a></div><div class="ttdeci">int idOferta() const</div><div class="ttdoc">Retorna a oferta associada.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00342">model.cpp:342</a></div></div>
+<div class="ttc" id="aclass_reserva_html_a7e1187c2307f9c77a9c6bf332f754288"><div class="ttname"><a href="class_reserva.html#a7e1187c2307f9c77a9c6bf332f754288">Reserva::cancelar</a></div><div class="ttdeci">bool cancelar()</div><div class="ttdoc">Cancela uma reserva pendente; retorna false se a operacao for recusada.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00336">model.cpp:336</a></div></div>
+<div class="ttc" id="aclass_reserva_html_a7fe759527cf76c36e6b12ca044ab2fd9"><div class="ttname"><a href="class_reserva.html#a7fe759527cf76c36e6b12ca044ab2fd9">Reserva::retiradaConfirmada</a></div><div class="ttdeci">bool retiradaConfirmada() const</div><div class="ttdoc">Informa se a reserva foi retirada.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00348">model.cpp:348</a></div></div>
+<div class="ttc" id="aclass_reserva_html_a8fd39d98c0166a9b69b5e30a3f1c6b01"><div class="ttname"><a href="class_reserva.html#a8fd39d98c0166a9b69b5e30a3f1c6b01">Reserva::id</a></div><div class="ttdeci">int id() const</div><div class="ttdoc">Retorna o identificador do registro.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00341">model.cpp:341</a></div></div>
+<div class="ttc" id="aclass_reserva_html_aa3b791d90dbeb967b32610d6eafd9a25"><div class="ttname"><a href="class_reserva.html#aa3b791d90dbeb967b32610d6eafd9a25">Reserva::situacao</a></div><div class="ttdeci">EstadoReserva situacao() const</div><div class="ttdoc">Retorna o estado da reserva.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00349">model.cpp:349</a></div></div>
+<div class="ttc" id="aclass_reserva_html_ac2b95daaa89df7e91a547ac46c70ef8e"><div class="ttname"><a href="class_reserva.html#ac2b95daaa89df7e91a547ac46c70ef8e">Reserva::idConsumidor</a></div><div class="ttdeci">int idConsumidor() const</div><div class="ttdoc">Retorna o titular da reserva.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00343">model.cpp:343</a></div></div>
+<div class="ttc" id="aclass_reserva_html_ad7a93c5c33465379231dda5f348e6064"><div class="ttname"><a href="class_reserva.html#ad7a93c5c33465379231dda5f348e6064">Reserva::pesoAproveitadoKg</a></div><div class="ttdeci">double pesoAproveitadoKg() const</div><div class="ttdoc">Retorna o peso entregue em kg.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00347">model.cpp:347</a></div></div>
+<div class="ttc" id="aclass_reserva_html_adfb7801b722479d6a0cc870819d38537"><div class="ttname"><a href="class_reserva.html#adfb7801b722479d6a0cc870819d38537">Reserva::valorRecebido</a></div><div class="ttdeci">double valorRecebido() const</div><div class="ttdoc">Retorna o valor recebido em reais.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00346">model.cpp:346</a></div></div>
+<div class="ttc" id="aclass_reserva_html_ae881d05f59ccf21fe53ff54ea8ef4bd9"><div class="ttname"><a href="class_reserva.html#ae881d05f59ccf21fe53ff54ea8ef4bd9">Reserva::confirmarRetirada</a></div><div class="ttdeci">bool confirmarRetirada(int quantidadeRetirada, double pesoAproveitadoKg, double valorRecebido)</div><div class="ttdoc">Registra uma retirada integral, com peso e valor positivos e finitos.</div><div class="ttdef"><b>Definição</b> <a href="model_8cpp_source.html#l00337">model.cpp:337</a></div></div>
+<div class="ttc" id="amodel_8h_html"><div class="ttname"><a href="model_8h.html">model.h</a></div><div class="ttdoc">Classes do dominio, perfis e estados.</div></div>
+<div class="ttc" id="amodel_8h_html_a8c6b0209eff099f5665c6267e789510ba0d44a3a347696c08327999edec203612"><div class="ttname"><a href="model_8h.html#a8c6b0209eff099f5665c6267e789510ba0d44a3a347696c08327999edec203612">EstadoReserva::Retirada</a></div><div class="ttdeci">@ Retirada</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00026">model.h:26</a></div></div>
+<div class="ttc" id="amodel_8h_html_a8c6b0209eff099f5665c6267e789510baaee1bd2bf7955aa463ef39de428f0d2c"><div class="ttname"><a href="model_8h.html#a8c6b0209eff099f5665c6267e789510baaee1bd2bf7955aa463ef39de428f0d2c">EstadoReserva::Cancelada</a></div><div class="ttdeci">@ Cancelada</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00026">model.h:26</a></div></div>
+<div class="ttc" id="amodel_8h_html_a8c6b0209eff099f5665c6267e789510baec51ded1eadec8cf7f8521794fe22deb"><div class="ttname"><a href="model_8h.html#a8c6b0209eff099f5665c6267e789510baec51ded1eadec8cf7f8521794fe22deb">EstadoReserva::Pendente</a></div><div class="ttdeci">@ Pendente</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00026">model.h:26</a></div></div>
+<div class="ttc" id="astruct_contagem_html"><div class="ttname"><a href="struct_contagem.html">Contagem</a></div><div class="ttdoc">Fotografia dos quatro contadores do template.</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00020">apoio_handle_body.h:20</a></div></div>
+<div class="ttc" id="astruct_contagem_html_a8c4d059ab93946c3f57391bb5fe26f42"><div class="ttname"><a href="struct_contagem.html#a8c4d059ab93946c3f57391bb5fe26f42">Contagem::agora</a></div><div class="ttdeci">static Contagem agora()</div><div class="ttdoc">Le os contadores neste instante.</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00027">apoio_handle_body.h:27</a></div></div>
+<div class="ttc" id="astruct_contagem_html_a93912a60d056a0bbb4d1e1c5c2c1ab01"><div class="ttname"><a href="struct_contagem.html#a93912a60d056a0bbb4d1e1c5c2c1ab01">Contagem::bodiesCriados</a></div><div class="ttdeci">long bodiesCriados</div><div class="ttdef"><b>Definição</b> <a href="apoio__handle__body_8h_source.html#l00023">apoio_handle_body.h:23</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a0650b515284e994689a3c3c62b46acdd"><div class="ttname"><a href="unit___reserva_8cpp.html#a0650b515284e994689a3c3c62b46acdd">unit_Reserva_valorRecebido</a></div><div class="ttdeci">void unit_Reserva_valorRecebido(void)</div><div class="ttdoc">Testa Reserva::valorRecebido().</div><div class="ttdef"><b>Definição</b> <a href="#l00102">unit_Reserva.cpp:102</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a1bd0f564900b6178b52a5ada4dba03ce"><div class="ttname"><a href="unit___reserva_8cpp.html#a1bd0f564900b6178b52a5ada4dba03ce">unit_Reserva_idOferta</a></div><div class="ttdeci">void unit_Reserva_idOferta(void)</div><div class="ttdoc">Testa Reserva::idOferta().</div><div class="ttdef"><b>Definição</b> <a href="#l00083">unit_Reserva.cpp:83</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a23bf22cf91dba005aae3bd17ebb5ab94"><div class="ttname"><a href="unit___reserva_8cpp.html#a23bf22cf91dba005aae3bd17ebb5ab94">unit_Reserva_destructor</a></div><div class="ttdeci">void unit_Reserva_destructor(void)</div><div class="ttdoc">Testa o destrutor: destruir o original nao afeta a copia.</div><div class="ttdef"><b>Definição</b> <a href="#l00048">unit_Reserva.cpp:48</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a24633b012ef32349d9c2bd50ac1f0d2a"><div class="ttname"><a href="unit___reserva_8cpp.html#a24633b012ef32349d9c2bd50ac1f0d2a">run_unit_test_Reserva</a></div><div class="ttdeci">void run_unit_test_Reserva(void)</div><div class="ttdoc">Executa todos os testes unitarios de Reserva.</div><div class="ttdef"><b>Definição</b> <a href="#l00142">unit_Reserva.cpp:142</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a2d302e17817717ab36de4eefcbabbc6f"><div class="ttname"><a href="unit___reserva_8cpp.html#a2d302e17817717ab36de4eefcbabbc6f">unit_Reserva_quantidadeRetirada</a></div><div class="ttdeci">void unit_Reserva_quantidadeRetirada(void)</div><div class="ttdoc">Testa Reserva::quantidadeRetirada().</div><div class="ttdef"><b>Definição</b> <a href="#l00095">unit_Reserva.cpp:95</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a5fc727ca98356f4c444edb49a6511ecf"><div class="ttname"><a href="unit___reserva_8cpp.html#a5fc727ca98356f4c444edb49a6511ecf">unit_Reserva_retiradaConfirmada</a></div><div class="ttdeci">void unit_Reserva_retiradaConfirmada(void)</div><div class="ttdoc">Testa Reserva::retiradaConfirmada().</div><div class="ttdef"><b>Definição</b> <a href="#l00116">unit_Reserva.cpp:116</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a769110b8586c4c2db8b3f734bcf41ca5"><div class="ttname"><a href="unit___reserva_8cpp.html#a769110b8586c4c2db8b3f734bcf41ca5">unit_Reserva_id</a></div><div class="ttdeci">void unit_Reserva_id(void)</div><div class="ttdoc">Testa Reserva::id().</div><div class="ttdef"><b>Definição</b> <a href="#l00079">unit_Reserva.cpp:79</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a811ea6d8a485219649bcc9826e3afa22"><div class="ttname"><a href="unit___reserva_8cpp.html#a811ea6d8a485219649bcc9826e3afa22">unit_Reserva_situacao</a></div><div class="ttdeci">void unit_Reserva_situacao(void)</div><div class="ttdoc">Testa Reserva::situacao().</div><div class="ttdef"><b>Definição</b> <a href="#l00123">unit_Reserva.cpp:123</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_a8744c95db7264164e538f9310959a4d5"><div class="ttname"><a href="unit___reserva_8cpp.html#a8744c95db7264164e538f9310959a4d5">unit_Reserva_confirmarRetirada</a></div><div class="ttdeci">void unit_Reserva_confirmarRetirada(void)</div><div class="ttdoc">Testa Reserva::confirmarRetirada().</div><div class="ttdef"><b>Definição</b> <a href="#l00064">unit_Reserva.cpp:64</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_aab4d6c8f738c6bf7d7eec021cd665101"><div class="ttname"><a href="unit___reserva_8cpp.html#aab4d6c8f738c6bf7d7eec021cd665101">unit_Reserva_quantidadeReservada</a></div><div class="ttdeci">void unit_Reserva_quantidadeReservada(void)</div><div class="ttdoc">Testa Reserva::quantidadeReservada().</div><div class="ttdef"><b>Definição</b> <a href="#l00091">unit_Reserva.cpp:91</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_aba3332dc3f9fcd80fb48b153428b43bd"><div class="ttname"><a href="unit___reserva_8cpp.html#aba3332dc3f9fcd80fb48b153428b43bd">unit_Reserva_cancelar</a></div><div class="ttdeci">void unit_Reserva_cancelar(void)</div><div class="ttdoc">Testa Reserva::cancelar().</div><div class="ttdef"><b>Definição</b> <a href="#l00052">unit_Reserva.cpp:52</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_abd5d77f1811b35b685bce2816f31e282"><div class="ttname"><a href="unit___reserva_8cpp.html#abd5d77f1811b35b685bce2816f31e282">unit_Reserva_copyConstructor</a></div><div class="ttdeci">void unit_Reserva_copyConstructor(void)</div><div class="ttdoc">Testa o construtor de copia (copia independente do original).</div><div class="ttdef"><b>Definição</b> <a href="#l00027">unit_Reserva.cpp:27</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_ae55daa771660413118c60d3a2f6485c8"><div class="ttname"><a href="unit___reserva_8cpp.html#ae55daa771660413118c60d3a2f6485c8">unit_Reserva_constructor</a></div><div class="ttdeci">void unit_Reserva_constructor(void)</div><div class="ttdoc">Testa o construtor padrao e o construtor com parametros.</div><div class="ttdef"><b>Definição</b> <a href="#l00015">unit_Reserva.cpp:15</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_ae8c2c94736ceaa30ec0b1aa6051e3474"><div class="ttname"><a href="unit___reserva_8cpp.html#ae8c2c94736ceaa30ec0b1aa6051e3474">unit_Reserva_assignmentOperator</a></div><div class="ttdeci">void unit_Reserva_assignmentOperator(void)</div><div class="ttdoc">Testa o operador de atribuicao por copia.</div><div class="ttdef"><b>Definição</b> <a href="#l00037">unit_Reserva.cpp:37</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_af533070e0e52bfffac3d5d2010254d23"><div class="ttname"><a href="unit___reserva_8cpp.html#af533070e0e52bfffac3d5d2010254d23">unit_Reserva_pesoAproveitadoKg</a></div><div class="ttdeci">void unit_Reserva_pesoAproveitadoKg(void)</div><div class="ttdoc">Testa Reserva::pesoAproveitadoKg().</div><div class="ttdef"><b>Definição</b> <a href="#l00109">unit_Reserva.cpp:109</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_af660d6251c5d054860348cf3287a5cf4"><div class="ttname"><a href="unit___reserva_8cpp.html#af660d6251c5d054860348cf3287a5cf4">unit_Reserva_idConsumidor</a></div><div class="ttdeci">void unit_Reserva_idConsumidor(void)</div><div class="ttdoc">Testa Reserva::idConsumidor().</div><div class="ttdef"><b>Definição</b> <a href="#l00087">unit_Reserva.cpp:87</a></div></div>
+<div class="ttc" id="aunit___reserva_8cpp_html_af819eabf1c8c09c7b00a4041a70f7201"><div class="ttname"><a href="unit___reserva_8cpp.html#af819eabf1c8c09c7b00a4041a70f7201">unit_Reserva_clonar</a></div><div class="ttdeci">void unit_Reserva_clonar(void)</div><div class="ttdoc">Testa Reserva::clonar() (copia independente, com body proprio).</div><div class="ttdef"><b>Definição</b> <a href="#l00132">unit_Reserva.cpp:132</a></div></div>
+<div class="ttc" id="aunit___reserva_8h_html"><div class="ttname"><a href="unit___reserva_8h.html">unit_Reserva.h</a></div><div class="ttdoc">Assinaturas dos testes unitarios da classe Reserva.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___reserva_8cpp.html">unit_Reserva.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

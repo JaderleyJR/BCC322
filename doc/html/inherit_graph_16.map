@@ -1,0 +1,7 @@
+<map id="Gráfico de Hierarquia de Classes" name="Gráfico de Hierarquia de Classes">
+<area shape="rect" id="Node000000" href="$class_handle.html" title=" " alt="" coords="5,5,180,48"/>
+<area shape="rect" id="Node000001" href="$class_servico_retiradas.html" title="Handle do servico IServicoRetiradas: delega ao body." alt="" coords="228,43,349,69"/>
+<area shape="poly" id="edge27_Node000000_Node000001" title=" " alt="" coords="195,39,230,47,225,47,195,45"/>
+<area shape="rect" id="Node000002" href="$class_i_servico_retiradas.html" title="Contrato de consulta e confirmacao de retirada (SB05)." alt="" coords="30,72,155,99"/>
+<area shape="poly" id="edge28_Node000002_Node000001" title=" " alt="" coords="170,71,225,65,230,65,171,76"/>
+</map>

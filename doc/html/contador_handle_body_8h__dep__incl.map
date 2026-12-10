@@ -1,0 +1,112 @@
+<map id="src/dominio/contadorHandleBody.h" name="src/dominio/contadorHandleBody.h">
+<area shape="rect" id="Node000001" title="Contadores de depuracao do template Handle/Body." alt="" coords="2829,5,3013,48"/>
+<area shape="rect" id="Node000002" href="$contador_handle_body_8cpp.html" title="Implementacao dos contadores de depuracao do template Handle/Body." alt="" coords="1435,96,1618,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2811,29,2598,37,2306,48,1973,67,1637,99,1619,101,1618,96,1637,93,1973,62,2306,42,2598,31,2817,29"/>
+<area shape="rect" id="Node000003" href="$handle_body_8h.html" title="The classes Handle and Body implements &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;)...." alt="" coords="3152,104,3322,131"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="3010,50,3194,103,3189,103,3010,55"/>
+<area shape="rect" id="Node000026" href="$src_2main_8cpp.html" title="Ponto de entrada do SaveFood (camada de apresentacao)." alt="" coords="5022,541,5118,568"/>
+<area shape="poly" id="edge51_Node000001_Node000026" title=" " alt="" coords="3028,29,3482,49,4086,84,4374,107,4615,133,4709,148,4780,163,4826,179,4839,188,4844,198,4844,374,4850,394,4867,416,4923,463,4991,507,5049,541,5044,540,4988,511,4920,467,4863,420,4845,397,4838,375,4838,199,4835,192,4824,184,4779,168,4708,153,4614,139,4374,112,4086,89,3482,54,3028,35"/>
+<area shape="rect" id="Node000032" href="$unit___contador_handle_body_8cpp.html" title="Testes unitarios da classe ContadorHandleBody." alt="" coords="1693,261,1888,304"/>
+<area shape="poly" id="edge69_Node000001_Node000032" title=" " alt="" coords="2817,51,1883,263,1882,258,2812,52"/>
+<area shape="rect" id="Node000040" href="$apoio__handle__body_8h.html" title="Verificacoes reutilizaveis do uso do template Handle/Body." alt="" coords="2244,443,2392,485"/>
+<area shape="poly" id="edge52_Node000001_Node000040" title=" " alt="" coords="2811,32,2504,48,2314,61,2121,78,1942,100,1794,127,1737,143,1694,161,1667,180,1661,189,1658,199,1658,284,1660,291,1665,295,1682,301,1758,323,1912,362,2247,445,2241,445,1910,367,1756,328,1680,307,1662,299,1656,294,1653,284,1653,198,1656,187,1663,176,1692,156,1736,138,1793,122,1941,95,2120,73,2313,56,2504,43,2817,31"/>
+<area shape="rect" id="Node000041" href="$test_2unit_2main_8cpp.html" title="Ponto de entrada dos testes unitarios." alt="" coords="4878,104,5004,131"/>
+<area shape="poly" id="edge68_Node000001_Node000041" title=" " alt="" coords="3028,26,3413,31,3942,42,4472,62,4693,76,4860,93,4900,104,4894,103,4859,99,4692,82,4472,68,3942,48,3413,36,3028,32"/>
+<area shape="rect" id="Node000004" href="$model_8h.html" title="Classes do dominio, perfis e estados." alt="" coords="2830,187,2969,213"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="3172,134,2953,189,2952,183,3167,135"/>
+<area shape="rect" id="Node000038" href="$unit___body_8cpp.html" title="Testes unitarios da classe Body do template Handle/Body." alt="" coords="3476,541,3630,568"/>
+<area shape="poly" id="edge49_Node000003_Node000038" title=" " alt="" coords="3338,126,3411,143,3447,155,3481,171,3511,192,3535,217,3550,246,3556,281,3556,375,3555,543,3551,539,3550,375,3550,282,3545,248,3530,220,3508,196,3479,176,3445,160,3410,148,3338,131"/>
+<area shape="rect" id="Node000039" href="$unit___handle_8cpp.html" title="Testes unitarios do template Handle, baseados no main.cpp do professor." alt="" coords="3654,541,3820,568"/>
+<area shape="poly" id="edge50_Node000003_Node000039" title=" " alt="" coords="3338,131,3451,153,3568,185,3619,205,3660,227,3688,253,3696,267,3698,281,3698,375,3702,423,3712,470,3734,543,3730,539,3707,472,3697,424,3693,375,3693,282,3691,268,3684,256,3657,232,3617,210,3566,190,3450,158,3337,136"/>
+<area shape="rect" id="Node000005" href="$model_8cpp.html" title="Implementacao das classes do dominio no idioma Handle/Body." alt="" coords="3204,269,3356,296"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="2978,214,3192,259,3227,269,3222,269,3191,264,2978,220"/>
+<area shape="rect" id="Node000006" href="$sistema__api_8h.html" title="Interface publica da camada de nucleo: ISistemaSaveFood e FabricaSistema." alt="" coords="3379,261,3511,304"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="2985,206,3162,226,3368,259,3382,264,3376,264,3367,264,3161,232,2985,212"/>
+<area shape="poly" id="edge43_Node000004_Node000032" title=" " alt="" coords="2813,204,2422,222,2166,239,1907,264,1888,266,1887,261,1906,259,2165,234,2422,217,2818,203"/>
+<area shape="rect" id="Node000033" href="$unit___oferta_8cpp.html" title="Testes unitarios da classe Oferta." alt="" coords="3114,541,3275,568"/>
+<area shape="poly" id="edge44_Node000004_Node000033" title=" " alt="" coords="2904,227,2913,265,2929,303,2956,343,2988,382,3058,450,3125,503,3177,541,3172,540,3122,508,3055,454,2984,385,2952,346,2924,305,2908,267,2901,231"/>
+<area shape="rect" id="Node000034" href="$unit___reserva_8cpp.html" title="Testes unitarios da classe Reserva." alt="" coords="164,541,339,568"/>
+<area shape="poly" id="edge45_Node000004_Node000034" title=" " alt="" coords="2812,208,2564,232,2255,264,1837,317,1301,391,766,470,351,536,311,543,311,538,350,531,765,465,1301,386,1837,312,2254,259,2563,227,2817,208"/>
+<area shape="rect" id="Node000035" href="$unit___restaurante_8cpp.html" title="Testes unitarios da classe Restaurante." alt="" coords="800,541,996,568"/>
+<area shape="poly" id="edge46_Node000004_Node000035" title=" " alt="" coords="2813,207,2634,228,2528,243,2423,264,2295,295,2198,328,2106,374,1996,445,1972,468,1961,479,1945,488,1904,501,1857,511,1745,524,1617,530,1481,532,1215,529,1101,530,1009,536,960,543,960,538,1009,531,1100,525,1215,524,1481,526,1617,525,1745,519,1856,506,1903,496,1943,483,1958,474,1968,464,1993,441,2103,369,2195,323,2294,290,2422,259,2527,238,2633,222,2818,206"/>
+<area shape="rect" id="Node000036" href="$unit___resumo_indicadores_8cpp.html" title="Testes unitarios de ResumoIndicadores." alt="" coords="2938,269,3179,296"/>
+<area shape="poly" id="edge47_Node000004_Node000036" title=" " alt="" coords="2939,218,3036,269,3031,268,2938,223"/>
+<area shape="rect" id="Node000037" href="$unit___usuario_8cpp.html" title="Testes unitarios da classe Usuario." alt="" coords="1021,541,1192,568"/>
+<area shape="poly" id="edge48_Node000004_Node000037" title=" " alt="" coords="2818,215,2667,246,2474,293,2368,323,2261,359,2154,399,2053,445,2037,456,2025,467,2013,478,1995,488,1921,506,1826,518,1718,524,1602,526,1378,527,1281,530,1204,536,1161,543,1160,538,1203,531,1281,524,1378,522,1602,521,1717,518,1825,512,1920,501,1993,483,2010,474,2022,463,2033,452,2050,440,2152,394,2259,354,2366,318,2472,288,2666,241,2812,215"/>
+<area shape="rect" id="Node000007" href="$sistema__composto_8h.html" title="Sistema composto por outros sistemas (padrao Composite), no idioma Handle/Body." alt="" coords="4242,443,4373,485"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="3526,298,4244,449,4239,449,3526,303"/>
+<area shape="rect" id="Node000013" href="$system_8h.html" title="Implementacao concreta do nucleo no idioma Handle/Body." alt="" coords="2729,451,2868,477"/>
+<area shape="poly" id="edge12_Node000006_Node000013" title=" " alt="" coords="3367,306,2844,453,2843,447,3362,307"/>
+<area shape="rect" id="Node000023" href="$servicos__api_8h.html" title="Interface publica da camada de servicos: tipos de entrada, interfaces IServico* e FabricaServicos." alt="" coords="3367,352,3512,395"/>
+<area shape="poly" id="edge27_Node000006_Node000023" title=" " alt="" coords="3445,318,3443,354,3439,350,3441,321"/>
+<area shape="rect" id="Node000008" href="$fabrica__sistema_8cpp.html" title="Implementacao da FabricaSistema e do destrutor da interface do nucleo." alt="" coords="4343,533,4467,576"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="4342,493,4385,534,4380,532,4341,498"/>
+<area shape="rect" id="Node000009" href="$sistema__composto_8cpp.html" title="Implementacao do SistemaComposto (Composite) no idioma Handle/Body." alt="" coords="4491,533,4623,576"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="4381,488,4501,533,4496,532,4380,494"/>
+<area shape="rect" id="Node000010" href="$unit___fabrica_sistema_8cpp.html" title="Testes unitarios da classe FabricaSistema." alt="" coords="4102,541,4318,568"/>
+<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="4276,495,4225,543,4223,538,4271,497"/>
+<area shape="rect" id="Node000011" href="$unit___sistema_composto_8cpp.html" title="Testes unitarios da classe SistemaComposto (padrao Composite)." alt="" coords="3844,541,4078,568"/>
+<area shape="poly" id="edge10_Node000007_Node000011" title=" " alt="" coords="4230,486,4011,543,4010,538,4224,486"/>
+<area shape="rect" id="Node000012" href="$unit__tests_8cpp.html" title="Testes unitarios das funcoes de escopo global." alt="" coords="4646,541,4801,568"/>
+<area shape="poly" id="edge11_Node000007_Node000012" title=" " alt="" coords="4389,479,4635,531,4671,541,4665,540,4634,536,4388,484"/>
+<area shape="poly" id="edge13_Node000013_Node000008" title=" " alt="" coords="2884,466,3697,499,4118,518,4331,531,4345,536,4340,535,4330,536,4118,523,3697,504,2883,471"/>
+<area shape="poly" id="edge14_Node000013_Node000009" title=" " alt="" coords="2883,466,3792,501,4480,531,4494,535,4488,535,4479,536,3792,506,2883,471"/>
+<area shape="poly" id="edge16_Node000013_Node000010" title=" " alt="" coords="2883,466,3492,492,3838,511,4091,531,4145,541,4140,541,4090,536,3837,516,3492,498,2883,471"/>
+<area shape="poly" id="edge24_Node000013_Node000011" title=" " alt="" coords="2883,466,3292,486,3560,505,3832,531,3889,541,3884,541,3831,536,3560,511,3292,492,2883,471"/>
+<area shape="poly" id="edge26_Node000013_Node000012" title=" " alt="" coords="2883,466,4635,531,4677,541,4672,540,4634,536,2883,471"/>
+<area shape="rect" id="Node000014" href="$system_8cpp.html" title="Implementacao central das operacoes e validacoes (Handle/Body)." alt="" coords="3299,541,3452,568"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="2884,472,3070,496,3288,531,3326,541,3321,541,3287,536,3069,501,2883,478"/>
+<area shape="rect" id="Node000015" href="$unit___servico_acesso_8cpp.html" title="Testes unitarios da classe ServicoAcesso." alt="" coords="2212,541,2425,568"/>
+<area shape="poly" id="edge17_Node000013_Node000015" title=" " alt="" coords="2717,480,2388,543,2387,538,2712,481"/>
+<area shape="rect" id="Node000016" href="$unit___servico_autenticacao_8cpp.html" title="Testes unitarios da classe ServicoAutenticacao." alt="" coords="2449,541,2694,568"/>
+<area shape="poly" id="edge18_Node000013_Node000016" title=" " alt="" coords="2754,483,2605,543,2604,538,2749,484"/>
+<area shape="rect" id="Node000017" href="$unit___servico_indicadores_8cpp.html" title="Testes unitarios da classe ServicoIndicadores." alt="" coords="1216,541,1452,568"/>
+<area shape="poly" id="edge19_Node000013_Node000017" title=" " alt="" coords="2716,470,1464,536,1408,543,1407,538,1463,531,2710,470"/>
+<area shape="rect" id="Node000018" href="$unit___servico_ofertas_8cpp.html" title="Testes unitarios da classe ServicoOfertas." alt="" coords="1476,541,1688,568"/>
+<area shape="poly" id="edge20_Node000013_Node000018" title=" " alt="" coords="2716,470,2154,505,1700,536,1649,543,1649,538,1699,531,2153,500,2710,470"/>
+<area shape="rect" id="Node000019" href="$unit___servico_reservas_8cpp.html" title="Testes unitarios da classe ServicoReservas." alt="" coords="1712,541,1938,568"/>
+<area shape="poly" id="edge21_Node000013_Node000019" title=" " alt="" coords="2716,470,2378,495,2165,513,1949,536,1897,543,1897,538,1949,531,2164,508,2378,490,2710,470"/>
+<area shape="rect" id="Node000020" href="$unit___servico_retiradas_8cpp.html" title="Testes unitarios da classe ServicoRetiradas." alt="" coords="1962,541,2187,568"/>
+<area shape="poly" id="edge22_Node000013_Node000020" title=" " alt="" coords="2716,474,2482,501,2200,536,2150,543,2150,538,2199,531,2481,496,2710,474"/>
+<area shape="rect" id="Node000021" href="$unit___sessao_8cpp.html" title="Testes unitarios da classe Sessao." alt="" coords="2719,541,2888,568"/>
+<area shape="poly" id="edge23_Node000013_Node000021" title=" " alt="" coords="2802,491,2805,543,2801,539,2798,495"/>
+<area shape="rect" id="Node000022" href="$unit___sistema_save_food_8cpp.html" title="Testes unitarios da classe SistemaSaveFood." alt="" coords="2912,533,3090,576"/>
+<area shape="poly" id="edge25_Node000013_Node000022" title=" " alt="" coords="2842,481,2956,533,2951,532,2841,487"/>
+<area shape="rect" id="Node000024" href="$flow_8h.html" title="Declaracao do fluxo demonstrativo (camada de apresentacao)." alt="" coords="4644,451,4803,477"/>
+<area shape="poly" id="edge28_Node000023_Node000024" title=" " alt="" coords="3528,378,4646,457,4641,457,3528,383"/>
+<area shape="rect" id="Node000027" href="$services_8h.html" title="Implementacoes concretas dos servicos da API no idioma Handle/Body." alt="" coords="2064,451,2220,477"/>
+<area shape="poly" id="edge32_Node000023_Node000027" title=" " alt="" coords="3349,375,3151,380,2873,390,2554,410,2391,426,2232,445,2192,453,2191,447,2231,440,2391,421,2554,405,2872,385,3150,375,3354,375"/>
+<area shape="rect" id="Node000031" href="$funcional__tests_8cpp.html" title="Cenarios de aceitacao de SB03, SB04, SB05 e do Composite." alt="" coords="3361,443,3516,485"/>
+<area shape="poly" id="edge42_Node000023_Node000031" title=" " alt="" coords="3441,408,3441,444,3437,441,3437,412"/>
+<area shape="poly" id="edge31_Node000024_Node000012" title=" " alt="" coords="4726,491,4726,543,4722,539,4722,495"/>
+<area shape="rect" id="Node000025" href="$flow_8cpp.html" title="Implementacao da demonstracao e tratamento de falhas (camada de apresentacao)." alt="" coords="4825,541,4998,568"/>
+<area shape="poly" id="edge29_Node000024_Node000025" title=" " alt="" coords="4765,482,4887,541,4882,540,4764,487"/>
+<area shape="poly" id="edge30_Node000024_Node000026" title=" " alt="" coords="4799,479,5011,531,5037,541,5032,540,5010,536,4799,484"/>
+<area shape="poly" id="edge36_Node000027_Node000015" title=" " alt="" coords="2182,482,2296,541,2291,540,2181,487"/>
+<area shape="poly" id="edge37_Node000027_Node000016" title=" " alt="" coords="2213,479,2232,483,2509,541,2504,541,2231,488,2212,484"/>
+<area shape="poly" id="edge38_Node000027_Node000017" title=" " alt="" coords="2075,481,2045,488,1882,507,1755,514,1627,521,1464,536,1410,543,1410,538,1463,531,1627,515,1754,509,1882,501,2045,483,2069,481"/>
+<area shape="poly" id="edge39_Node000027_Node000018" title=" " alt="" coords="2072,481,2045,488,1873,513,1700,536,1655,543,1654,538,1699,531,1872,508,2045,483,2067,481"/>
+<area shape="poly" id="edge40_Node000027_Node000019" title=" " alt="" coords="2085,482,1871,543,1870,538,2080,482"/>
+<area shape="poly" id="edge41_Node000027_Node000020" title=" " alt="" coords="2126,489,2085,543,2083,538,2121,491"/>
+<area shape="rect" id="Node000028" href="$fabrica__servicos_8cpp.html" title="Implementacao da FabricaServicos e dos destrutores das interfaces de servico." alt="" coords="5,533,141,576"/>
+<area shape="poly" id="edge33_Node000027_Node000028" title=" " alt="" coords="2046,466,1661,473,1113,484,559,504,328,518,153,536,142,538,141,533,153,531,327,513,558,498,1112,478,1661,467,2051,466"/>
+<area shape="rect" id="Node000029" href="$services_8cpp.html" title="Implementacao dos servicos no idioma Handle/Body." alt="" coords="362,541,533,568"/>
+<area shape="poly" id="edge34_Node000027_Node000029" title=" " alt="" coords="2051,476,1944,488,1731,499,1550,503,1243,500,1095,500,937,503,757,515,545,536,501,543,501,538,545,531,757,509,937,498,1095,494,1243,495,1550,497,1731,494,1943,483,2046,476"/>
+<area shape="rect" id="Node000030" href="$unit___fabrica_servicos_8cpp.html" title="Testes unitarios da classe FabricaServicos." alt="" coords="557,541,776,568"/>
+<area shape="poly" id="edge35_Node000027_Node000030" title=" " alt="" coords="2051,476,1944,488,1768,498,1619,503,1365,506,1112,511,963,520,788,536,734,543,733,538,787,531,963,515,1112,506,1365,501,1619,498,1768,493,1943,483,2046,476"/>
+<area shape="poly" id="edge65_Node000040_Node000011" title=" " alt="" coords="2408,467,2717,483,3031,493,3275,497,3519,506,3832,531,3891,541,3886,541,3831,536,3519,511,3275,502,3031,498,2717,488,2408,473"/>
+<area shape="poly" id="edge58_Node000040_Node000015" title=" " alt="" coords="2320,499,2320,543,2316,539,2316,503"/>
+<area shape="poly" id="edge59_Node000040_Node000016" title=" " alt="" coords="2392,488,2538,541,2533,540,2391,494"/>
+<area shape="poly" id="edge60_Node000040_Node000017" title=" " alt="" coords="2232,486,2113,503,2014,511,1846,517,1678,520,1579,525,1464,536,1409,543,1408,538,1463,531,1579,520,1677,515,1846,511,2014,506,2113,498,2226,486"/>
+<area shape="poly" id="edge61_Node000040_Node000018" title=" " alt="" coords="2231,486,2080,507,1964,515,1847,521,1700,536,1651,543,1651,538,1699,531,1847,516,1963,509,2080,502,2226,486"/>
+<area shape="poly" id="edge62_Node000040_Node000019" title=" " alt="" coords="2232,486,1903,543,1902,538,2226,486"/>
+<area shape="poly" id="edge63_Node000040_Node000020" title=" " alt="" coords="2249,491,2110,543,2109,538,2244,492"/>
+<area shape="poly" id="edge64_Node000040_Node000021" title=" " alt="" coords="2408,478,2707,531,2746,541,2741,540,2706,536,2407,483"/>
+<area shape="poly" id="edge66_Node000040_Node000022" title=" " alt="" coords="2408,471,2633,495,2901,531,2914,535,2909,535,2901,536,2632,500,2408,476"/>
+<area shape="poly" id="edge55_Node000040_Node000033" title=" " alt="" coords="2408,467,2716,487,2909,506,3103,531,3145,541,3139,541,3102,536,2908,511,2716,493,2408,472"/>
+<area shape="poly" id="edge56_Node000040_Node000034" title=" " alt="" coords="2232,485,2081,505,1944,517,1702,527,1488,525,1289,516,1089,507,876,504,635,511,499,521,351,536,306,543,305,538,350,531,498,516,634,506,876,498,1090,502,1289,511,1488,519,1702,521,1944,511,2080,500,2226,486"/>
+<area shape="poly" id="edge57_Node000040_Node000035" title=" " alt="" coords="2231,486,2044,508,1887,518,1748,519,1618,517,1489,514,1350,514,1193,520,1009,536,960,543,959,538,1009,531,1193,515,1350,508,1489,509,1618,512,1748,514,1886,512,2043,503,2226,486"/>
+<area shape="poly" id="edge67_Node000040_Node000037" title=" " alt="" coords="2231,486,2073,506,1941,514,1824,516,1715,514,1490,513,1358,520,1204,536,1160,543,1160,538,1203,531,1358,515,1490,508,1715,509,1824,510,1941,508,2073,500,2226,486"/>
+<area shape="poly" id="edge53_Node000040_Node000038" title=" " alt="" coords="2408,467,2993,498,3292,516,3465,531,3507,541,3501,540,3465,536,3292,522,2992,503,2408,472"/>
+<area shape="poly" id="edge54_Node000040_Node000039" title=" " alt="" coords="2408,467,3643,531,3687,541,3682,541,3642,536,2408,473"/>
+</map>

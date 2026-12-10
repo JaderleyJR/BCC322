@@ -1,0 +1,23 @@
+<map id="SistemaCompostoBody::Filho" name="SistemaCompostoBody::Filho">
+<area shape="rect" id="Node000001" title="Um filho e o seu tipo concreto (para identidade e vinculo com o pai)." alt="" coords="237,2232,386,2339"/>
+<area shape="rect" id="Node000002" href="$class_sistema_save_food.html" title="Handle da implementacao em memoria de ISistemaSaveFood." alt="" coords="153,1579,300,2117"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="281,2115,301,2216,296,2215,277,2119"/>
+<area shape="rect" id="Node000003" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="286,508,436,940"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="325,952,284,1268,251,1579,246,1578,278,1268,324,957"/>
+<area shape="rect" id="Node000008" href="$class_i_sistema_composto.html" title="Sistema composto por outros sistemas (padrao Composite, variante segura)." alt="" coords="293,1268,445,1487"/>
+<area shape="poly" id="edge8_Node000008_Node000003" title=" " alt="" coords="364,952,370,1268,365,1268,363,957"/>
+<area shape="rect" id="Node000004" href="$class_handle.html" title=" " alt="" coords="5,1321,218,1433"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="129,1445,163,1579,158,1579,129,1451"/>
+<area shape="rect" id="Node000005" href="$class_sistema_save_food_body.html" title="Body do SistemaSaveFood: dados em memoria, mutex e regras de negocio." alt="" coords="63,369,253,1079"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="133,1076,119,1305,114,1304,133,1081"/>
+<area shape="rect" id="Node000006" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="306,5,392,203"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="298,197,275,253,237,370,232,369,271,251,299,191"/>
+<area shape="rect" id="Node000010" href="$class_sistema_composto_body.html" title="Body do SistemaComposto: filhos, sessoes e tabelas de traducao de IDs." alt="" coords="473,252,651,1196"/>
+<area shape="poly" id="edge11_Node000010_Node000006" title=" " alt="" coords="401,168,429,209,451,251,476,313,471,314,447,253,425,211,402,174"/>
+<area shape="rect" id="Node000007" href="$class_sistema_composto.html" title="Handle do sistema composto (papel &quot;Composite&quot; do padrao)." alt="" coords="324,1536,472,2160"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="358,2158,346,2209,343,2218,339,2214,341,2207,354,2162"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="377,1499,382,1537,376,1536,376,1504"/>
+<area shape="rect" id="Node000009" href="$class_handle.html" title=" " alt="" coords="469,1321,682,1433"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="551,1445,475,1653,470,1650,548,1450"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="573,1193,577,1305,572,1304,571,1198"/>
+</map>

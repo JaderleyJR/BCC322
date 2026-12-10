@@ -1,0 +1,9 @@
+<map id="src/apresentacao/flow.h" name="src/apresentacao/flow.h">
+<area shape="rect" id="Node000001" title="Declaracao do fluxo demonstrativo (camada de apresentacao)." alt="" coords="171,5,330,32"/>
+<area shape="rect" id="Node000002" href="$flow_8cpp.html" title="Implementacao da demonstracao e tratamento de falhas (camada de apresentacao)." alt="" coords="5,80,179,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,39,121,82,119,77,207,39"/>
+<area shape="rect" id="Node000003" href="$src_2main_8cpp.html" title="Ponto de entrada do SaveFood (camada de apresentacao)." alt="" coords="202,80,299,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="253,46,253,81,248,78,249,50"/>
+<area shape="rect" id="Node000004" href="$unit__tests_8cpp.html" title="Testes unitarios das funcoes de escopo global." alt="" coords="323,80,477,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="291,37,376,79,371,79,290,42"/>
+</map>

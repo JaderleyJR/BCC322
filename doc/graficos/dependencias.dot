@@ -16,9 +16,12 @@ digraph Dependencias {
     "src/servicos/services.h" [label="services.h", fillcolor="#bbf7d0"];
     "src/servicos/servicos_api.h" [label="servicos_api.h", fillcolor="#bbf7d0"];
   }
-  subgraph "cluster_src/nucleo" { label="Nucleo (src/nucleo)"; color="#cbd5e1";
+  subgraph "cluster_src/nucleo" { label="Nucleo: folha + composto (src/nucleo)"; color="#cbd5e1";
+    "src/nucleo/codigo_sessao.h" [label="codigo_sessao.h", fillcolor="#bfdbfe"];
     "src/nucleo/fabrica_sistema.cpp" [label="fabrica_sistema.cpp", fillcolor="#bfdbfe"];
     "src/nucleo/sistema_api.h" [label="sistema_api.h", fillcolor="#bfdbfe"];
+    "src/nucleo/sistema_composto.cpp" [label="sistema_composto.cpp", fillcolor="#bfdbfe"];
+    "src/nucleo/sistema_composto.h" [label="sistema_composto.h", fillcolor="#bfdbfe"];
     "src/nucleo/system.cpp" [label="system.cpp", fillcolor="#bfdbfe"];
     "src/nucleo/system.h" [label="system.h", fillcolor="#bfdbfe"];
   }
@@ -64,6 +67,8 @@ digraph Dependencias {
     "test/unit/unit_ServicoRetiradas.h" [label="unit_ServicoRetiradas.h", fillcolor="#fef3c7"];
     "test/unit/unit_Sessao.cpp" [label="unit_Sessao.cpp", fillcolor="#fef3c7"];
     "test/unit/unit_Sessao.h" [label="unit_Sessao.h", fillcolor="#fef3c7"];
+    "test/unit/unit_SistemaComposto.cpp" [label="unit_SistemaComposto.cpp", fillcolor="#fef3c7"];
+    "test/unit/unit_SistemaComposto.h" [label="unit_SistemaComposto.h", fillcolor="#fef3c7"];
     "test/unit/unit_SistemaSaveFood.cpp" [label="unit_SistemaSaveFood.cpp", fillcolor="#fef3c7"];
     "test/unit/unit_SistemaSaveFood.h" [label="unit_SistemaSaveFood.h", fillcolor="#fef3c7"];
     "test/unit/unit_Usuario.cpp" [label="unit_Usuario.cpp", fillcolor="#fef3c7"];
@@ -87,9 +92,15 @@ digraph Dependencias {
   "src/main.cpp" -> "src/apresentacao/flow.h";
   "src/main.cpp" -> "src/dominio/contadorHandleBody.h";
   "src/nucleo/fabrica_sistema.cpp" -> "src/nucleo/system.h";
+  "src/nucleo/fabrica_sistema.cpp" -> "src/nucleo/sistema_composto.h";
   "src/nucleo/sistema_api.h" -> "src/exportacao.h";
   "src/nucleo/sistema_api.h" -> "src/dominio/model.h";
+  "src/nucleo/sistema_composto.cpp" -> "src/nucleo/sistema_composto.h";
+  "src/nucleo/sistema_composto.cpp" -> "src/nucleo/system.h";
+  "src/nucleo/sistema_composto.cpp" -> "src/nucleo/codigo_sessao.h";
+  "src/nucleo/sistema_composto.h" -> "src/nucleo/sistema_api.h";
   "src/nucleo/system.cpp" -> "src/nucleo/system.h";
+  "src/nucleo/system.cpp" -> "src/nucleo/codigo_sessao.h";
   "src/nucleo/system.h" -> "src/nucleo/sistema_api.h";
   "src/servicos/fabrica_servicos.cpp" -> "src/servicos/services.h";
   "src/servicos/services.cpp" -> "src/servicos/services.h";
@@ -112,6 +123,7 @@ digraph Dependencias {
   "test/unit/main.cpp" -> "test/unit/unit_Reserva.h";
   "test/unit/main.cpp" -> "test/unit/unit_ResumoIndicadores.h";
   "test/unit/main.cpp" -> "test/unit/unit_SistemaSaveFood.h";
+  "test/unit/main.cpp" -> "test/unit/unit_SistemaComposto.h";
   "test/unit/main.cpp" -> "test/unit/unit_ServicoAutenticacao.h";
   "test/unit/main.cpp" -> "test/unit/unit_ServicoAcesso.h";
   "test/unit/main.cpp" -> "test/unit/unit_ServicoOfertas.h";
@@ -130,6 +142,7 @@ digraph Dependencias {
   "test/unit/unit_FabricaServicos.cpp" -> "src/servicos/services.h";
   "test/unit/unit_FabricaSistema.cpp" -> "test/unit/unit_FabricaSistema.h";
   "test/unit/unit_FabricaSistema.cpp" -> "src/nucleo/system.h";
+  "test/unit/unit_FabricaSistema.cpp" -> "src/nucleo/sistema_composto.h";
   "test/unit/unit_Handle.cpp" -> "test/unit/unit_Handle.h";
   "test/unit/unit_Handle.cpp" -> "test/unit/apoio_handle_body.h";
   "test/unit/unit_Handle.cpp" -> "src/dominio/handleBody.h";
@@ -171,6 +184,10 @@ digraph Dependencias {
   "test/unit/unit_Sessao.cpp" -> "test/unit/unit_Sessao.h";
   "test/unit/unit_Sessao.cpp" -> "test/unit/apoio_handle_body.h";
   "test/unit/unit_Sessao.cpp" -> "src/nucleo/system.h";
+  "test/unit/unit_SistemaComposto.cpp" -> "test/unit/unit_SistemaComposto.h";
+  "test/unit/unit_SistemaComposto.cpp" -> "test/unit/apoio_handle_body.h";
+  "test/unit/unit_SistemaComposto.cpp" -> "src/nucleo/sistema_composto.h";
+  "test/unit/unit_SistemaComposto.cpp" -> "src/nucleo/system.h";
   "test/unit/unit_SistemaSaveFood.cpp" -> "test/unit/unit_SistemaSaveFood.h";
   "test/unit/unit_SistemaSaveFood.cpp" -> "test/unit/apoio_handle_body.h";
   "test/unit/unit_SistemaSaveFood.cpp" -> "src/nucleo/system.h";
@@ -180,4 +197,5 @@ digraph Dependencias {
   "test/unit/unit_tests.cpp" -> "test/unit/unit_tests.h";
   "test/unit/unit_tests.cpp" -> "src/apresentacao/flow.h";
   "test/unit/unit_tests.cpp" -> "src/nucleo/system.h";
+  "test/unit/unit_tests.cpp" -> "src/nucleo/sistema_composto.h";
 }

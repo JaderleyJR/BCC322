@@ -1,0 +1,13 @@
+<map id="SistemaCompostoBody::Destino" name="SistemaCompostoBody::Destino">
+<area shape="rect" id="Node000001" title="Para onde encaminhar uma operacao." alt="" coords="53,1187,202,1293"/>
+<area shape="rect" id="Node000002" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="5,683,156,1115"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,1112,113,1162,115,1171,110,1170,108,1163,102,1117"/>
+<area shape="rect" id="Node000003" href="$class_sessao.html" title="Identificacao temporaria de um usuario autenticado (handle)." alt="" coords="181,768,280,1029"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="212,1027,197,1097,175,1164,171,1173,167,1170,170,1162,192,1096,209,1031"/>
+<area shape="rect" id="Node000004" href="$class_handle.html" title=" " alt="" coords="155,521,305,633"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="231,646,233,769,228,768,229,651"/>
+<area shape="rect" id="Node000005" href="$class_sessao_body.html" title="Body de Sessao: estado e implementacao." alt="" coords="187,252,274,449"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="231,446,233,505,228,504,230,452"/>
+<area shape="rect" id="Node000006" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="187,5,274,203"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="230,215,233,252,228,252,230,220"/>
+</map>

@@ -21,6 +21,7 @@
 #include "unit_Reserva.h"
 #include "unit_ResumoIndicadores.h"
 #include "unit_SistemaSaveFood.h"
+#include "unit_SistemaComposto.h"
 #include "unit_ServicoAutenticacao.h"
 #include "unit_ServicoAcesso.h"
 #include "unit_ServicoOfertas.h"
@@ -49,6 +50,7 @@ int main() {
     run_unit_test_Reserva();               std::cout << "[OK] Reserva\n";
     run_unit_test_ResumoIndicadores();     std::cout << "[OK] ResumoIndicadores\n";
     run_unit_test_SistemaSaveFood();       std::cout << "[OK] SistemaSaveFood\n";
+    run_unit_test_SistemaComposto();       std::cout << "[OK] SistemaComposto\n";
     run_unit_test_ServicoAutenticacao();   std::cout << "[OK] ServicoAutenticacao\n";
     run_unit_test_ServicoAcesso();         std::cout << "[OK] ServicoAcesso\n";
     run_unit_test_ServicoOfertas();        std::cout << "[OK] ServicoOfertas\n";

@@ -1,0 +1,225 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SaveFood: Código-Fonte de src/nucleo/sistema_composto.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SaveFood<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">API de aproveitamento de excedentes alimentares</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('sistema__composto_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">sistema_composto.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="sistema__composto_8h.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#ifndef SAVEFOOD_SISTEMA_COMPOSTO_H</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#define SAVEFOOD_SISTEMA_COMPOSTO_H</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="sistema__api_8h.html">sistema_api.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">class </span><a class="code hl_class" href="class_sistema_composto_body.html">SistemaCompostoBody</a>;  <span class="comment">// definido somente em sistema_composto.cpp</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="foldopen" id="foldopen00032" data-start="{" data-end="};">
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_sistema_composto.html">   32</a></span><span class="keyword">class </span><a class="code hl_define" href="exportacao_8h.html#a0fee68070bacd853a076c42a99288652">SAVEFOOD_NUCLEO_API</a> <a class="code hl_function" href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">SistemaComposto</a> : <span class="keyword">public</span> <a class="code hl_function" href="class_i_sistema_composto.html#aa5b8f8a39c6d03a5143dd0a6a14d952c">ISistemaComposto</a>,</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>                                           <span class="keyword">public</span> <a class="code hl_function" href="class_handle.html#a6a72028918adf79c0ff8d9996e5e4107">Handle</a>&lt;SistemaCompostoBody&gt; {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">   36</a></span>    <a class="code hl_function" href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">SistemaComposto</a>();</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">SistemaComposto</a>(<span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="class_sistema_composto.html#a1d50008443b667386d621311c90ba3fd">nome</a>);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <a class="code hl_function" href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">SistemaComposto</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">SistemaComposto</a>&amp; outro);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_function" href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">SistemaComposto</a>&amp; <a class="code hl_function" href="class_sistema_composto.html#af1a01c07252c1d123476b8771c2c0501">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">SistemaComposto</a>&amp; outro);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="class_sistema_composto.html#acbd2401ab1d64d40f788ed1b20a9597e">   44</a></span>    <a class="code hl_function" href="class_sistema_composto.html#acbd2401ab1d64d40f788ed1b20a9597e">~SistemaComposto</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="comment">// ---- Operacoes de arvore (somente no composto: variante segura) ----</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#aaab894b55048d1268cfb24da8a05c050">adicionar</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_i_sistema_save_food.html#adc0c50dedfa6aead062ee754826dd787">ISistemaSaveFood</a>&amp; <a class="code hl_function" href="class_sistema_composto.html#a44141da1ca93d81c5c085111e09c7490">filho</a>) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#ac6070f74645f225533ea5073350992b5">remover</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_i_sistema_save_food.html#adc0c50dedfa6aead062ee754826dd787">ISistemaSaveFood</a>&amp; <a class="code hl_function" href="class_sistema_composto.html#a44141da1ca93d81c5c085111e09c7490">filho</a>) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    std::size_t <a class="code hl_function" href="class_sistema_composto.html#affb4b1f388e46c101a6801bc80d08dd7">numeroDeFilhos</a>() <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keyword">const</span> <a class="code hl_function" href="class_i_sistema_save_food.html#adc0c50dedfa6aead062ee754826dd787">ISistemaSaveFood</a>&amp; <a class="code hl_function" href="class_sistema_composto.html#a44141da1ca93d81c5c085111e09c7490">filho</a>(std::size_t posicao) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="comment">// ---- Operacoes de ISistemaSaveFood (recursivas sobre os filhos) ----</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> <a class="code hl_function" href="class_sistema_composto.html#a6a8f82ed1ec7196a5c6fc063e85995c4">entrar</a>(<span class="keyword">const</span> std::string&amp; email, <span class="keyword">const</span> std::string&amp; senha) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#a04f808c0eb7406852491c8eae24a39bb">sair</a>(<a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; sessao) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_sistema_composto.html#aec715402559ab651ba0f58852cbea9ed">publicarOferta</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; gerente, <span class="keyword">const</span> std::string&amp; descricao,</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                       <span class="keywordtype">int</span> quantidade, <span class="keywordtype">double</span> pesoTotalKg, <span class="keywordtype">double</span> precoUnitario,</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                       <span class="keyword">const</span> std::string&amp; janelaRetirada,</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                       <a class="code hl_class" href="class_oferta.html">Oferta</a>* ofertaPublicada = <span class="keyword">nullptr</span>) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    std::vector&lt;Oferta&gt; <a class="code hl_function" href="class_sistema_composto.html#a5e755ceb1963e801eadaa65a820b6cf7">consultarOfertas</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; consumidor,</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>                                         <span class="keyword">const</span> std::string&amp; pesquisa = <span class="stringliteral">&quot;&quot;</span>) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#a6f7c228ba8138ad59f04a48a66474ef6">detalhesOferta</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; usuario, <span class="keywordtype">int</span> idOferta, <a class="code hl_class" href="class_oferta.html">Oferta</a>&amp; oferta) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#a9df407f0c93739e166e185c677fcf4ee">reservar</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; consumidor, <span class="keywordtype">int</span> idOferta, <span class="keywordtype">int</span> quantidade,</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>                  <span class="keywordtype">int</span>&amp; idReservaCriada, <a class="code hl_class" href="class_reserva.html">Reserva</a>* reservaCriada = <span class="keyword">nullptr</span>) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#afbb1310b1e8c07ef1ac0f19630e009fc">cancelarReserva</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; consumidor, <span class="keywordtype">int</span> idReserva) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    std::vector&lt;Reserva&gt; <a class="code hl_function" href="class_sistema_composto.html#a3f3821bb45e297a74cebd976cf645b67">minhasReservas</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; consumidor) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#a1f2394fc9094c319c1c750232dba6691">permitir</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; sessao, <a class="code hl_enumeration" href="model_8h.html#a5188c5470eead5e5e6c197cdb69cea3d">Perfil</a> perfil, <span class="keywordtype">int</span> idRestaurante = 0) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    std::vector&lt;Reserva&gt; <a class="code hl_function" href="class_sistema_composto.html#a79f8ac49ca209492267b77562c8d0dd0">listarReservas</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; gerente) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#a5c0c043f0feb6874873dc167042baac1">confirmarRetirada</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; gerente, <span class="keywordtype">int</span> idReserva,</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>                           <span class="keywordtype">int</span> quantidadeRetirada, <span class="keywordtype">double</span> pesoAproveitadoKg,</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>                           <span class="keywordtype">double</span> valorRecebido) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <a class="code hl_struct" href="struct_resumo_indicadores.html">ResumoIndicadores</a> <a class="code hl_function" href="class_sistema_composto.html#a1fc6ae21d02cac17cb60a1707ac4ac04">obterResumo</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; gerente) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_sistema_composto.html#a4dd55bb49e9fcf403547dad0b3b34606">saldoOferta</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_sessao.html">Sessao</a>&amp; usuario, <span class="keywordtype">int</span> idOferta) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    std::string <a class="code hl_function" href="class_sistema_composto.html#a1d50008443b667386d621311c90ba3fd">nome</a>() <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="class_sistema_composto.html#a9141de6e6bf1f50eed5054cb6347d387">   94</a></span>    <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_friend" href="class_sistema_composto.html#a9141de6e6bf1f50eed5054cb6347d387">SistemaCompostoBody</a>;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <span class="keyword">const</span> <span class="keywordtype">void</span>* <a class="code hl_function" href="class_sistema_composto.html#ad6ed957bd10c5aeb8f166438191d09e5">corpo</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#a12e22f69815848a513474290cf62911d">vincularPai</a>();</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_sistema_composto.html#ac918e74aec0f2f303129eafb38d7e803">desvincularPai</a>();</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_sistema_composto.html#a3ea404d25ca2d9eb7750904d8a80fab1">contem</a>(<span class="keyword">const</span> <span class="keywordtype">void</span>* <a class="code hl_function" href="class_sistema_composto.html#ad6ed957bd10c5aeb8f166438191d09e5">corpo</a>) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>};</div>
+</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclass_handle_html_a6a72028918adf79c0ff8d9996e5e4107"><div class="ttname"><a href="class_handle.html#a6a72028918adf79c0ff8d9996e5e4107">Handle&lt; SistemaCompostoBody &gt;::Handle</a></div><div class="ttdeci">Handle()</div><div class="ttdef"><b>Definição</b> <a href="handle_body_8h_source.html#l00044">handleBody.h:44</a></div></div>
+<div class="ttc" id="aclass_i_sistema_composto_html_aa5b8f8a39c6d03a5143dd0a6a14d952c"><div class="ttname"><a href="class_i_sistema_composto.html#aa5b8f8a39c6d03a5143dd0a6a14d952c">ISistemaComposto::ISistemaComposto</a></div><div class="ttdeci">ISistemaComposto()=default</div><div class="ttdoc">Construtor padrao, acessivel somente as implementacoes.</div></div>
+<div class="ttc" id="aclass_i_sistema_save_food_html_adc0c50dedfa6aead062ee754826dd787"><div class="ttname"><a href="class_i_sistema_save_food.html#adc0c50dedfa6aead062ee754826dd787">ISistemaSaveFood::ISistemaSaveFood</a></div><div class="ttdeci">ISistemaSaveFood()=default</div><div class="ttdoc">Construtor padrao, acessivel somente as implementacoes.</div></div>
+<div class="ttc" id="aclass_oferta_html"><div class="ttname"><a href="class_oferta.html">Oferta</a></div><div class="ttdoc">Lote comercial com quantidade, peso, preco e janela de retirada (handle).</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00116">model.h:116</a></div></div>
+<div class="ttc" id="aclass_reserva_html"><div class="ttname"><a href="class_reserva.html">Reserva</a></div><div class="ttdoc">Reserva de unidades de uma oferta e registro da eventual retirada (handle).</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00167">model.h:167</a></div></div>
+<div class="ttc" id="aclass_sessao_html"><div class="ttname"><a href="class_sessao.html">Sessao</a></div><div class="ttdoc">Identificacao temporaria de um usuario autenticado (handle).</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00089">model.h:89</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_body_html"><div class="ttname"><a href="class_sistema_composto_body.html">SistemaCompostoBody</a></div><div class="ttdoc">Body do SistemaComposto: filhos, sessoes e tabelas de traducao de IDs.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00029">sistema_composto.cpp:29</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a04f808c0eb7406852491c8eae24a39bb"><div class="ttname"><a href="class_sistema_composto.html#a04f808c0eb7406852491c8eae24a39bb">SistemaComposto::sair</a></div><div class="ttdeci">bool sair(Sessao &amp;sessao) override</div><div class="ttdoc">Encerra a sessao do composto e as sessoes correspondentes nos filhos.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00538">sistema_composto.cpp:538</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a12e22f69815848a513474290cf62911d"><div class="ttname"><a href="class_sistema_composto.html#a12e22f69815848a513474290cf62911d">SistemaComposto::vincularPai</a></div><div class="ttdeci">bool vincularPai()</div><div class="ttdoc">Marca o composto como filho de outro; false se ja tinha pai.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00583">sistema_composto.cpp:583</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a1d50008443b667386d621311c90ba3fd"><div class="ttname"><a href="class_sistema_composto.html#a1d50008443b667386d621311c90ba3fd">SistemaComposto::nome</a></div><div class="ttdeci">std::string nome() const override</div><div class="ttdoc">Nome do composto.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00580">sistema_composto.cpp:580</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a1f2394fc9094c319c1c750232dba6691"><div class="ttname"><a href="class_sistema_composto.html#a1f2394fc9094c319c1c750232dba6691">SistemaComposto::permitir</a></div><div class="ttdeci">bool permitir(const Sessao &amp;sessao, Perfil perfil, int idRestaurante=0) const override</div><div class="ttdoc">Verdadeiro se algum filho autoriza a sessao com o perfil informado.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00562">sistema_composto.cpp:562</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a1fc6ae21d02cac17cb60a1707ac4ac04"><div class="ttname"><a href="class_sistema_composto.html#a1fc6ae21d02cac17cb60a1707ac4ac04">SistemaComposto::obterResumo</a></div><div class="ttdeci">ResumoIndicadores obterResumo(const Sessao &amp;gerente) const override</div><div class="ttdoc">Soma os indicadores de todos os filhos.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00574">sistema_composto.cpp:574</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a3ea404d25ca2d9eb7750904d8a80fab1"><div class="ttname"><a href="class_sistema_composto.html#a3ea404d25ca2d9eb7750904d8a80fab1">SistemaComposto::contem</a></div><div class="ttdeci">bool contem(const void *corpo) const</div><div class="ttdoc">Informa se o body indicado esta nesta subarvore (inclusive em niveis profundos).</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00585">sistema_composto.cpp:585</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a3f3821bb45e297a74cebd976cf645b67"><div class="ttname"><a href="class_sistema_composto.html#a3f3821bb45e297a74cebd976cf645b67">SistemaComposto::minhasReservas</a></div><div class="ttdeci">std::vector&lt; Reserva &gt; minhasReservas(const Sessao &amp;consumidor) const override</div><div class="ttdoc">Une as reservas do consumidor em todos os filhos.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00559">sistema_composto.cpp:559</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a44141da1ca93d81c5c085111e09c7490"><div class="ttname"><a href="class_sistema_composto.html#a44141da1ca93d81c5c085111e09c7490">SistemaComposto::filho</a></div><div class="ttdeci">const ISistemaSaveFood &amp; filho(std::size_t posicao) const override</div><div class="ttdoc">Filho direto na posicao informada; lanca std::out_of_range se nao existir.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00533">sistema_composto.cpp:533</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a4dd55bb49e9fcf403547dad0b3b34606"><div class="ttname"><a href="class_sistema_composto.html#a4dd55bb49e9fcf403547dad0b3b34606">SistemaComposto::saldoOferta</a></div><div class="ttdeci">int saldoOferta(const Sessao &amp;usuario, int idOferta) const override</div><div class="ttdoc">Encaminha ao filho dono da oferta.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00577">sistema_composto.cpp:577</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a5c0c043f0feb6874873dc167042baac1"><div class="ttname"><a href="class_sistema_composto.html#a5c0c043f0feb6874873dc167042baac1">SistemaComposto::confirmarRetirada</a></div><div class="ttdeci">bool confirmarRetirada(const Sessao &amp;gerente, int idReserva, int quantidadeRetirada, double pesoAproveitadoKg, double valorRecebido) override</div><div class="ttdoc">Encaminha ao filho dono da reserva.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00568">sistema_composto.cpp:568</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a5e755ceb1963e801eadaa65a820b6cf7"><div class="ttname"><a href="class_sistema_composto.html#a5e755ceb1963e801eadaa65a820b6cf7">SistemaComposto::consultarOfertas</a></div><div class="ttdeci">std::vector&lt; Oferta &gt; consultarOfertas(const Sessao &amp;consumidor, const std::string &amp;pesquisa=&quot;&quot;) const override</div><div class="ttdoc">Une os catalogos de todos os filhos, com IDs deste composto.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00545">sistema_composto.cpp:545</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a6a8f82ed1ec7196a5c6fc063e85995c4"><div class="ttname"><a href="class_sistema_composto.html#a6a8f82ed1ec7196a5c6fc063e85995c4">SistemaComposto::entrar</a></div><div class="ttdeci">Sessao entrar(const std::string &amp;email, const std::string &amp;senha) override</div><div class="ttdoc">Autentica o usuario em todos os filhos que o reconhecem.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00535">sistema_composto.cpp:535</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a6f7c228ba8138ad59f04a48a66474ef6"><div class="ttname"><a href="class_sistema_composto.html#a6f7c228ba8138ad59f04a48a66474ef6">SistemaComposto::detalhesOferta</a></div><div class="ttdeci">bool detalhesOferta(const Sessao &amp;usuario, int idOferta, Oferta &amp;oferta) const override</div><div class="ttdoc">Encaminha ao filho dono da oferta.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00549">sistema_composto.cpp:549</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a79f8ac49ca209492267b77562c8d0dd0"><div class="ttname"><a href="class_sistema_composto.html#a79f8ac49ca209492267b77562c8d0dd0">SistemaComposto::listarReservas</a></div><div class="ttdeci">std::vector&lt; Reserva &gt; listarReservas(const Sessao &amp;gerente) const override</div><div class="ttdoc">Une as reservas visiveis ao gerente em todos os filhos.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00565">sistema_composto.cpp:565</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a9141de6e6bf1f50eed5054cb6347d387"><div class="ttname"><a href="class_sistema_composto.html#a9141de6e6bf1f50eed5054cb6347d387">SistemaComposto::SistemaCompostoBody</a></div><div class="ttdeci">friend class SistemaCompostoBody</div><div class="ttdef"><b>Definição</b> <a href="#l00094">sistema_composto.h:94</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_a9df407f0c93739e166e185c677fcf4ee"><div class="ttname"><a href="class_sistema_composto.html#a9df407f0c93739e166e185c677fcf4ee">SistemaComposto::reservar</a></div><div class="ttdeci">bool reservar(const Sessao &amp;consumidor, int idOferta, int quantidade, int &amp;idReservaCriada, Reserva *reservaCriada=nullptr) override</div><div class="ttdoc">Encaminha ao filho dono da oferta e traduz o ID da reserva criada.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00552">sistema_composto.cpp:552</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_aa7956a994e0dd4c887bc8bf4ee58efbd"><div class="ttname"><a href="class_sistema_composto.html#aa7956a994e0dd4c887bc8bf4ee58efbd">SistemaComposto::SistemaComposto</a></div><div class="ttdeci">SistemaComposto()</div><div class="ttdoc">Cria um composto vazio chamado &quot;Sistema composto&quot;.</div></div>
+<div class="ttc" id="aclass_sistema_composto_html_aaab894b55048d1268cfb24da8a05c050"><div class="ttname"><a href="class_sistema_composto.html#aaab894b55048d1268cfb24da8a05c050">SistemaComposto::adicionar</a></div><div class="ttdeci">bool adicionar(const ISistemaSaveFood &amp;filho) override</div><div class="ttdoc">Inclui um filho; recusa ciclos, o proprio composto e sistemas que ja tem pai.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00530">sistema_composto.cpp:530</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_ac6070f74645f225533ea5073350992b5"><div class="ttname"><a href="class_sistema_composto.html#ac6070f74645f225533ea5073350992b5">SistemaComposto::remover</a></div><div class="ttdeci">bool remover(const ISistemaSaveFood &amp;filho) override</div><div class="ttdoc">Retira um filho direto, encerrando nele as sessoes abertas pelo composto.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00531">sistema_composto.cpp:531</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_ac918e74aec0f2f303129eafb38d7e803"><div class="ttname"><a href="class_sistema_composto.html#ac918e74aec0f2f303129eafb38d7e803">SistemaComposto::desvincularPai</a></div><div class="ttdeci">void desvincularPai()</div><div class="ttdoc">Desfaz o vinculo com o composto pai.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00584">sistema_composto.cpp:584</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_acbd2401ab1d64d40f788ed1b20a9597e"><div class="ttname"><a href="class_sistema_composto.html#acbd2401ab1d64d40f788ed1b20a9597e">SistemaComposto::~SistemaComposto</a></div><div class="ttdeci">~SistemaComposto() override</div><div class="ttdoc">Destrutor: libera uma referencia ao body.</div></div>
+<div class="ttc" id="aclass_sistema_composto_html_ad6ed957bd10c5aeb8f166438191d09e5"><div class="ttname"><a href="class_sistema_composto.html#ad6ed957bd10c5aeb8f166438191d09e5">SistemaComposto::corpo</a></div><div class="ttdeci">const void * corpo() const</div><div class="ttdoc">Identidade do body, igual para handles que o compartilham.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00582">sistema_composto.cpp:582</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_aec715402559ab651ba0f58852cbea9ed"><div class="ttname"><a href="class_sistema_composto.html#aec715402559ab651ba0f58852cbea9ed">SistemaComposto::publicarOferta</a></div><div class="ttdeci">int publicarOferta(const Sessao &amp;gerente, const std::string &amp;descricao, int quantidade, double pesoTotalKg, double precoUnitario, const std::string &amp;janelaRetirada, Oferta *ofertaPublicada=nullptr) override</div><div class="ttdoc">Publica no unico filho em que a sessao e de gerente; zero se nenhum ou mais de um.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00539">sistema_composto.cpp:539</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_af1a01c07252c1d123476b8771c2c0501"><div class="ttname"><a href="class_sistema_composto.html#af1a01c07252c1d123476b8771c2c0501">SistemaComposto::operator=</a></div><div class="ttdeci">SistemaComposto &amp; operator=(const SistemaComposto &amp;outro)</div><div class="ttdoc">Atribuicao: passa a compartilhar o body de outro.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00523">sistema_composto.cpp:523</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_afbb1310b1e8c07ef1ac0f19630e009fc"><div class="ttname"><a href="class_sistema_composto.html#afbb1310b1e8c07ef1ac0f19630e009fc">SistemaComposto::cancelarReserva</a></div><div class="ttdeci">bool cancelarReserva(const Sessao &amp;consumidor, int idReserva) override</div><div class="ttdoc">Encaminha ao filho dono da reserva.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00556">sistema_composto.cpp:556</a></div></div>
+<div class="ttc" id="aclass_sistema_composto_html_affb4b1f388e46c101a6801bc80d08dd7"><div class="ttname"><a href="class_sistema_composto.html#affb4b1f388e46c101a6801bc80d08dd7">SistemaComposto::numeroDeFilhos</a></div><div class="ttdeci">std::size_t numeroDeFilhos() const override</div><div class="ttdoc">Quantidade de filhos diretos.</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00532">sistema_composto.cpp:532</a></div></div>
+<div class="ttc" id="aexportacao_8h_html_a0fee68070bacd853a076c42a99288652"><div class="ttname"><a href="exportacao_8h.html#a0fee68070bacd853a076c42a99288652">SAVEFOOD_NUCLEO_API</a></div><div class="ttdeci">#define SAVEFOOD_NUCLEO_API</div><div class="ttdef"><b>Definição</b> <a href="exportacao_8h_source.html#l00038">exportacao.h:38</a></div></div>
+<div class="ttc" id="amodel_8h_html_a5188c5470eead5e5e6c197cdb69cea3d"><div class="ttname"><a href="model_8h.html#a5188c5470eead5e5e6c197cdb69cea3d">Perfil</a></div><div class="ttdeci">Perfil</div><div class="ttdoc">Perfis de acesso ao sistema.</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00022">model.h:22</a></div></div>
+<div class="ttc" id="asistema__api_8h_html"><div class="ttname"><a href="sistema__api_8h.html">sistema_api.h</a></div><div class="ttdoc">Interface publica da camada de nucleo: ISistemaSaveFood e FabricaSistema.</div></div>
+<div class="ttc" id="astruct_resumo_indicadores_html"><div class="ttname"><a href="struct_resumo_indicadores.html">ResumoIndicadores</a></div><div class="ttdoc">Totais de peso e receita de retiradas confirmadas.</div><div class="ttdef"><b>Definição</b> <a href="model_8h_source.html#l00216">model.h:216</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_44ed4fcb0c9ce1bfae6bdca453932761.html">nucleo</a></li><li class="navelem"><a href="sistema__composto_8h.html">sistema_composto.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

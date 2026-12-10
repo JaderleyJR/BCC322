@@ -22,8 +22,10 @@ class SistemaSaveFoodBody;  // definido somente em system.cpp
 class SAVEFOOD_NUCLEO_API SistemaSaveFood : public ISistemaSaveFood,
                                            public Handle<SistemaSaveFoodBody> {
 public:
-    /** @brief Cria um novo body com as contas de demonstracao. */
+    /** @brief Cria um novo body com as contas de demonstracao (nome "SaveFood"). */
     SistemaSaveFood();
+    /** @brief Cria um sistema folha com nome e prefixo dos e-mails dos gerentes de demonstracao. */
+    explicit SistemaSaveFood(const std::string& nome, const std::string& prefixoGerentes = "");
     /** @brief Construtor de copia: compartilha o body (o mesmo sistema). */
     SistemaSaveFood(const SistemaSaveFood& outro);
     /** @brief Atribuicao: passa a compartilhar o body de outro. */
@@ -64,6 +66,19 @@ public:
     ResumoIndicadores obterResumo(const Sessao& gerente) const override;
     /** @brief Retorna o saldo da oferta ou -1 se inexistente ou inacessivel. */
     int saldoOferta(const Sessao& usuario, int idOferta) const override;
+    /** @brief Nome do sistema. */
+    std::string nome() const override;
+
+private:
+    friend class SistemaCompostoBody;
+    /** @brief Identidade do body, igual para handles que o compartilham (uso do composto). */
+    const void* corpo() const;
+    /** @brief Informa se o sistema ja e filho de algum composto (uso do composto). */
+    bool temPai() const;
+    /** @brief Marca o sistema como filho de um composto; false se ja tinha pai (operacao atomica). */
+    bool vincularPai();
+    /** @brief Desfaz o vinculo com o composto pai. */
+    void desvincularPai();
 };
 
 #endif

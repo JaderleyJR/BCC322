@@ -1,6 +1,6 @@
-# SaveFood - Sprint 4
+# SaveFood - Sprint 9
 PROJECT_NAME           = "SaveFood"
-PROJECT_NUMBER         = "Sprint 7"
+PROJECT_NUMBER         = "Sprint 9"
 PROJECT_BRIEF          = "API de aproveitamento de excedentes alimentares"
 OUTPUT_DIRECTORY       = doc
 OUTPUT_LANGUAGE        = Brazilian
@@ -56,3 +56,4 @@ INTERACTIVE_SVG        = YES
 DOT_PATH               =
 DOT_NUM_THREADS        = 2
 DOT_CLEANUP            = YES
+IMAGE_PATH             = doc/graficos

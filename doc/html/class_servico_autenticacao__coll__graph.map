@@ -1,0 +1,13 @@
+<map id="ServicoAutenticacao" name="ServicoAutenticacao">
+<area shape="rect" id="Node000001" title="Handle do servico IServicoAutenticacao: delega ao body." alt="" coords="65,919,225,1116"/>
+<area shape="rect" id="Node000002" href="$class_i_servico_autenticacao.html" title="Contrato para abrir e encerrar sessoes." alt="" coords="5,693,169,869"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,881,123,919,118,919,112,886"/>
+<area shape="rect" id="Node000003" href="$class_handle.html" title=" " alt="" coords="193,717,376,845"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="241,856,205,921,201,917,238,860"/>
+<area shape="rect" id="Node000004" href="$class_servico_autenticacao_body.html" title="Body de ServicoAutenticacao: estado e implementacao das operacoes." alt="" coords="204,509,365,621"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="286,619,287,701,282,699,284,624"/>
+<area shape="rect" id="Node000005" href="$class_body.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="170,123,258,320"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="238,332,276,509,271,509,237,337"/>
+<area shape="rect" id="Node000006" href="$class_i_sistema_save_food.html" title="Contrato das operacoes centrais do SaveFood (camada de nucleo)." alt="" coords="281,5,432,437"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="312,434,302,494,297,492,311,439"/>
+</map>

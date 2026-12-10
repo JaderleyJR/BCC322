@@ -21,7 +21,7 @@ g++ %FLAGS% -shared -DSAVEFOOD_DOMINIO_EXPORTA src\dominio\model.cpp src\dominio
 if errorlevel 1 exit /b 1
 
 echo [2/4] Camada de nucleo
-g++ %FLAGS% -shared -DSAVEFOOD_NUCLEO_EXPORTA src\nucleo\system.cpp src\nucleo\fabrica_sistema.cpp ^
+g++ %FLAGS% -shared -DSAVEFOOD_NUCLEO_EXPORTA src\nucleo\system.cpp src\nucleo\sistema_composto.cpp src\nucleo\fabrica_sistema.cpp ^
     -Lbin -lsavefood_dominio ^
     -o bin\savefood_nucleo.dll -Wl,--out-implib,bin\libsavefood_nucleo.dll.a
 if errorlevel 1 exit /b 1

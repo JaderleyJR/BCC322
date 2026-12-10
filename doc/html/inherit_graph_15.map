@@ -1,0 +1,7 @@
+<map id="Gráfico de Hierarquia de Classes" name="Gráfico de Hierarquia de Classes">
+<area shape="rect" id="Node000000" href="$class_handle.html" title=" " alt="" coords="5,5,222,32"/>
+<area shape="rect" id="Node000001" href="$class_servico_reservas.html" title="Handle do servico IServicoReservas: delega ao body." alt="" coords="270,31,391,57"/>
+<area shape="poly" id="edge25_Node000000_Node000001" title=" " alt="" coords="237,30,272,37,267,37,237,36"/>
+<area shape="rect" id="Node000002" href="$class_i_servico_reservas.html" title="Contrato de reserva e cancelamento de unidades (SB03 e SB04)." alt="" coords="51,56,176,83"/>
+<area shape="poly" id="edge26_Node000002_Node000001" title=" " alt="" coords="191,58,272,51,266,51,192,63"/>
+</map>

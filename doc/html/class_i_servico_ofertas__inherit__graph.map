@@ -1,0 +1,5 @@
+<map id="IServicoOfertas" name="IServicoOfertas">
+<area shape="rect" id="Node000001" title="Contrato de publicacao, pesquisa e detalhamento de ofertas (SB01 e SB02)." alt="" coords="5,5,136,203"/>
+<area shape="rect" id="Node000002" href="$class_servico_ofertas.html" title="Handle do servico IServicoOfertas: delega ao body." alt="" coords="7,251,134,469"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,215,73,251,68,250,70,220"/>
+</map>
